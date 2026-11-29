@@ -1103,8 +1103,7 @@
   }
  ],
  "targets_available": [
-  "telegram",
-  "newsletter"
+  "telegram"
  ],
  "shared": {
   "world-bank-initiative-trains-388-state": {
@@ -1451,15 +1450,12 @@
   },
   "otti-seeks-full-partnership-with-chinese": {
    "telegram": "2026-11-25T07:37:34.431924+00:00"
+  },
+  "kano-deploys-1000-forest-guards-combat": {
+   "telegram": "2026-11-29T07:49:25.069975+00:00"
   }
  },
- "approved_share": {
-  "kano-deploys-1000-forest-guards-combat": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

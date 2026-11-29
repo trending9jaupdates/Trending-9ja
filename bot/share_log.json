@@ -1,26 +1,5 @@
 [
  {
-  "id": "okafor-scores-winner-leeds-defeat-tottenham",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:37:57.679189+00:00"
- },
- {
-  "id": "tinubu-embraces-governor-fubara-apc-campaign",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:01.525605+00:00"
- },
- {
-  "id": "samson-adamu-confirmed-first-nigerian-substantive",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:05.417802+00:00"
- },
- {
   "id": "epl-jamie-redknapp-names-brighton-arsenals",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": true,
   "message": "shared",
   "at": "2026-11-25T07:37:34.431940+00:00"
+ },
+ {
+  "id": "kano-deploys-1000-forest-guards-combat",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T07:49:25.070001+00:00"
+ },
+ {
+  "id": "kano-deploys-1000-forest-guards-combat",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-29T07:49:28.070211+00:00"
+ },
+ {
+  "id": "kano-deploys-1000-forest-guards-combat",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-29T07:49:28.070278+00:00"
  }
 ]

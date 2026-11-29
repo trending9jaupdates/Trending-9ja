@@ -97,24 +97,11 @@
    "ts": "2026-11-29T00:49:21.071428+01:00"
   }
  ],
- "approved": {
-  "kano-deploys-1000-forest-guards-combat": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
-  "telegram",
-  "newsletter"
+  "telegram"
  ],
  "shared": [
-  {
-   "id": "nigerian-army-pulls-out-10-retired",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "man-utd-set-poor-defensive-record",
    "targets": [
@@ -180,7 +167,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "kano-deploys-1000-forest-guards-combat",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-11-29T08:48:40.539416+01:00"
+ "updated": "2026-11-29T07:49:28.072160+00:00"
 }
