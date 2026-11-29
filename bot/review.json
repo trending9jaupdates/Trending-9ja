@@ -97,7 +97,13 @@
    "ts": "2026-11-29T00:49:21.071428+01:00"
   }
  ],
- "approved": {},
+ "approved": {
+  "kano-deploys-1000-forest-guards-combat": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram",
   "newsletter"
@@ -176,5 +182,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T23:53:41.096927+00:00"
+ "updated": "2026-11-29T08:48:40.539416+01:00"
 }
