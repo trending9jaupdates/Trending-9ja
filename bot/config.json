@@ -12,7 +12,7 @@
   "review_categories": [],
   "gist_size": 10,
   "timezone_offset_hours": 1,
-  "use_source_images": false,
+  "use_source_images": true,
   "min_image_width": 500,
   "max_run_minutes": 8,
   "gemini_timeout": 60,
@@ -31,14 +31,22 @@
   "thin_story_words": 90,
   "image_cleanup": "hotlinks",
   "adsense_client": "ca-pub-5090928492295048",
-  "share_mode": "approve",
+  "share_mode": "auto",
   "auto_targets": [
-    "telegram"
+    "telegram",
+    "facebook",
+    "instagram"
   ],
   "pending_days": 7,
   "studio_url": "https://trending9ja.com.ng/admin-7x3k9q2m.html",
   "kit_form_uid": "2c98cd0619",
   "kit_form_src": "https://trending9ja-com-ng.kit.com/2c98cd0619/index.js",
   "contact_email": "",
-  "remove_story_ids": []
+  "remove_story_ids": [],
+  "auto_share_per_day": 10,
+  "newsletter_mode": "daily",
+  "commons_fallback": true,
+  "newsletter_build_hour": 20,
+  "newsletter_send_hour": 21,
+  "newsletter_max_stories": 15
 }

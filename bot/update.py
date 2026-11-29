@@ -80,13 +80,14 @@ Hard rules:
 - Business means the economy, markets, banking, naira and inflation, CBN, oil and gas, companies, trade, investment, jobs and money.
   Elections, parties and government appointments are Politics. A story mainly about money or companies is Business.
 - If category is Politics, region must be one of: Nigeria, USA, Europe, World. Otherwise region is null.
+- image_query: the name of the main public person, team, organisation or place the story is about (for example "Bola Tinubu" or "Super Eagles"), used to find a free-licence photo. Leave it empty if there is no single clear subject, or if the story is about a crime or an accusation.
 - skip=true if the source text is too thin to write from, is an advert, a list/roundup, not news, or graphic.
 - sensitive=true if the story involves allegations against named people, deaths, accidents, crime, health claims,
   ethnic or religious tension, or anything unverified or contested. Explain briefly in sensitive_reason.
 
 Reply with JSON only, in this shape:
 {"skip": false, "skip_reason": "", "title": "", "summary": "", "category": "", "region": null,
- "paragraphs": ["", "", "", ""], "sensitive": false, "sensitive_reason": ""}"""
+ "paragraphs": ["", "", "", ""], "image_query": "", "sensitive": false, "sensitive_reason": ""}"""
 
 
 # --------------------------------------------------------------------------- helpers
@@ -121,7 +122,7 @@ def clean_text(s):
 
 
 def http_get(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Trending9jaBot/1.0)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Trending9jaBot/1.0; +https://trending9ja.com.ng)"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -258,6 +259,19 @@ def article_text(url, fallback, limit=3500):
     return (fallback or "")[:limit], ""
 
 
+def _fit_ratio(im):
+    """Instagram only takes pictures between 4:5 and 1.91:1, so crop anything wider or taller."""
+    w, h = im.size
+    r = w / h
+    if r > 1.91:
+        nw = int(h * 1.91)
+        x = (w - nw) // 2
+        return im.crop((x, 0, x + nw, h))
+    if r < 0.8:
+        return im.crop((0, 0, w, int(w / 0.8)))   # keep the top of tall pictures (faces)
+    return im
+
+
 IMG_HASHES = set()
 BAD_IMG_WORDS = ("logo", "placeholder", "default", "favicon", "/icon", "avatar", "blank", "watermark", "sprite")
 
@@ -283,9 +297,9 @@ def download_image(url, out):
         w, h = im.size
         if w < CFG["min_image_width"] or h < 250 or w / h > 3.2 or w / h < 0.5:
             return None
-        im = im.convert("RGB")
-        if w > 1200:
-            im = im.resize((1200, round(h * 1200 / w)), Image.LANCZOS)
+        im = _fit_ratio(im.convert("RGB"))
+        if im.width > 1200:
+            im = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
         im.save(out, "JPEG", quality=85)
         return digest
     except Exception as e:
@@ -493,6 +507,7 @@ def validate(d):
     if cat == "Politics" and region not in REGION_PAGES:
         region = "Nigeria"
     return {"title": title, "summary": summary, "category": cat, "region": region, "paragraphs": paras,
+            "image_query": clean_text(d.get("image_query", ""))[:60],
             "sensitive": bool(d.get("sensitive")), "sensitive_reason": clean_text(d.get("sensitive_reason", ""))}
 
 
@@ -726,7 +741,14 @@ def publish(s, today):
         IMG_HASHES.add(digest)
         s["credit"] = f"Photo: {s['source_name']}"
     else:
-        make_card(s["title"], s["category"], out)
+        got = None
+        if CFG.get("commons_fallback", True) and s.get("image_query") and not s.get("sensitive"):
+            got = commons_photo(s["image_query"], out)
+        if got:
+            IMG_HASHES.add(got["digest"])
+            s["credit"] = got["credit"]
+        else:
+            make_card(s["title"], s["category"], out)
     add_card("index.html", s, today, '<div class="posts-main"><div class="posts-grid">', count=False)
     # index has no "(N stories)" counter, but its category tiles do
     bump_home(s["category"])
@@ -842,7 +864,7 @@ def save_local_image(path, out):
     from PIL import Image
     im = Image.open(path)
     im.load()
-    im = im.convert("RGB")
+    im = _fit_ratio(im.convert("RGB"))
     if im.width > 1200:
         im = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
     im.save(out, "JPEG", quality=88)
@@ -881,8 +903,15 @@ SHARE_TARGETS = ("telegram", "facebook", "instagram", "newsletter")
 def queue_share(state, sid, title, category):
     """A new story is live on the site; it now waits for the owner's OK before it is shared."""
     if CFG.get("share_mode", "approve") == "auto":
-        state.setdefault("approved_share", {})[sid] = list(CFG.get("auto_targets", ["telegram"]))
-        return
+        day = tz_now().date().isoformat()
+        counts = state.setdefault("auto_count", {})
+        for d in [d for d in counts if d != day]:
+            counts.pop(d)
+        if counts.get(day, 0) < CFG.get("auto_share_per_day", 10):
+            counts[day] = counts.get(day, 0) + 1
+            state.setdefault("approved_share", {})[sid] = list(CFG.get("auto_targets", ["telegram"]))
+            return
+        # daily limit reached: it stays on the site and waits for your OK
     pend = state.setdefault("pending_share", [])
     if not any(p["id"] == sid for p in pend):
         pend.append({"id": sid, "title": title, "category": category, "ts": tz_now().isoformat()})
@@ -1348,6 +1377,45 @@ def cleanup_images(mode):
             if t2 != t:
                 write(p, t2)
     return fixed
+
+
+
+ALLOWED_LICENSE = re.compile(r"^(cc0|public domain|pd\b|cc[ -]by(-sa)? \d)", re.I)
+
+
+def commons_photo(query, out):
+    """A free-licence photo of the story's main subject from Wikimedia Commons, or None."""
+    from urllib.parse import urlencode
+    q = re.sub(r"[^\w' .-]", " ", query or "").strip()
+    if len(q) < 4:
+        return None
+    params = {"action": "query", "format": "json", "generator": "search", "gsrsearch": q + " filetype:bitmap",
+              "gsrnamespace": "6", "gsrlimit": "10", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+              "iiurlwidth": "1200"}
+    try:
+        data = json.loads(http_get("https://commons.wikimedia.org/w/api.php?" + urlencode(params)).decode("utf-8", "ignore"))
+    except Exception as e:
+        log("   (Wikimedia search failed:", e, ")")
+        return None
+    pages = sorted(((data.get("query") or {}).get("pages") or {}).values(), key=lambda p: p.get("index", 99))
+    toks = [t for t in re.findall(r"[a-z0-9]+", q.lower()) if len(t) > 2]
+    for pg in pages:
+        info = (pg.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName") or {}).get("value", "")
+        if not ALLOWED_LICENSE.search(lic) or info.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        if (info.get("width") or 0) < 800:
+            continue
+        desc = re.sub(r"<[^>]+>", " ", (meta.get("ImageDescription") or {}).get("value", "")).lower()
+        if not all(t in pg.get("title", "").lower() or t in desc for t in toks):
+            continue
+        digest = download_image(info.get("thumburl") or info.get("url"), out)
+        if not digest:
+            continue
+        artist = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", (meta.get("Artist") or {}).get("value", "")))).strip()[:60]
+        return {"digest": digest, "credit": f"Photo: {artist or 'Unknown author'} / Wikimedia Commons ({lic})"}
+    return None
 
 
 def thin_stories(min_words):

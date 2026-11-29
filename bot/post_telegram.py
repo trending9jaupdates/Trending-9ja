@@ -34,6 +34,10 @@ def log(*a):
     print(*a, flush=True)
 
 
+def wat_now():
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1)))
+
+
 def now_iso():
     return datetime.datetime.now(datetime.timezone.utc).isoformat()
 
@@ -170,24 +174,50 @@ def share_instagram(st):
     call(f"{host}/{who}/media_publish", dict({"creation_id": cid}, **extra), headers=hdr, form=True)
 
 
-def share_newsletter(stories):
-    """One email for all the stories approved in this run."""
+def share_newsletter(stories, daily=False, send_at=None):
+    """One email for several stories. send_at is a UTC time; Kit sends the email then."""
     n = len(stories)
-    subject = stories[0]["title"] if n == 1 else f"Trending9ja: {n} stories you may have missed"
+    subject = (f"Today on Trending9ja: {n} top stories" if daily and n > 1
+               else stories[0]["title"] if n == 1 else f"Trending9ja: {n} stories you may have missed")
     base = CFG["telegram_link_base"].rstrip("/")
     items = ""
     for st in stories:
-        items += (f'<h2 style="margin:24px 0 6px"><a href="{st["url"]}" style="color:#006640;text-decoration:none">'
+        items += (f'<h2 style="margin:26px 0 8px"><a href="{st["url"]}" style="color:#006640;text-decoration:none">'
                   f'{html.escape(st["title"])}</a></h2>'
-                  f'<p style="margin:0 0 6px;color:#333">{html.escape(st["summary"])}</p>'
+                  f'<a href="{st["url"]}"><img src="{st["image"]}" alt="" width="560" '
+                  'style="max-width:100%;height:auto;border-radius:8px;display:block"></a>'
+                  f'<p style="margin:8px 0 6px;color:#333">{html.escape(st["summary"])}</p>'
                   f'<p style="margin:0"><a href="{st["url"]}">Read the full story</a></p>')
     content = ('<div style="font-family:Arial,sans-serif;max-width:600px;margin:auto">'
-               f'<h1 style="color:#006640">Trending9ja</h1><p>The latest from {base.replace("https://", "")}</p>{items}'
+               f'<h1 style="color:#006640">Trending9ja</h1><p>Your stories for today from {base.replace("https://", "")}</p>{items}'
                '<hr><p style="font-size:12px;color:#777">You get this because you subscribed to Trending9ja.</p></div>')
-    send_at = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    when = send_at or (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=6))
     call("https://api.kit.com/v4/broadcasts",
          {"subject": subject[:150], "description": f"Auto: {subject[:60]}", "content": content,
-          "public": False, "send_at": send_at}, headers={"X-Kit-Api-Key": ENV("KIT_API_KEY")})
+          "public": False, "send_at": when.strftime("%Y-%m-%dT%H:%M:%SZ")}, headers={"X-Kit-Api-Key": ENV("KIT_API_KEY")})
+
+
+def send_daily_digest(state, base, record):
+    """Once a day: every story published today goes into ONE email, scheduled for the send hour (Nigerian time)."""
+    wat = wat_now()
+    today = wat.date().isoformat()
+    if wat.hour < CFG.get("newsletter_build_hour", 20) or state.get("newsletter_sent_on") == today:
+        return
+    ids = [p["id"] for p in state.get("published", [])
+           if p["date"] == today and (ROOT / "news" / f"{p['id']}.html").exists()]
+    ids = list(dict.fromkeys(ids))[::-1][: CFG.get("newsletter_max_stories", 15)]   # newest first
+    if not ids:
+        return
+    send_local = wat.replace(hour=CFG.get("newsletter_send_hour", 21), minute=0, second=0, microsecond=0)
+    earliest = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=6)
+    send_at = max(send_local.astimezone(datetime.timezone.utc), earliest)
+    try:
+        share_newsletter([story_info(i, base) for i in ids], daily=True, send_at=send_at)
+        state["newsletter_sent_on"] = today
+        for i in ids:
+            record(i, "newsletter", True, f"in today's email (sends {send_at.astimezone(wat.tzinfo).strftime('%H:%M')})")
+    except RuntimeError as e:
+        record(ids[0], "newsletter", False, str(e))
 
 
 # --------------------------------------------------------------------------- owner notification
@@ -271,7 +301,9 @@ def main():
     state = json.load(open(state_path, encoding="utf-8"))
     base = CFG.get("telegram_link_base", CFG["site_url"]).rstrip("/")
     targets_ok = available_targets()
-    state["targets_available"] = targets_ok
+    daily_early = CFG.get("newsletter_mode", "daily") == "daily"
+    shown_targets = [t for t in targets_ok if not (t == "newsletter" and daily_early)]
+    state["targets_available"] = shown_targets
     shared = state.setdefault("shared", {})
     approved = state.setdefault("approved_share", {})
     state.setdefault("pending_share", [])
@@ -288,6 +320,7 @@ def main():
 
     deadline = time.time() + CFG.get("telegram_wait_minutes", 8) * 60
     newsletter_batch = []
+    daily_news = CFG.get("newsletter_mode", "daily") == "daily"
     for sid, wanted in list(approved.items()):
         if not (ROOT / "news" / f"{sid}.html").exists():
             approved.pop(sid, None)
@@ -308,8 +341,11 @@ def main():
                 record(sid, target, False, "not connected yet (secret missing)")
                 continue
             if target == "newsletter":
-                newsletter_batch.append(st)
-                remaining.append("newsletter")
+                if daily_news:
+                    done["newsletter"] = now_iso()      # covered by the daily email
+                else:
+                    newsletter_batch.append(st)
+                    remaining.append("newsletter")
                 continue
             key = f"{sid}:{target}"
             try:
@@ -348,12 +384,14 @@ def main():
                     if not approved[sid]:
                         approved.pop(sid, None)
 
+    if daily_news and "newsletter" in targets_ok:
+        send_daily_digest(state, base, record)
+
     instagram_token_check(state)
 
     # tell the owner about stories waiting for an OK
-    if CFG.get("share_mode", "approve") == "approve":
-        fresh = [w for w in state["pending_share"] if w["id"] not in state.get("notified", [])]
-        notify_owner(state, fresh)
+    fresh = [w for w in state["pending_share"] if w["id"] not in state.get("notified", [])]
+    notify_owner(state, fresh)
 
     # tidy memory, then write the files Studio reads
     state["shared"] = dict(list(shared.items())[-200:])
@@ -362,7 +400,7 @@ def main():
     log_path.write_text(json.dumps(history[-80:], indent=1, ensure_ascii=False), encoding="utf-8")
     recent = [{"id": i, "targets": sorted(t.keys())} for i, t in list(state["shared"].items())[-12:]]
     (BOT / "review.json").write_text(json.dumps(
-        {"pending": state["pending_share"], "approved": approved, "targets": targets_ok, "shared": recent,
+        {"pending": state["pending_share"], "approved": approved, "targets": shown_targets, "shared": recent,
          "updated": now_iso()}, indent=1, ensure_ascii=False), encoding="utf-8")
 
     step = ENV("GITHUB_STEP_SUMMARY")
