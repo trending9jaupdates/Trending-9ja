@@ -1,131 +1,82 @@
 {
  "pending": [],
- "approved": {
-  "mtn-telkom-reopen-south-africa-acquisition": [
-   "telegram"
-  ],
-  "three-inmates-die-two-escape-kwara": [
-   "telegram"
-  ],
-  "ireland-end-shortstay-visa-waiver-scheme": [
-   "telegram"
-  ],
-  "entertainment-week-africa-marks-5th-anniversary": [
-   "telegram"
-  ],
-  "listed-nigerian-manufacturers-spend-n842bn-energy": [
-   "telegram"
-  ],
-  "inec-deploys-automated-tools-fight-ai": [
-   "telegram"
-  ],
-  "ibb-abdulsalami-endorse-tinubu-ahead-2027": [
-   "telegram"
-  ],
-  "uk-welfare-department-shuts-down-online": [
-   "telegram"
-  ],
-  "emmanuel-emegha-chelseas-inform-forward-with": [
-   "telegram"
-  ],
-  "nigeria-hits-1bn-monthly-diaspora-remittance": [
-   "telegram"
-  ],
-  "supercoin-seeks-kenyan-licence-facilitate-direct": [
-   "telegram"
-  ],
-  "alonso-calls-unity-chelsea-following-32": [
-   "telegram"
-  ],
-  "sanwoolu-tasks-lagos-council-leaders-accountability": [
-   "telegram"
-  ],
-  "fulham-block-calvin-basseys-january-transfer": [
-   "telegram"
-  ],
-  "semaform-foundation-unveils-ai-tool-help": [
-   "telegram"
-  ],
-  "alaves-end-real-madrids-winning-streak": [
-   "telegram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
   {
-   "id": "man-utd-set-poor-defensive-record",
+   "id": "listed-nigerian-manufacturers-spend-n842bn-energy",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "pochettino-suffers-40-loss-liverpool-first",
+   "id": "inec-deploys-automated-tools-fight-ai",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "lagos-tech-summit-address-business-cybersecurity",
+   "id": "ibb-abdulsalami-endorse-tinubu-ahead-2027",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "gombe-government-signs-contracts-97km-road",
+   "id": "uk-welfare-department-shuts-down-online",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "2027-holding-power-does-not-guarantee",
+   "id": "emmanuel-emegha-chelseas-inform-forward-with",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "ndc-clears-air-reported-rift-with",
+   "id": "nigeria-hits-1bn-monthly-diaspora-remittance",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "fg-oil-revenue-drops-n144tn-first",
+   "id": "supercoin-seeks-kenyan-licence-facilitate-direct",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "59-graduate-with-first-class-aefunai",
+   "id": "alonso-calls-unity-chelsea-following-32",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "danielle-adewusi-unveils-selfdesigned-benininspired-outfit",
+   "id": "sanwoolu-tasks-lagos-council-leaders-accountability",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "nigerian-enamelware-reduces-halfyear-loss-n4066m",
+   "id": "fulham-block-calvin-basseys-january-transfer",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "otti-seeks-full-partnership-with-chinese",
+   "id": "semaform-foundation-unveils-ai-tool-help",
    "targets": [
     "telegram"
    ]
   },
   {
-   "id": "kano-deploys-1000-forest-guards-combat",
+   "id": "alaves-end-real-madrids-winning-streak",
    "targets": [
     "telegram"
    ]
   }
  ],
- "updated": "2026-11-29T18:58:27.993531+01:00"
+ "updated": "2026-11-29T17:59:57.740486+00:00"
 }

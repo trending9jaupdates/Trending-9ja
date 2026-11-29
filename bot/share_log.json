@@ -1,117 +1,5 @@
 [
  {
-  "id": "epl-jamie-redknapp-names-brighton-arsenals",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:10.002252+00:00"
- },
- {
-  "id": "hilda-baci-rejects-claims-that-partner",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:14.017255+00:00"
- },
- {
-  "id": "2027-oyo-community-leaders-vow-vote",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:17.885710+00:00"
- },
- {
-  "id": "governor-yahaya-urges-northern-states-adopt",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:21.753531+00:00"
- },
- {
-  "id": "2027-19-candidates-battle-taraba-governorship",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:25.635790+00:00"
- },
- {
-  "id": "funke-akindele-recounts-how-influencer-rejected",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:29.527004+00:00"
- },
- {
-  "id": "man-utd-rescue-44-draw-against",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:33.335707+00:00"
- },
- {
-  "id": "ogun-state-convert-6000-amotekun-sosafe",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:37.396559+00:00"
- },
- {
-  "id": "fuel-prices-drop-abuja-filling-stations",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T00:38:41.345730+00:00"
- },
- {
-  "id": "2027-opposition-consensus-candidate-plan-dead",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T09:20:07.988251+00:00"
- },
- {
-  "id": "apc-chieftain-raises-concern-73-voter",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T09:20:12.734785+00:00"
- },
- {
-  "id": "tony-elumelu-credits-mother-early-business",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-09T09:20:17.200550+00:00"
- },
- {
-  "id": "2027-opposition-consensus-candidate-plan-dead",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-09T09:20:20.792728+00:00"
- },
- {
-  "id": "apc-chieftain-raises-concern-73-voter",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-09T09:20:20.792763+00:00"
- },
- {
-  "id": "tony-elumelu-credits-mother-early-business",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-09T09:20:20.792775+00:00"
- },
- {
-  "id": "olufunso-amosun-empowers-osun-youths-with",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-10T05:02:13.284341+00:00"
- },
- {
   "id": "osun-labour-threatens-withhold-support-tinubu",
   "target": "telegram",
   "ok": true,
@@ -558,5 +446,117 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-11-29T07:49:28.070278+00:00"
+ },
+ {
+  "id": "mtn-telkom-reopen-south-africa-acquisition",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:58:36.728978+00:00"
+ },
+ {
+  "id": "three-inmates-die-two-escape-kwara",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:58:41.465199+00:00"
+ },
+ {
+  "id": "ireland-end-shortstay-visa-waiver-scheme",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:58:46.860106+00:00"
+ },
+ {
+  "id": "entertainment-week-africa-marks-5th-anniversary",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:58:51.130576+00:00"
+ },
+ {
+  "id": "listed-nigerian-manufacturers-spend-n842bn-energy",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:58:56.261289+00:00"
+ },
+ {
+  "id": "inec-deploys-automated-tools-fight-ai",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:04.227417+00:00"
+ },
+ {
+  "id": "ibb-abdulsalami-endorse-tinubu-ahead-2027",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:09.152760+00:00"
+ },
+ {
+  "id": "uk-welfare-department-shuts-down-online",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:15.386395+00:00"
+ },
+ {
+  "id": "emmanuel-emegha-chelseas-inform-forward-with",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:20.225210+00:00"
+ },
+ {
+  "id": "nigeria-hits-1bn-monthly-diaspora-remittance",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:24.444001+00:00"
+ },
+ {
+  "id": "supercoin-seeks-kenyan-licence-facilitate-direct",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:28.959309+00:00"
+ },
+ {
+  "id": "alonso-calls-unity-chelsea-following-32",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:35.814681+00:00"
+ },
+ {
+  "id": "sanwoolu-tasks-lagos-council-leaders-accountability",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:40.068639+00:00"
+ },
+ {
+  "id": "fulham-block-calvin-basseys-january-transfer",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:44.448503+00:00"
+ },
+ {
+  "id": "semaform-foundation-unveils-ai-tool-help",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:50.671054+00:00"
+ },
+ {
+  "id": "alaves-end-real-madrids-winning-streak",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-29T17:59:54.737780+00:00"
  }
 ]
