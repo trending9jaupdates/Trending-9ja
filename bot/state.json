@@ -316,7 +316,17 @@
   "https://punchng.com/weak-governance-undermines-africas-global-influence-ex-envoy/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29",
   "https://www.vanguardngr.com/2026/11/the-big-mistakes-they-made-on-jimmy-odukoya/": "2026-11-29",
   "https://www.premiumtimesng.com/sports/nigeria-sports-news/928748-abua-emmanuel-emerge-champions-of-39th-dala-tennis-championship.html": "2026-11-29",
-  "https://www.bellanaija.com/2026/11/damilola-bolarinde-miss-international-africa-2026/": "2026-11-29"
+  "https://www.bellanaija.com/2026/11/damilola-bolarinde-miss-international-africa-2026/": "2026-11-29",
+  "https://punchng.com/2027-bauchi-nnpp-gov-candidate-promises-new-minimum-wage/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29",
+  "https://www.vanguardngr.com/2026/11/hull-city-stun-crystal-palace-as-mcburnie-inspires-3-2-victory/": "2026-11-29",
+  "https://nairametrics.com/2026/11/29/fccpc-summons-air-peace-united-nigeria-airlines-over-festive-airfare-hikes/": "2026-11-29",
+  "https://punchng.com/2027-akume-ortom-lead-benue-coalition-targeting-two-million-votes-for-tinubu/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29",
+  "https://www.vanguardngr.com/2026/11/maddison-brace-fires-tottenham-past-10-man-sunderland/": "2026-11-29",
+  "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss": "2026-11-29",
+  "https://punchng.com/2027-tinubu-deserves-re-election-to-build-stronger-economy-oyetola/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29",
+  "https://punchng.com/2027-gombe-gov-seeks-religious-leaders-support-for-peaceful-elections/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29",
+  "https://punchng.com/ndc-expels-kwara-central-senatorial-candidate-for-backing-abdulrazaq/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29",
+  "https://punchng.com/600-nigerian-soldiers-complete-counter-insurgency-training-in-india/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-29"
  },
  "published": [
   {
@@ -1004,14 +1014,7 @@
   "british-adventurer-karl-bushby-completes-28year"
  ],
  "thin_report": "2026-11-29",
- "pending_share": [
-  {
-   "id": "nigeria-hits-1bn-monthly-diaspora-remittance",
-   "title": "Nigeria Hits $1bn Monthly Diaspora Remittance Target, Targets $1.5bn by 2027",
-   "category": "Business",
-   "ts": "2026-11-28T00:37:50.400005+01:00"
-  }
- ],
+ "pending_share": [],
  "targets_available": [
   "telegram"
  ],
@@ -1365,7 +1368,56 @@
    "telegram": "2026-11-29T07:49:25.069975+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "mtn-telkom-reopen-south-africa-acquisition": [
+   "telegram"
+  ],
+  "three-inmates-die-two-escape-kwara": [
+   "telegram"
+  ],
+  "ireland-end-shortstay-visa-waiver-scheme": [
+   "telegram"
+  ],
+  "entertainment-week-africa-marks-5th-anniversary": [
+   "telegram"
+  ],
+  "listed-nigerian-manufacturers-spend-n842bn-energy": [
+   "telegram"
+  ],
+  "inec-deploys-automated-tools-fight-ai": [
+   "telegram"
+  ],
+  "ibb-abdulsalami-endorse-tinubu-ahead-2027": [
+   "telegram"
+  ],
+  "uk-welfare-department-shuts-down-online": [
+   "telegram"
+  ],
+  "emmanuel-emegha-chelseas-inform-forward-with": [
+   "telegram"
+  ],
+  "nigeria-hits-1bn-monthly-diaspora-remittance": [
+   "telegram"
+  ],
+  "supercoin-seeks-kenyan-licence-facilitate-direct": [
+   "telegram"
+  ],
+  "alonso-calls-unity-chelsea-following-32": [
+   "telegram"
+  ],
+  "sanwoolu-tasks-lagos-council-leaders-accountability": [
+   "telegram"
+  ],
+  "fulham-block-calvin-basseys-january-transfer": [
+   "telegram"
+  ],
+  "semaform-foundation-unveils-ai-tool-help": [
+   "telegram"
+  ],
+  "alaves-end-real-madrids-winning-streak": [
+   "telegram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

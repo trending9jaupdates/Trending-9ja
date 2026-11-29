@@ -1,13 +1,55 @@
 {
- "pending": [
-  {
-   "id": "nigeria-hits-1bn-monthly-diaspora-remittance",
-   "title": "Nigeria Hits $1bn Monthly Diaspora Remittance Target, Targets $1.5bn by 2027",
-   "category": "Business",
-   "ts": "2026-11-28T00:37:50.400005+01:00"
-  }
- ],
- "approved": {},
+ "pending": [],
+ "approved": {
+  "mtn-telkom-reopen-south-africa-acquisition": [
+   "telegram"
+  ],
+  "three-inmates-die-two-escape-kwara": [
+   "telegram"
+  ],
+  "ireland-end-shortstay-visa-waiver-scheme": [
+   "telegram"
+  ],
+  "entertainment-week-africa-marks-5th-anniversary": [
+   "telegram"
+  ],
+  "listed-nigerian-manufacturers-spend-n842bn-energy": [
+   "telegram"
+  ],
+  "inec-deploys-automated-tools-fight-ai": [
+   "telegram"
+  ],
+  "ibb-abdulsalami-endorse-tinubu-ahead-2027": [
+   "telegram"
+  ],
+  "uk-welfare-department-shuts-down-online": [
+   "telegram"
+  ],
+  "emmanuel-emegha-chelseas-inform-forward-with": [
+   "telegram"
+  ],
+  "nigeria-hits-1bn-monthly-diaspora-remittance": [
+   "telegram"
+  ],
+  "supercoin-seeks-kenyan-licence-facilitate-direct": [
+   "telegram"
+  ],
+  "alonso-calls-unity-chelsea-following-32": [
+   "telegram"
+  ],
+  "sanwoolu-tasks-lagos-council-leaders-accountability": [
+   "telegram"
+  ],
+  "fulham-block-calvin-basseys-january-transfer": [
+   "telegram"
+  ],
+  "semaform-foundation-unveils-ai-tool-help": [
+   "telegram"
+  ],
+  "alaves-end-real-madrids-winning-streak": [
+   "telegram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -85,5 +127,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T07:54:22.256851+00:00"
+ "updated": "2026-11-29T18:58:27.993531+01:00"
 }

@@ -1,11 +1,5 @@
 [
  {
-  "job": "mw60xrqw-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `edo-state-varsity-top-medical-graduate`",
-  "at": "2026-11-07T07:30:31.654256+01:00"
- },
- {
   "job": "mw63ce73-share.json",
   "ok": true,
   "message": "Approved 3 stories for sharing to telegram, newsletter",
@@ -358,5 +352,11 @@
   "ok": true,
   "message": "Skipped sharing for 1 story",
   "at": "2026-11-29T08:54:19.442479+01:00"
+ },
+ {
+  "job": "mx1jmi6l-share.json",
+  "ok": true,
+  "message": "Approved 16 stories for sharing to telegram",
+  "at": "2026-11-29T18:57:34.652600+01:00"
  }
 ]
