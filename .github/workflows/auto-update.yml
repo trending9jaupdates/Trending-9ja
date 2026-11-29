@@ -3,6 +3,7 @@ name: Auto update site
 on:
   schedule:
     - cron: '20 */3 * * *'      # every 3 hours (UTC)
+    - cron: '15 19 * * *'       # 8:15pm Nigerian time: builds the daily email just before 9pm
   push:
     paths:
       - 'bot/inbox/*.json'     # instructions sent from the admin page
