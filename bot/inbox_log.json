@@ -1,161 +1,5 @@
 [
  {
-  "job": "mw1q9uq2-share.json",
-  "ok": true,
-  "message": "Approved 1 story for sharing to telegram",
-  "at": "2026-11-04T07:20:54.217686+01:00"
- },
- {
-  "job": "mw1qajq0-share.json",
-  "ok": true,
-  "message": "Approved 2 stories for sharing to telegram, newsletter",
-  "at": "2026-11-04T07:21:24.864448+01:00"
- },
- {
-  "job": "mw1x84u1-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `us-midterms-democrats-win-texas-governor`",
-  "at": "2026-11-04T11:24:47.081386+01:00"
- },
- {
-  "job": "mw1z53je-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `us-midterms-democrats-win-texas-governor`",
-  "at": "2026-11-04T11:29:16.407749+01:00"
- },
- {
-  "job": "mw1zrgwn-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `nigerianborn-scholar-dapo-akande-elected-icj`",
-  "at": "2026-11-04T11:46:40.556972+01:00"
- },
- {
-  "job": "mw1ztfpj-share.json",
-  "ok": true,
-  "message": "Approved 1 story for sharing to telegram",
-  "at": "2026-11-04T14:14:54.119463+01:00"
- },
- {
-  "job": "mw2526mz-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `west-ham-appoint-former-captain-scott`",
-  "at": "2026-11-04T14:14:54.150811+01:00"
- },
- {
-  "job": "mw25pv3h-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `elon-musk-reacts-with-joke-huge`",
-  "at": "2026-11-04T14:33:18.472118+01:00"
- },
- {
-  "job": "mw25yh1i-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `tinubu-asks-senate-approve-77bn-external`",
-  "at": "2026-11-04T14:40:00.618367+01:00"
- },
- {
-  "job": "mw268y51-share.json",
-  "ok": true,
-  "message": "Approved 4 stories for sharing to telegram",
-  "at": "2026-11-04T14:48:04.359450+01:00"
- },
- {
-  "job": "mw2nhxyv-share.json",
-  "ok": true,
-  "message": "Approved 1 story for sharing to telegram",
-  "at": "2026-11-04T22:50:57.227990+01:00"
- },
- {
-  "job": "mw3lw9er-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `wike-defends-high-abuja-billboard-rates`",
-  "at": "2026-11-05T14:53:56.218402+01:00"
- },
- {
-  "job": "mw3okogk-share.json",
-  "ok": true,
-  "message": "Approved 1 story for sharing to telegram",
-  "at": "2026-11-05T16:08:54.870113+01:00"
- },
- {
-  "job": "mw3zyaqy-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `tinubu-set-visit-akwa-ibom-rivers`",
-  "at": "2026-11-05T21:27:27.367032+01:00"
- },
- {
-  "job": "mw4igtgb-share.json",
-  "ok": true,
-  "message": "Approved 4 stories for sharing to telegram",
-  "at": "2026-11-06T06:05:42.742509+01:00"
- },
- {
-  "job": "mw4jzdll-post.json",
-  "ok": true,
-  "message": "Published: Democrats Sweep 2026 US Midterms: Historic Blue Wave Flips Senate, House and Key Governorships in Rebuke to Trump (`democrats-sweep-2026-us-midterms-historic`)",
-  "at": "2026-11-06T06:48:11.067352+01:00"
- },
- {
-  "job": "mw4w6s2c-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `2026-projected-be-secondhottest-year-record`",
-  "at": "2026-11-06T12:29:48.601654+01:00"
- },
- {
-  "job": "mw4wasef-share.json",
-  "ok": true,
-  "message": "Approved 2 stories for sharing to telegram, newsletter",
-  "at": "2026-11-06T12:32:52.089058+01:00"
- },
- {
-  "job": "mw52yc8x-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `daily-living-costs-drove-us-midterm`",
-  "at": "2026-11-06T15:39:13.844367+01:00"
- },
- {
-  "job": "mw55khi9-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `australia-releases-official-fees-citizenship-applications`",
-  "at": "2026-11-06T16:52:26.195226+01:00"
- },
- {
-  "job": "mw5b5e0f-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `customs-releases-98-stranded-power-grid`",
-  "at": "2026-11-06T19:28:38.709889+01:00"
- },
- {
-  "job": "mw5blkfe-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `group-rallies-southsouth-youths-women-tinubu`",
-  "at": "2026-11-06T19:41:12.870889+01:00"
- },
- {
-  "job": "mw5bs7x5-post.json",
-  "ok": true,
-  "message": "Published: FG Begins ₦50,000 Monthly Relief Payments Under NERSI — No Application, No Fee (`fg-begins-50000-monthly-relief-payments`)",
-  "at": "2026-11-06T19:46:25.226875+01:00"
- },
- {
-  "job": "mw5bu0xl-share.json",
-  "ok": true,
-  "message": "Approved 5 stories for sharing to telegram, newsletter",
-  "at": "2026-11-06T19:47:45.269731+01:00"
- },
- {
-  "job": "mw5nqcyo-share.json",
-  "ok": true,
-  "message": "Approved 2 stories for sharing to telegram",
-  "at": "2026-11-07T01:20:47.943599+01:00"
- },
- {
-  "job": "mw60qwsx-image.json",
-  "ok": true,
-  "message": "Picture changed (new picture): `mr-macaroni-speaks-missing-lucrative-jobs`",
-  "at": "2026-11-07T07:25:13.282739+01:00"
- },
- {
   "job": "mw60xrqw-image.json",
   "ok": true,
   "message": "Picture changed (new picture): `edo-state-varsity-top-medical-graduate`",
@@ -358,5 +202,161 @@
   "ok": true,
   "message": "Approved 26 stories for sharing to telegram",
   "at": "2026-11-25T08:35:38.666672+01:00"
+ },
+ {
+  "job": "mx1jl94x-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.439998+01:00"
+ },
+ {
+  "job": "mx1jlabx-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440128+01:00"
+ },
+ {
+  "job": "mx1jlbat-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440252+01:00"
+ },
+ {
+  "job": "mx1jlc8n-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440353+01:00"
+ },
+ {
+  "job": "mx1jlgxa-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440451+01:00"
+ },
+ {
+  "job": "mx1jliib-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440547+01:00"
+ },
+ {
+  "job": "mx1jljep-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440644+01:00"
+ },
+ {
+  "job": "mx1jll4b-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440740+01:00"
+ },
+ {
+  "job": "mx1jlm0u-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440837+01:00"
+ },
+ {
+  "job": "mx1jlpdu-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.440956+01:00"
+ },
+ {
+  "job": "mx1jlsiv-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441053+01:00"
+ },
+ {
+  "job": "mx1jltsr-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441146+01:00"
+ },
+ {
+  "job": "mx1jluvs-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441239+01:00"
+ },
+ {
+  "job": "mx1jlvlr-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441332+01:00"
+ },
+ {
+  "job": "mx1jlwto-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441425+01:00"
+ },
+ {
+  "job": "mx1jlxus-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441518+01:00"
+ },
+ {
+  "job": "mx1jlysn-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441611+01:00"
+ },
+ {
+  "job": "mx1jlzn8-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441704+01:00"
+ },
+ {
+  "job": "mx1jm0hu-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441796+01:00"
+ },
+ {
+  "job": "mx1jm1cz-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.441890+01:00"
+ },
+ {
+  "job": "mx1jm29i-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.442009+01:00"
+ },
+ {
+  "job": "mx1jm5il-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.442107+01:00"
+ },
+ {
+  "job": "mx1jm6l1-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.442201+01:00"
+ },
+ {
+  "job": "mx1jm7px-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.442294+01:00"
+ },
+ {
+  "job": "mx1jm97w-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.442386+01:00"
+ },
+ {
+  "job": "mx1jm9wt-share.json",
+  "ok": true,
+  "message": "Skipped sharing for 1 story",
+  "at": "2026-11-29T08:54:19.442479+01:00"
  }
 ]
