@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-obis-ibadan-event-reception-means": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-atiku-tells-tinubu-prepare-handover": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "tinubu-fully-prepared-govern-nigeria-says": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "ibb-abdulsalami-endorse-tinubu-ahead-2027",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "uk-welfare-department-shuts-down-online",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "emmanuel-emegha-chelseas-inform-forward-with",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "nigeria-hits-1bn-monthly-diaspora-remittance",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-obis-ibadan-event-reception-means",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "2027-atiku-tells-tinubu-prepare-handover",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "tinubu-fully-prepared-govern-nigeria-says",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-11-30T15:03:35.422449+01:00"
+ "updated": "2026-11-30T14:04:50.869643+00:00"
 }

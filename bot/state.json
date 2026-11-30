@@ -1467,25 +1467,18 @@
   },
   "efcc-warns-job-applicants-against-fake": {
    "telegram": "2026-11-30T00:35:45.884180+00:00"
+  },
+  "2027-obis-ibadan-event-reception-means": {
+   "telegram": "2026-11-30T14:04:36.397380+00:00"
+  },
+  "2027-atiku-tells-tinubu-prepare-handover": {
+   "telegram": "2026-11-30T14:04:41.516018+00:00"
+  },
+  "tinubu-fully-prepared-govern-nigeria-says": {
+   "telegram": "2026-11-30T14:04:47.866451+00:00"
   }
  },
- "approved_share": {
-  "2027-obis-ibadan-event-reception-means": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-atiku-tells-tinubu-prepare-handover": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "tinubu-fully-prepared-govern-nigeria-says": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

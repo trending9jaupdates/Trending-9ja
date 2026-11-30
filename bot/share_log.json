@@ -1,68 +1,5 @@
 [
  {
-  "id": "wimafrica-advocates-financial-access-women-leaders",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-10T08:10:15.176027+00:00"
- },
- {
-  "id": "canada-makes-rural-immigration-pathway-permanent",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-10T08:10:15.176053+00:00"
- },
- {
-  "id": "man-utd-consider-sacking-michael-carrick",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-10T08:10:15.176061+00:00"
- },
- {
-  "id": "jigawa-declares-public-holiday-president-tinubus",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-10T08:10:15.176068+00:00"
- },
- {
-  "id": "i-am-godfather-but-dont-meddle",
-  "target": "newsletter",
-  "ok": true,
-  "message": "email scheduled",
-  "at": "2026-11-10T08:10:15.176074+00:00"
- },
- {
-  "id": "active-telecom-subscriptions-nigeria-reach-200",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-10T10:46:13.201064+00:00"
- },
- {
-  "id": "cbn-automates-subnational-fiscal-data-collection",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-10T10:46:18.164093+00:00"
- },
- {
-  "id": "fg-launches-52500-minimum-monthly-pension",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-10T22:31:12.428880+00:00"
- },
- {
-  "id": "fg-plans-major-agricultural-reforms-lower",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:49:29.368406+00:00"
- },
- {
   "id": "fg-unveils-three-new-cng-infrastructure",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-11-30T00:35:48.884376+00:00"
+ },
+ {
+  "id": "2027-obis-ibadan-event-reception-means",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-30T14:04:36.397403+00:00"
+ },
+ {
+  "id": "2027-obis-ibadan-event-reception-means",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-30T14:04:39.397594+00:00"
+ },
+ {
+  "id": "2027-obis-ibadan-event-reception-means",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-30T14:04:39.397669+00:00"
+ },
+ {
+  "id": "2027-atiku-tells-tinubu-prepare-handover",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-30T14:04:41.516037+00:00"
+ },
+ {
+  "id": "2027-atiku-tells-tinubu-prepare-handover",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-30T14:04:44.516209+00:00"
+ },
+ {
+  "id": "2027-atiku-tells-tinubu-prepare-handover",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-30T14:04:44.516294+00:00"
+ },
+ {
+  "id": "tinubu-fully-prepared-govern-nigeria-says",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-11-30T14:04:47.866469+00:00"
+ },
+ {
+  "id": "tinubu-fully-prepared-govern-nigeria-says",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-30T14:04:50.866594+00:00"
+ },
+ {
+  "id": "tinubu-fully-prepared-govern-nigeria-says",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-11-30T14:04:50.866654+00:00"
  }
 ]
