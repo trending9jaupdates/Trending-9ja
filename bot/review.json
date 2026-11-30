@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "vfd-group-md-nonso-okpala-buys": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "efcc-warns-job-applicants-against-fake": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "listed-nigerian-manufacturers-spend-n842bn-energy",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "inec-deploys-automated-tools-fight-ai",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "ibb-abdulsalami-endorse-tinubu-ahead-2027",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "vfd-group-md-nonso-okpala-buys",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "efcc-warns-job-applicants-against-fake",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-11-30T01:34:34.452339+01:00"
+ "updated": "2026-11-30T00:35:48.886966+00:00"
 }

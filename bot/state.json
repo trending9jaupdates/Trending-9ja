@@ -1409,20 +1409,15 @@
   },
   "alaves-end-real-madrids-winning-streak": {
    "telegram": "2026-11-29T17:59:54.737764+00:00"
+  },
+  "vfd-group-md-nonso-okpala-buys": {
+   "telegram": "2026-11-30T00:35:41.203437+00:00"
+  },
+  "efcc-warns-job-applicants-against-fake": {
+   "telegram": "2026-11-30T00:35:45.884180+00:00"
   }
  },
- "approved_share": {
-  "vfd-group-md-nonso-okpala-buys": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "efcc-warns-job-applicants-against-fake": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
