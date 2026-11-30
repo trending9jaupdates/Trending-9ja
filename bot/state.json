@@ -318,7 +318,22 @@
   "https://punchng.com/ebola-lagos-tasks-private-hospitals-on-outbreak-preparedness/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
   "https://www.premiumtimesng.com/news/top-news/928908-inec-apc-disown-platform-publishing-purported-mock-election-results.html": "2026-11-30",
   "https://www.legit.ng/world/1743916-us-announces-date-render-visas-invalid-1-category-foreigners/": "2026-11-30",
-  "https://www.bellanaija.com/2026/11/funke-akindele-the-four-trailer-waje-bisola-chioma/": "2026-11-30"
+  "https://www.bellanaija.com/2026/11/funke-akindele-the-four-trailer-waje-bisola-chioma/": "2026-11-30",
+  "https://punchng.com/obis-igbo-summit-reception-wont-win-oyo-votes-apc-chieftain/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
+  "https://www.channelstv.com/2026/11/30/prepare-your-handover-notes-atiku-tells-tinubu-as-opposition-parties-meet-in-abuja/": "2026-11-30",
+  "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss": "2026-11-30",
+  "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss": "2026-11-30",
+  "https://punchng.com/obi-blames-vote-buying-for-rising-poverty-denies-taking-kickbacks/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
+  "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss": "2026-11-30",
+  "https://punchng.com/2027-atiku-rallies-opposition-against-apc-tells-tinubu-to-prepare-handover/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
+  "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss": "2026-11-30",
+  "https://punchng.com/spains-pm-sanchez-resigns-as-socialist-leader-after-election-defeat/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
+  "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss": "2026-11-30",
+  "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss": "2026-11-30",
+  "https://punchng.com/lagos-pdp-suspends-campaigns-for-five-days-over-adebules-death/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
+  "https://punchng.com/rita-edochie-debunks-claims-linking-pete-edochies-cancer-to-sex-deprivation/?utm_source=rss.punchng.com&utm_medium=web": "2026-11-30",
+  "https://www.vanguardngr.com/2026/11/2027-prepare-your-handover-notes-atiku-tells-tinubu/": "2026-11-30",
+  "https://dailypost.ng/2026/11/30/tinubu-prepared-to-rule-nigeria-confirming-buharis-words-sgf-akume/": "2026-11-30"
  },
  "published": [
   {
@@ -707,6 +722,33 @@
    "ts": "2026-11-30T01:28:43.805187+01:00",
    "ng": true,
    "src_title": "EFCC warns applicants against fake recruitment updates"
+  },
+  {
+   "id": "2027-obis-ibadan-event-reception-means",
+   "date": "2026-11-30",
+   "title": "2027: Obi’s Ibadan Event Reception Means Nothing In Oyo — APC Chieftain",
+   "category": "Politics",
+   "ts": "2026-11-30T14:59:36.632898+01:00",
+   "ng": true,
+   "src_title": "Obi’s Igbo summit reception won’t win Oyo votes — APC chieftain"
+  },
+  {
+   "id": "2027-atiku-tells-tinubu-prepare-handover",
+   "date": "2026-11-30",
+   "title": "2027: Atiku Tells Tinubu to Prepare Handover Notes as Opposition Meets in Abuja",
+   "category": "Politics",
+   "ts": "2026-11-30T15:00:27.496797+01:00",
+   "ng": true,
+   "src_title": "2027: ‘Prepare your handover notes,’ Atiku tells Tinubu"
+  },
+  {
+   "id": "tinubu-fully-prepared-govern-nigeria-says",
+   "date": "2026-11-30",
+   "title": "Tinubu Fully Prepared to Govern Nigeria, Says SGF Akume",
+   "category": "Politics",
+   "ts": "2026-11-30T15:03:35.422384+01:00",
+   "ng": true,
+   "src_title": "Tinubu prepared to rule Nigeria, confirmed Buhari's words - SGF Akume"
   }
  ],
  "retries": {
@@ -917,10 +959,12 @@
   "67dff9c75e10a843fdaba6d88eb613e5",
   "8d9509200b6eb2e7aee69c5a44a5439e",
   "8de9a2ba497939dd5251e9a43f046d67",
+  "9db5886665b1b1a14c3c429d48766c4b",
   "a2783d1a9376aaa176437155ae57db05",
   "a380246cbe47afc4d0c1fb2350a6782c",
   "ab60b851959dbcec36755f89597d09e3",
   "d4df0b93bf1b361c23485b06685c7813",
+  "d76d28d75cd4c2d0468251fef2d9b5b8",
   "ff162aabdfd328537e07dc11888febe4"
  ],
  "telegram_posted": [
@@ -1425,7 +1469,23 @@
    "telegram": "2026-11-30T00:35:45.884180+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "2027-obis-ibadan-event-reception-means": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-atiku-tells-tinubu-prepare-handover": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "tinubu-fully-prepared-govern-nigeria-says": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1563,6 +1623,6 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-11-30": 2
+  "2026-11-30": 5
  }
 }

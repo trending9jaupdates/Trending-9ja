@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-obis-ibadan-event-reception-means": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-atiku-tells-tinubu-prepare-handover": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "tinubu-fully-prepared-govern-nigeria-says": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T01:26:44.589299+00:00"
+ "updated": "2026-11-30T15:03:35.422449+01:00"
 }
