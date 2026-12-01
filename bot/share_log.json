@@ -1,47 +1,5 @@
 [
  {
-  "id": "fg-unveils-three-new-cng-infrastructure",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:49:37.948159+00:00"
- },
- {
-  "id": "australia-details-age-brackets-exempt-from",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:49:44.112740+00:00"
- },
- {
-  "id": "opay-moniepoint-process-combined-644bn-fintech",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:49:48.742319+00:00"
- },
- {
-  "id": "tinubu-asks-reps-approve-n1079tn-foreign",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:49:53.026778+00:00"
- },
- {
-  "id": "cardiff-residents-oppose-latenight-license-extension",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:49:57.411594+00:00"
- },
- {
-  "id": "rtifn-leaders-edward-onoja-take-tinubus",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-12T01:50:02.382118+00:00"
- },
- {
   "id": "armenia-announces-age-limit-requirements-foreigners",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-11-30T14:04:50.866654+00:00"
+ },
+ {
+  "id": "us-delivers-new-military-hardware-nigeria",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-01T06:01:24.147038+00:00"
+ },
+ {
+  "id": "us-delivers-new-military-hardware-nigeria",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-01T06:01:27.147183+00:00"
+ },
+ {
+  "id": "us-delivers-new-military-hardware-nigeria",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-01T06:01:27.147264+00:00"
+ },
+ {
+  "id": "unilever-nigeria-rewards-haulage-partners-drivers",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-01T06:01:29.876986+00:00"
+ },
+ {
+  "id": "unilever-nigeria-rewards-haulage-partners-drivers",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-01T06:01:32.877125+00:00"
+ },
+ {
+  "id": "unilever-nigeria-rewards-haulage-partners-drivers",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-01T06:01:32.877187+00:00"
  }
 ]
