@@ -1254,8 +1254,7 @@ def clean_page(t):
 def apply_site_changes(dry=False):
     """Once: remove ESN + Monetag, rename Football to Sports. Safe to run again."""
     idx = read(ROOT / "index.html")
-    done = ((ROOT / "sports.html").exists() and "esnPopup" not in idx and 'name="monetag"' not in idx
-            and "MONETAG_CONFIG = {}" in read(ROOT / "assets" / "config.js"))
+    done = (ROOT / "sports.html").exists() and "esnPopup" not in idx
     if done:
         return False
     if dry:
@@ -1441,8 +1440,16 @@ _AD_SCRIPT = re.compile(r'<script async src="https://pagead2\.googlesyndication\
 def apply_adsense():
     """Puts the AdSense verification code straight into every page's HTML (what Google's crawler reads)."""
     client = (CFG.get("adsense_client") or "").strip()
-    if not client:
-        return None
+    if not client:  # not using AdSense: remove the tags from every page
+        gone = 0
+        for p in list(ROOT.glob("*.html")) + list((ROOT / "news").glob("*.html")) + [BOT / "story_template.html"]:
+            if p.exists():
+                t = read(p)
+                t2 = _AD_SCRIPT.sub("", _AD_META.sub("", t))
+                if t2 != t:
+                    write(p, t2)
+                    gone += 1
+        return gone or None
     if not ADSENSE_RE.match(client):
         log("!! adsense_client in config.json is not a valid publisher ID (it looks like ca-pub-1234567890123456)")
         return None
@@ -1788,6 +1795,83 @@ def apply_content_fixes(state, today):
     return notes
 
 
+
+# --------------------------------------------------------------------------- Monetag (ads) - controlled from bot/config.json
+MONETAG_JS = "  // ---- Monetag (bot-managed) ----\n  (function () {\n    var M = window.MONETAG_CONFIG || {};\n    if (!M.enabled) return;\n    var path = location.pathname;\n    var inNews = path.indexOf('/news/') >= 0;\n    var isHome = path === '/' || /(^|\\/)index\\.html$/.test(path) || /\\/Trending-9ja\\/?$/.test(path);\n    var art = document.getElementsByClassName('full-post')[0];\n    if (inNews) {\n      if (!art) return;\n      var words = (art.textContent || '').replace(/\\s+/g, ' ').trim().split(' ').length;\n      if (words < (M.minWords || 150)) return;            // thin pages get no ads\n    }\n    var S = M.sponsored || {};\n    function has(e, re) { return re.test((e && e.className) || ''); }\n    function skip(p) {\n      for (var e = p; e && e !== art; e = e.parentNode) {\n        if (has(e, /(^|\\s)(prev-box|listen-box|share|update-box|nl-box|signup-box|related|sources|credit|meta)(\\s|$)/)) return true;\n      }\n      return false;\n    }\n    function line() {\n      var d = document.createElement('div'); d.className = 'sponsor-line';\n      var l = document.createElement('span'); l.textContent = S.label || 'Sponsored';\n      var a = document.createElement('a'); a.href = S.url; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';\n      a.textContent = S.text || 'Learn more';\n      d.appendChild(l); d.appendChild(a); return d;\n    }\n    function feedCard() {\n      var c = document.createElement('article'); c.className = 'post-card sponsored-card';\n      var a = document.createElement('a'); a.className = 'card-link'; a.href = S.url; a.target = '_blank';\n      a.rel = 'sponsored nofollow noopener'; a.setAttribute('aria-label', S.label || 'Sponsored');\n      var ph = document.createElement('div'); ph.className = 'ph sp-ph'; ph.textContent = S.text || 'Learn more';\n      var b = document.createElement('div'); b.className = 'post-content';\n      var t = document.createElement('span'); t.className = 'category-tag'; t.textContent = S.label || 'Sponsored';\n      b.appendChild(t); c.appendChild(a); c.appendChild(ph); c.appendChild(b); return c;\n    }\n    if (inNews && S.url) {\n      var ps = [].filter.call(art.getElementsByTagName('p'), function (p) { return !skip(p); });\n      var n = S.afterParagraph || 3;\n      var at = ps[Math.min(n - 1, ps.length - 1)];\n      if (at && at.parentNode) at.parentNode.insertBefore(line(), at.nextSibling);\n      if (S.afterStory && ps.length > n + 2) {\n        var last = ps[ps.length - 1];\n        if (last.parentNode) last.parentNode.insertBefore(line(), last.nextSibling);\n      }\n    }\n    if (!inNews && S.url && S.feedEvery > 0) {\n      var grids = document.getElementsByClassName('posts-grid'), placed = 0, max = S.feedMax || 2;\n      for (var g = 0; g < grids.length && placed < max; g++) {\n        var cards = [].filter.call(grids[g].children, function (c) { return has(c, /(^|\\s)post-card(\\s|$)/) && c.style.display !== 'none'; });\n        for (var i = S.feedEvery - 1; i < cards.length && placed < max; i += S.feedEvery) {\n          if (cards[i].parentNode) { cards[i].parentNode.insertBefore(feedCard(), cards[i].nextSibling); placed++; }\n        }\n      }\n    }\n    (M.zones || []).forEach(function (z) {\n      if (!z || !z.zone || !z.src) return;\n      var on = z.on || 'story_open';\n      if (on === 'story_open' && !inNews) return;\n      if (on === 'home' && !isHome) return;\n      var sc = document.createElement('script'); sc.dataset.zone = z.zone; sc.src = z.src; sc.async = true;\n      (document.body || document.documentElement).appendChild(sc);\n    });\n  })();\n  // ---- end Monetag ----\n"
+MONETAG_CSS = '\n/* ===== sponsored card ===== */\n.sponsored-card .sp-ph{height:200px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font-size:1.1rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#4a4a4a,#7a7a7a)}\n.sponsored-card .category-tag{background:#777}\n'
+_MT_META = re.compile(r'<meta name="monetag" content="[^"]*">')
+
+
+def _monetag_block(m):
+    s = m.get("sponsored") or {}
+    obj = {"enabled": bool(m.get("enabled"))}
+    if obj["enabled"]:
+        obj.update({
+            "minWords": int(m.get("min_story_words", 150)),
+            "sponsored": {"url": s.get("url", ""), "label": s.get("label", "Sponsored"), "text": s.get("text", "Learn more"),
+                          "afterParagraph": int(s.get("after_paragraph", 3)), "afterStory": bool(s.get("after_story", True)),
+                          "feedEvery": int(s.get("feed_every", 0)), "feedMax": int(s.get("feed_max", 2))},
+            "zones": [{"zone": str(z.get("zone", "")), "src": z.get("src", ""), "on": z.get("on", "story_open")}
+                      for z in (m.get("zones") or [])
+                      if z.get("zone") and str(z.get("src", "")).startswith("https://") and z.get("on", "story_open") != "off"]})
+    return ("/* ===== MONETAG (managed by the bot - edit bot/config.json, not this file) ===== */\n"
+            "var MONETAG_CONFIG = " + json.dumps(obj, indent=2, ensure_ascii=False) + ";\n/* ===== END MONETAG ===== */")
+
+
+def apply_monetag():
+    """Writes the Monetag settings from bot/config.json into the site: config.js, the loader in site.js,
+    the verification tag in every page. 'enabled': false switches everything off again."""
+    m = CFG.get("monetag")
+    if m is None:
+        return None
+    changed = 0
+    block = _monetag_block(m)
+    cj = ROOT / "assets" / "config.js"
+    if cj.exists():
+        t = read(cj)
+        if "===== MONETAG (managed" in t:
+            new = re.sub(r"/\* ===== MONETAG \(managed.*?===== END MONETAG ===== \*/", lambda _: block, t, flags=re.S)
+        else:
+            new = re.sub(r"/\* ===== MONETAG ADS =====.*?\n\};", lambda _: block, t, count=1, flags=re.S)
+            if new == t:
+                new = re.sub(r"var MONETAG_CONFIG = \{\};[^\n]*", lambda _: block, t, count=1)
+            if new == t:
+                new = t.rstrip() + "\n\n" + block + "\n"
+        if new != t:
+            write(cj, new)
+            changed += 1
+    sj = ROOT / "assets" / "site.js"
+    if sj.exists():
+        t = read(sj)
+        if "// ---- Monetag (bot-managed) ----" in t:
+            new = re.sub(r"  // ---- Monetag \(bot-managed\) ----.*?  // ---- end Monetag ----\n", lambda _: MONETAG_JS, t, flags=re.S)
+        else:
+            i = t.find("  // ---- cookie notice ----")
+            new = (t[:i] + MONETAG_JS + "\n" + t[i:]) if i >= 0 else t + "\n" + MONETAG_JS
+        if new != t:
+            write(sj, new)
+            changed += 1
+    css = ROOT / "assets" / "style.css"
+    if css.exists() and "sponsored card" not in read(css):
+        write(css, read(css) + MONETAG_CSS)
+        changed += 1
+    tag = (m.get("verification_meta") or "").strip()
+    want = f'<meta name="monetag" content="{tag}">' if (m.get("enabled") and tag) else ""
+    for p in list(ROOT.glob("*.html")) + list((ROOT / "news").glob("*.html")) + [BOT / "story_template.html"]:
+        if not p.exists():
+            continue
+        t = read(p)
+        if "<head>" not in t or 'name="robots" content="noindex' in t:
+            continue
+        new = _MT_META.sub("", t)
+        if want:
+            new = new.replace("<head>", "<head>" + want, 1)
+        if new != t:
+            write(p, new)
+            changed += 1
+    return changed
+
+
 # --------------------------------------------------------------------------- drafts, gist, summary
 def save_draft(s, reason):
     s = dict(s, reason=reason, created=tz_now().date().isoformat())
@@ -2018,7 +2102,11 @@ def main(argv=None):
             summary.append(f"- Newsletter signup box added or updated on {nl_changed} files.")
         ad_changed = apply_adsense()
         if ad_changed:
-            summary.append(f"- AdSense code added to {ad_changed} files (every page and ads.txt).")
+            summary.append(f"- AdSense code {'added to' if (CFG.get('adsense_client') or '').strip() else 'removed from'} {ad_changed} files.")
+        mt_changed = apply_monetag()
+        if mt_changed:
+            summary.append(f"- Monetag settings applied ({mt_changed} files updated; "
+                           f"{'ON' if (CFG.get('monetag') or {}).get('enabled') else 'OFF'}).")
         swapped = cleanup_images(CFG.get("image_cleanup", "hotlinks"))
         if swapped:
             summary.append(f"- Replaced pictures taken from other sites with headline cards on {len(swapped)} stories: "

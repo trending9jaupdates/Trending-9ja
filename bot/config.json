@@ -30,7 +30,7 @@
   "min_story_words": 150,
   "thin_story_words": 90,
   "image_cleanup": "hotlinks",
-  "adsense_client": "ca-pub-5090928492295048",
+  "adsense_client": "",
   "share_mode": "auto",
   "auto_targets": [
     "telegram",
@@ -48,5 +48,26 @@
   "commons_fallback": true,
   "newsletter_build_hour": 20,
   "newsletter_send_hour": 21,
-  "newsletter_max_stories": 15
+  "newsletter_max_stories": 15,
+  "monetag": {
+    "enabled": true,
+    "verification_meta": "b4feaa9e2a1b94b587d32b5c2c26b69c",
+    "min_story_words": 150,
+    "sponsored": {
+      "url": "https://uplcm.com/4/12034916",
+      "label": "Sponsored",
+      "text": "Discover today’s top trending offers →",
+      "after_paragraph": 3,
+      "after_story": true,
+      "feed_every": 8,
+      "feed_max": 2
+    },
+    "zones": [
+      {
+        "zone": "12034912",
+        "src": "https://n6wxm.com/vignette.min.js",
+        "on": "story_open"
+      }
+    ]
+  }
 }
