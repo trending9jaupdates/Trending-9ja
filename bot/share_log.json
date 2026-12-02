@@ -1,26 +1,5 @@
 [
  {
-  "id": "arokodare-scores-brace-super-eagles-beat",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-15T22:46:35.717281+00:00"
- },
- {
-  "id": "afcon-2027-qualifier-ric-chelle-praises",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-15T22:46:39.846655+00:00"
- },
- {
-  "id": "tonto-dikeh-dedicates-new-church-building",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-15T22:46:44.007033+00:00"
- },
- {
   "id": "denmark-defeat-portugal-41-first-match",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-02T02:52:01.285075+00:00"
+ },
+ {
+  "id": "nsc-promises-overseas-training-revive-nigerian",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-02T03:07:39.069350+00:00"
+ },
+ {
+  "id": "nsc-promises-overseas-training-revive-nigerian",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-02T03:07:42.069492+00:00"
+ },
+ {
+  "id": "nsc-promises-overseas-training-revive-nigerian",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-02T03:07:42.069550+00:00"
  }
 ]

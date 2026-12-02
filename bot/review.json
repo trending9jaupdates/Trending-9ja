@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nsc-promises-overseas-training-revive-nigerian": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "semaform-foundation-unveils-ai-tool-help",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "alaves-end-real-madrids-winning-streak",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nsc-promises-overseas-training-revive-nigerian",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-02T04:06:32.452463+01:00"
+ "updated": "2026-12-02T03:07:42.071993+00:00"
 }
