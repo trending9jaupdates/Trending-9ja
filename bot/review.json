@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "apc-cuts-rally-directorate-attendance-60": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "futo-vc-prof-dozie-highlights-land": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "oluwafemiayo-claims-double-gold-world-para": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "alonso-calls-unity-chelsea-following-32",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "sanwoolu-tasks-lagos-council-leaders-accountability",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "fulham-block-calvin-basseys-january-transfer",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "semaform-foundation-unveils-ai-tool-help",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "apc-cuts-rally-directorate-attendance-60",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "futo-vc-prof-dozie-highlights-land",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "oluwafemiayo-claims-double-gold-world-para",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-02T03:50:43.243012+01:00"
+ "updated": "2026-12-02T02:52:01.287825+00:00"
 }

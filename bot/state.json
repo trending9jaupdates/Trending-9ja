@@ -1428,25 +1428,18 @@
   },
   "unilever-nigeria-rewards-haulage-partners-drivers": {
    "telegram": "2026-12-01T06:01:29.876969+00:00"
+  },
+  "apc-cuts-rally-directorate-attendance-60": {
+   "telegram": "2026-12-02T02:51:49.882312+00:00"
+  },
+  "futo-vc-prof-dozie-highlights-land": {
+   "telegram": "2026-12-02T02:51:54.347935+00:00"
+  },
+  "oluwafemiayo-claims-double-gold-world-para": {
+   "telegram": "2026-12-02T02:51:58.284855+00:00"
   }
  },
- "approved_share": {
-  "apc-cuts-rally-directorate-attendance-60": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "futo-vc-prof-dozie-highlights-land": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "oluwafemiayo-claims-double-gold-world-para": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
