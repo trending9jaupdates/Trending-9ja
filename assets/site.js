@@ -59,6 +59,73 @@
     cs.forEach(function (c) { if (c.dataset.date < top) c.style.display = 'none'; });
   })();
 
+  // ---- Monetag (bot-managed) ----
+  (function () {
+    var M = window.MONETAG_CONFIG || {};
+    if (!M.enabled) return;
+    var path = location.pathname;
+    var inNews = path.indexOf('/news/') >= 0;
+    var isHome = path === '/' || /(^|\/)index\.html$/.test(path) || /\/Trending-9ja\/?$/.test(path);
+    var art = document.getElementsByClassName('full-post')[0];
+    if (inNews) {
+      if (!art) return;
+      var words = (art.textContent || '').replace(/\s+/g, ' ').trim().split(' ').length;
+      if (words < (M.minWords || 150)) return;            // thin pages get no ads
+    }
+    var S = M.sponsored || {};
+    function has(e, re) { return re.test((e && e.className) || ''); }
+    function skip(p) {
+      for (var e = p; e && e !== art; e = e.parentNode) {
+        if (has(e, /(^|\s)(prev-box|listen-box|share|update-box|nl-box|signup-box|related|sources|credit|meta)(\s|$)/)) return true;
+      }
+      return false;
+    }
+    function line() {
+      var d = document.createElement('div'); d.className = 'sponsor-line';
+      var l = document.createElement('span'); l.textContent = S.label || 'Sponsored';
+      var a = document.createElement('a'); a.href = S.url; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';
+      a.textContent = S.text || 'Learn more';
+      d.appendChild(l); d.appendChild(a); return d;
+    }
+    function feedCard() {
+      var c = document.createElement('article'); c.className = 'post-card sponsored-card';
+      var a = document.createElement('a'); a.className = 'card-link'; a.href = S.url; a.target = '_blank';
+      a.rel = 'sponsored nofollow noopener'; a.setAttribute('aria-label', S.label || 'Sponsored');
+      var ph = document.createElement('div'); ph.className = 'ph sp-ph'; ph.textContent = S.text || 'Learn more';
+      var b = document.createElement('div'); b.className = 'post-content';
+      var t = document.createElement('span'); t.className = 'category-tag'; t.textContent = S.label || 'Sponsored';
+      b.appendChild(t); c.appendChild(a); c.appendChild(ph); c.appendChild(b); return c;
+    }
+    if (inNews && S.url) {
+      var ps = [].filter.call(art.getElementsByTagName('p'), function (p) { return !skip(p); });
+      var n = S.afterParagraph || 3;
+      var at = ps[Math.min(n - 1, ps.length - 1)];
+      if (at && at.parentNode) at.parentNode.insertBefore(line(), at.nextSibling);
+      if (S.afterStory && ps.length > n + 2) {
+        var last = ps[ps.length - 1];
+        if (last.parentNode) last.parentNode.insertBefore(line(), last.nextSibling);
+      }
+    }
+    if (!inNews && S.url && S.feedEvery > 0) {
+      var grids = document.getElementsByClassName('posts-grid'), placed = 0, max = S.feedMax || 2;
+      for (var g = 0; g < grids.length && placed < max; g++) {
+        var cards = [].filter.call(grids[g].children, function (c) { return has(c, /(^|\s)post-card(\s|$)/) && c.style.display !== 'none'; });
+        for (var i = S.feedEvery - 1; i < cards.length && placed < max; i += S.feedEvery) {
+          if (cards[i].parentNode) { cards[i].parentNode.insertBefore(feedCard(), cards[i].nextSibling); placed++; }
+        }
+      }
+    }
+    (M.zones || []).forEach(function (z) {
+      if (!z || !z.zone || !z.src) return;
+      var on = z.on || 'story_open';
+      if (on === 'story_open' && !inNews) return;
+      if (on === 'home' && !isHome) return;
+      var sc = document.createElement('script'); sc.dataset.zone = z.zone; sc.src = z.src; sc.async = true;
+      (document.body || document.documentElement).appendChild(sc);
+    });
+  })();
+  // ---- end Monetag ----
+
   // ---- cookie notice ----
   var bar = document.getElementById('cookieBar'), K = 'cookieOk', done = false;
   try { done = localStorage.getItem(K) === '1'; } catch (e) {}

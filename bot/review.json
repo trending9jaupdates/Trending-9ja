@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "apc-cuts-rally-directorate-attendance-60": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "futo-vc-prof-dozie-highlights-land": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "oluwafemiayo-claims-double-gold-world-para": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T09:01:10.416472+00:00"
+ "updated": "2026-12-02T03:50:43.243012+01:00"
 }

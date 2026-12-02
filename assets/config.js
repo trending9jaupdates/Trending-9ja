@@ -72,4 +72,25 @@ var NEWSLETTER_CONFIG = {
   placements: { feed: false, inPost: false, footer: true }   // set any to false to hide that box
 };
 
-var MONETAG_CONFIG = {};   /* Monetag removed */
+/* ===== MONETAG (managed by the bot - edit bot/config.json, not this file) ===== */
+var MONETAG_CONFIG = {
+  "enabled": true,
+  "minWords": 150,
+  "sponsored": {
+    "url": "https://uplcm.com/4/12034916",
+    "label": "Sponsored",
+    "text": "Discover today’s top trending offers →",
+    "afterParagraph": 3,
+    "afterStory": true,
+    "feedEvery": 8,
+    "feedMax": 2
+  },
+  "zones": [
+    {
+      "zone": "12034912",
+      "src": "https://n6wxm.com/vignette.min.js",
+      "on": "story_open"
+    }
+  ]
+};
+/* ===== END MONETAG ===== */
