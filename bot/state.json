@@ -308,7 +308,17 @@
   "https://punchng.com/nlc-demands-minimum-pension-affordable-healthcare-for-retirees-2/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
   "https://dailypost.ng/2026/12/02/hakimi-wins-2026-caf-player-of-the-year-in-lagos/": "2026-12-03",
   "https://www.premiumtimesng.com/regional/nnorth-east/929662-court-of-appeal-disqualifies-pantami-orders-fresh-pdp-governorship-primary.html": "2026-12-03",
-  "https://punchng.com/unical-students-empowered-with-digital-skills/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03"
+  "https://punchng.com/unical-students-empowered-with-digital-skills/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://punchng.com/oborevwori-seeks-pfns-sustained-partnership-for-delta-development/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://punchng.com/2027-olubadan-urges-politicians-to-shun-violence/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss": "2026-12-03",
+  "https://punchng.com/so-this-happened-ep-447-reviews-blogger-charged-over-moses-bliss-marriage-rumours/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss": "2026-12-03",
+  "https://punchng.com/so-this-happened-ep-447-reviews-investigative-journalists-remanded-over-reports/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://punchng.com/so-this-happened-ep-447-reviews-inec-faces-fresh-questions-over-2027-readiness/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://punchng.com/lg-funds-adeleke-restates-support-for-tinubu-as-oyetola-chides-atiku/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-03",
+  "https://www.vanguardngr.com/2026/12/nigerian-american-tunji-balogun-returns-to-warner-records-in-top-role/": "2026-12-03",
+  "https://dailypost.ng/2026/12/03/2027-inec-playing-games-for-tinubu-must-leave-aso-rock-bugaje-warns-of-youth-revolt/": "2026-12-03"
  },
  "published": [
   {
@@ -643,6 +653,24 @@
    "ts": "2026-12-02T03:58:43.702329+01:00",
    "ng": true,
    "src_title": "NSC backs NBF’s plan to revive Nigerian boxing"
+  },
+  {
+   "id": "oborevwori-urges-pfn-partner-with-delta",
+   "date": "2026-12-03",
+   "title": "Oborevwori Urges PFN to Partner With Delta Government for State Growth",
+   "category": "Politics",
+   "ts": "2026-12-03T21:11:46.128935+01:00",
+   "ng": true,
+   "src_title": "Oborevwori seeks PFN’s sustained partnership for Delta development"
+  },
+  {
+   "id": "tunji-balogun-named-president-urban-music",
+   "date": "2026-12-03",
+   "title": "Tunji Balogun Named President of Urban Music at Warner Records",
+   "category": "Music",
+   "ts": "2026-12-03T21:13:14.628331+01:00",
+   "ng": true,
+   "src_title": "Nigerian-American Tunji Balogun returns to Warner Records in top role"
   }
  ],
  "retries": {
@@ -853,6 +881,7 @@
   "174c28bade3726833928ffdc79b66718",
   "44ab4230a3b07467cd5cbb1a3b1663a9",
   "67dff9c75e10a843fdaba6d88eb613e5",
+  "86ce833e4d6ec8e8496680e805189e7b",
   "8a2d36c34a1aa4b730fc5d98d50621d4",
   "8d9509200b6eb2e7aee69c5a44a5439e",
   "8de9a2ba497939dd5251e9a43f046d67",
@@ -1395,7 +1424,18 @@
    "telegram": "2026-12-02T03:07:39.069331+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "oborevwori-urges-pfn-partner-with-delta": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "tunji-balogun-named-president-urban-music": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1533,6 +1573,6 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-02": 4
+  "2026-12-03": 2
  }
 }

@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "oborevwori-urges-pfn-partner-with-delta": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "tunji-balogun-named-president-urban-music": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T02:40:52.685692+00:00"
+ "updated": "2026-12-03T21:14:46.329123+01:00"
 }
