@@ -1,61 +1,5 @@
 [
  {
-  "id": "denmark-defeat-portugal-41-first-match",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-15T22:46:48.167618+00:00"
- },
- {
-  "id": "2027-atiku-tours-bauchi-communities-challenges",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-15T22:46:52.166888+00:00"
- },
- {
-  "id": "caf-awards-2026-flamingos-coach-akeem",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:35:43.136571+00:00"
- },
- {
-  "id": "kenpoly-asup-praises-strike-adherence-students",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:35:47.763798+00:00"
- },
- {
-  "id": "fut-babura-names-prof-muhammad-auwal",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:35:53.282789+00:00"
- },
- {
-  "id": "obalende-yello-bus-park-open-six",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:35:57.296660+00:00"
- },
- {
-  "id": "jigawa-grand-kadi-warns-sharia-judges",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:01.940962+00:00"
- },
- {
-  "id": "wesley-varsity-graduates-742-students-79",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:07.567155+00:00"
- },
- {
   "id": "niso-restores-power-lines-friday-national",
   "target": "telegram",
   "ok": true,
@@ -558,5 +502,61 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-02T03:07:42.069550+00:00"
+ },
+ {
+  "id": "oborevwori-urges-pfn-partner-with-delta",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-03T20:15:52.737715+00:00"
+ },
+ {
+  "id": "oborevwori-urges-pfn-partner-with-delta",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-03T20:15:55.737876+00:00"
+ },
+ {
+  "id": "oborevwori-urges-pfn-partner-with-delta",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-03T20:15:55.737948+00:00"
+ },
+ {
+  "id": "tunji-balogun-named-president-urban-music",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-03T20:16:09.648992+00:00"
+ },
+ {
+  "id": "tunji-balogun-named-president-urban-music",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-03T20:16:12.649252+00:00"
+ },
+ {
+  "id": "tunji-balogun-named-president-urban-music",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-03T20:16:12.649327+00:00"
+ },
+ {
+  "id": "tunji-balogun-named-president-urban-music",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:22)",
+  "at": "2026-12-03T20:16:13.168612+00:00"
+ },
+ {
+  "id": "oborevwori-urges-pfn-partner-with-delta",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:22)",
+  "at": "2026-12-03T20:16:13.168660+00:00"
  }
 ]

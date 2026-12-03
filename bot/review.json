@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "oborevwori-urges-pfn-partner-with-delta": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "tunji-balogun-named-president-urban-music": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "alaves-end-real-madrids-winning-streak",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "vfd-group-md-nonso-okpala-buys",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "efcc-warns-job-applicants-against-fake",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "oborevwori-urges-pfn-partner-with-delta",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "tunji-balogun-named-president-urban-music",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-03T21:14:46.329123+01:00"
+ "updated": "2026-12-03T20:16:13.171424+00:00"
 }

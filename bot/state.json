@@ -1422,20 +1422,15 @@
   },
   "nsc-promises-overseas-training-revive-nigerian": {
    "telegram": "2026-12-02T03:07:39.069331+00:00"
+  },
+  "oborevwori-urges-pfn-partner-with-delta": {
+   "telegram": "2026-12-03T20:15:52.737693+00:00"
+  },
+  "tunji-balogun-named-president-urban-music": {
+   "telegram": "2026-12-03T20:16:09.648976+00:00"
   }
  },
- "approved_share": {
-  "oborevwori-urges-pfn-partner-with-delta": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "tunji-balogun-named-president-urban-music": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1574,5 +1569,6 @@
  "policy_dates_v1": true,
  "auto_count": {
   "2026-12-03": 2
- }
+ },
+ "newsletter_sent_on": "2026-12-03"
 }
