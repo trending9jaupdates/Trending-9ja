@@ -300,7 +300,16 @@
   "https://punchng.com/ebonyis-n150m-campaign-billboard-levy-raises-fears-of-opposition-squeeze/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
   "https://www.vanguardngr.com/2026/12/uk-french-german-officials-in-us-for-talks-on-ukraine/": "2026-12-04",
   "https://dailypost.ng/2026/12/03/imo-police-command-holds-inter-agency-security-meeting-to-strengthen-coordination-for-2027-elections/": "2026-12-04",
-  "https://www.premiumtimesng.com/opinion/930006-%c6%99auran-gwandu-abandoning-governance-for-re-election-campaigns-by-bashir-jelani.html": "2026-12-04"
+  "https://www.premiumtimesng.com/opinion/930006-%c6%99auran-gwandu-abandoning-governance-for-re-election-campaigns-by-bashir-jelani.html": "2026-12-04",
+  "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss": "2026-12-04",
+  "https://punchng.com/nipr-warns-against-de-marketing-nigeria-online/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
+  "https://punchng.com/diri-reduces-24-hour-curfew-in-bayelsa-community-to-12-hours/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
+  "https://punchng.com/2027-n1m-weekly-allowance-cant-stop-tinubus-defeat-adc/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
+  "https://punchng.com/three-dutch-womens-footballers-apologise-for-past-racist-remarks/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
+  "https://punchng.com/inec-records-97-5-result-upload-success-in-sokoto-mock-poll/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
+  "https://punchng.com/stop-playing-god-over-atikus-2027-ambition-adc-tells-obasanjo/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-04",
+  "https://www.vanguardngr.com/2026/12/2027-obasanjos-endorsement-validates-obi-kwankwaso-ticket-ndc-campaign-council/": "2026-12-04",
+  "https://dailypost.ng/2026/12/04/simi-sanya-responds-to-backlash-over-sharing-intimate-details-about-husband/": "2026-12-04"
  },
  "published": [
   {
@@ -635,6 +644,33 @@
    "ts": "2026-12-04T05:37:39.177205+01:00",
    "ng": true,
    "src_title": "Imo: Police hold inter-agency security meeting to strengthen coordination for 2027 elections"
+  },
+  {
+   "id": "nipr-cautions-pr-professionals-against-spreading",
+   "date": "2026-12-04",
+   "title": "NIPR Cautions PR Professionals Against Spreading Negative Content About Nigeria",
+   "category": "Business",
+   "ts": "2026-12-04T16:01:39.758866+01:00",
+   "ng": true,
+   "src_title": "NIPR warns against de-marketing Nigeria online"
+  },
+  {
+   "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
+   "date": "2026-12-04",
+   "title": "NDC Says Obasanjo’s Support Validates Obi-Kwankwaso 2027 Ticket",
+   "category": "Politics",
+   "ts": "2026-12-04T16:05:09.614316+01:00",
+   "ng": true,
+   "src_title": "2027: Obasanjo’s endorsement validates Obi-Kwankwaso ticket – NDC Campaign Council"
+  },
+  {
+   "id": "simi-sanya-responds-backlash-intimate-posts",
+   "date": "2026-12-04",
+   "title": "Simi Sanya Responds to Backlash Over Intimate Posts About Husband",
+   "category": "Entertainment",
+   "ts": "2026-12-04T16:05:31.988955+01:00",
+   "ng": true,
+   "src_title": "Simi Sanya responds to backlash over sharing intimate details about husband"
   }
  ],
  "retries": {
@@ -844,6 +880,8 @@
   "102331edfbeb4ff85a0d6be7e85f5837",
   "174c28bade3726833928ffdc79b66718",
   "1f448382222245d8d29bd8c06fc9080b",
+  "2748fb2e9aff4432091b0d35c02cdb14",
+  "2a439de7e07754cdb39f6d4bc263cd79",
   "44ab4230a3b07467cd5cbb1a3b1663a9",
   "67dff9c75e10a843fdaba6d88eb613e5",
   "86ce833e4d6ec8e8496680e805189e7b",
@@ -858,6 +896,7 @@
   "d4df0b93bf1b361c23485b06685c7813",
   "d76d28d75cd4c2d0468251fef2d9b5b8",
   "e2bfa194fe57fa4c52d934e5b725b935",
+  "f2e809e43971e7cf8212a2b6677137ce",
   "f6821e0d90ee046d6b1707be708b9997",
   "ff162aabdfd328537e07dc11888febe4"
  ],
@@ -1402,7 +1441,23 @@
    "telegram": "2026-12-04T04:39:59.436050+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "nipr-cautions-pr-professionals-against-spreading": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ndc-says-obasanjos-support-validates-obikwankwaso": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "simi-sanya-responds-backlash-intimate-posts": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1540,7 +1595,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-04": 2
+  "2026-12-04": 5
  },
  "newsletter_sent_on": "2026-12-03"
 }
