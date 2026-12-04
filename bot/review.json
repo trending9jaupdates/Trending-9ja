@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nipr-cautions-pr-professionals-against-spreading": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ndc-says-obasanjos-support-validates-obikwankwaso": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "simi-sanya-responds-backlash-intimate-posts": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-atiku-tells-tinubu-prepare-handover",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "tinubu-fully-prepared-govern-nigeria-says",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "us-delivers-new-military-hardware-nigeria",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "unilever-nigeria-rewards-haulage-partners-drivers",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nipr-cautions-pr-professionals-against-spreading",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "simi-sanya-responds-backlash-intimate-posts",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-04T16:05:31.989019+01:00"
+ "updated": "2026-12-04T15:06:53.585262+00:00"
 }

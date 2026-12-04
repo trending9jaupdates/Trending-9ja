@@ -1,68 +1,5 @@
 [
  {
-  "id": "kano-enrolls-28000-vulnerable-residents-abbacare",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:38.059721+00:00"
- },
- {
-  "id": "apc-youth-group-demands-clarification-from",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:42.045752+00:00"
- },
- {
-  "id": "nigerian-army-pulls-out-10-retired",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:46.071793+00:00"
- },
- {
-  "id": "man-utd-set-poor-defensive-record",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:50.539990+00:00"
- },
- {
-  "id": "pochettino-suffers-40-loss-liverpool-first",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:54.522113+00:00"
- },
- {
-  "id": "lagos-tech-summit-address-business-cybersecurity",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:36:59.164862+00:00"
- },
- {
-  "id": "gombe-government-signs-contracts-97km-road",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:37:03.131893+00:00"
- },
- {
-  "id": "2027-holding-power-does-not-guarantee",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:37:07.202564+00:00"
- },
- {
-  "id": "ndc-clears-air-reported-rift-with",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-25T07:37:11.358594+00:00"
- },
- {
   "id": "fg-oil-revenue-drops-n144tn-first",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-04T04:40:02.436374+00:00"
+ },
+ {
+  "id": "nipr-cautions-pr-professionals-against-spreading",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-04T15:06:40.177632+00:00"
+ },
+ {
+  "id": "nipr-cautions-pr-professionals-against-spreading",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-04T15:06:43.177777+00:00"
+ },
+ {
+  "id": "nipr-cautions-pr-professionals-against-spreading",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-04T15:06:43.177837+00:00"
+ },
+ {
+  "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-04T15:06:45.942876+00:00"
+ },
+ {
+  "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-04T15:06:48.943002+00:00"
+ },
+ {
+  "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-04T15:06:48.943065+00:00"
+ },
+ {
+  "id": "simi-sanya-responds-backlash-intimate-posts",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-04T15:06:50.582537+00:00"
+ },
+ {
+  "id": "simi-sanya-responds-backlash-intimate-posts",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-04T15:06:53.582728+00:00"
+ },
+ {
+  "id": "simi-sanya-responds-backlash-intimate-posts",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-04T15:06:53.582800+00:00"
  }
 ]

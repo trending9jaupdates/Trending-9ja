@@ -1439,25 +1439,18 @@
   },
   "imo-police-inec-host-joint-security": {
    "telegram": "2026-12-04T04:39:59.436050+00:00"
+  },
+  "nipr-cautions-pr-professionals-against-spreading": {
+   "telegram": "2026-12-04T15:06:40.177612+00:00"
+  },
+  "ndc-says-obasanjos-support-validates-obikwankwaso": {
+   "telegram": "2026-12-04T15:06:45.942860+00:00"
+  },
+  "simi-sanya-responds-backlash-intimate-posts": {
+   "telegram": "2026-12-04T15:06:50.582520+00:00"
   }
  },
- "approved_share": {
-  "nipr-cautions-pr-professionals-against-spreading": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ndc-says-obasanjos-support-validates-obikwankwaso": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "simi-sanya-responds-backlash-intimate-posts": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
