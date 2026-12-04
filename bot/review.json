@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "senegal-protests-caf-awards-results-demands": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "old-clip-tinubu-criticising-obasanjo-lagos": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "inec-shifts-pvc-collection-ward-level": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T15:06:53.585262+00:00"
+ "updated": "2026-12-04T23:41:31.866097+01:00"
 }
