@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "uk-french-german-envoys-hold-ukraine": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "imo-police-inec-host-joint-security": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T20:16:13.171424+00:00"
+ "updated": "2026-12-04T05:38:48.285301+01:00"
 }
