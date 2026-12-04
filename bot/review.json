@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "uk-french-german-envoys-hold-ukraine": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "imo-police-inec-host-joint-security": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "efcc-warns-job-applicants-against-fake",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "2027-obis-ibadan-event-reception-means",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-atiku-tells-tinubu-prepare-handover",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "uk-french-german-envoys-hold-ukraine",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "imo-police-inec-host-joint-security",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-04T05:38:48.285301+01:00"
+ "updated": "2026-12-04T04:40:02.439567+00:00"
 }
