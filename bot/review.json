@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "senegal-protests-caf-awards-results-demands": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "old-clip-tinubu-criticising-obasanjo-lagos": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "inec-shifts-pvc-collection-ward-level": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "unilever-nigeria-rewards-haulage-partners-drivers",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "apc-cuts-rally-directorate-attendance-60",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "futo-vc-prof-dozie-highlights-land",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "oluwafemiayo-claims-double-gold-world-para",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "senegal-protests-caf-awards-results-demands",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "old-clip-tinubu-criticising-obasanjo-lagos",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "inec-shifts-pvc-collection-ward-level",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-04T23:41:31.866097+01:00"
+ "updated": "2026-12-04T22:42:54.130722+00:00"
 }
