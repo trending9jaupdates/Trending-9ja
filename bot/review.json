@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "oganiru-classic-southeast-basketball-resurgence-takes": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "elvis-chuks-diamond-groove-pictures-debut": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "guled-wiliq-unveils-ebeeso-tackle-crossborder": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T22:42:54.130722+00:00"
+ "updated": "2026-12-05T02:50:08.206250+01:00"
 }
