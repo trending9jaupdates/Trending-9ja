@@ -1,47 +1,5 @@
 [
  {
-  "id": "vfd-group-md-nonso-okpala-buys",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T00:35:44.203670+00:00"
- },
- {
-  "id": "efcc-warns-job-applicants-against-fake",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-30T00:35:45.884197+00:00"
- },
- {
-  "id": "efcc-warns-job-applicants-against-fake",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T00:35:48.884316+00:00"
- },
- {
-  "id": "efcc-warns-job-applicants-against-fake",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T00:35:48.884376+00:00"
- },
- {
-  "id": "2027-obis-ibadan-event-reception-means",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-30T14:04:36.397403+00:00"
- },
- {
-  "id": "2027-obis-ibadan-event-reception-means",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T14:04:39.397594+00:00"
- },
- {
   "id": "2027-obis-ibadan-event-reception-means",
   "target": "instagram",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-05T01:51:07.272879+00:00"
+ },
+ {
+  "id": "delta-governor-oborevwori-signs-n127tn-2027",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T08:09:21.254518+00:00"
+ },
+ {
+  "id": "delta-governor-oborevwori-signs-n127tn-2027",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T08:09:24.254672+00:00"
+ },
+ {
+  "id": "delta-governor-oborevwori-signs-n127tn-2027",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T08:09:24.254752+00:00"
+ },
+ {
+  "id": "gambians-head-polls-president-adama-barrow",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T08:09:25.808423+00:00"
+ },
+ {
+  "id": "gambians-head-polls-president-adama-barrow",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T08:09:28.808589+00:00"
+ },
+ {
+  "id": "gambians-head-polls-president-adama-barrow",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T08:09:28.808654+00:00"
  }
 ]

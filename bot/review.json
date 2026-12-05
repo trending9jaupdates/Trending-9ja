@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "delta-governor-oborevwori-signs-n127tn-2027": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "gambians-head-polls-president-adama-barrow": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "tunji-balogun-named-president-urban-music",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "uk-french-german-envoys-hold-ukraine",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "imo-police-inec-host-joint-security",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "delta-governor-oborevwori-signs-n127tn-2027",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "gambians-head-polls-president-adama-barrow",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-05T09:08:17.594625+01:00"
+ "updated": "2026-12-05T08:09:28.810598+00:00"
 }
