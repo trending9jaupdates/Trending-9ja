@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "oganiru-classic-southeast-basketball-resurgence-takes": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "elvis-chuks-diamond-groove-pictures-debut": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "guled-wiliq-unveils-ebeeso-tackle-crossborder": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "oluwafemiayo-claims-double-gold-world-para",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nsc-promises-overseas-training-revive-nigerian",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "oborevwori-urges-pfn-partner-with-delta",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "tunji-balogun-named-president-urban-music",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "oganiru-classic-southeast-basketball-resurgence-takes",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "elvis-chuks-diamond-groove-pictures-debut",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "guled-wiliq-unveils-ebeeso-tackle-crossborder",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-05T02:50:08.206250+01:00"
+ "updated": "2026-12-05T01:51:07.275304+00:00"
 }

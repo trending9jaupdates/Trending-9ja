@@ -1,68 +1,5 @@
 [
  {
-  "id": "nigeria-hits-1bn-monthly-diaspora-remittance",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:24.444001+00:00"
- },
- {
-  "id": "supercoin-seeks-kenyan-licence-facilitate-direct",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:28.959309+00:00"
- },
- {
-  "id": "alonso-calls-unity-chelsea-following-32",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:35.814681+00:00"
- },
- {
-  "id": "sanwoolu-tasks-lagos-council-leaders-accountability",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:40.068639+00:00"
- },
- {
-  "id": "fulham-block-calvin-basseys-january-transfer",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:44.448503+00:00"
- },
- {
-  "id": "semaform-foundation-unveils-ai-tool-help",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:50.671054+00:00"
- },
- {
-  "id": "alaves-end-real-madrids-winning-streak",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-29T17:59:54.737780+00:00"
- },
- {
-  "id": "vfd-group-md-nonso-okpala-buys",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-30T00:35:41.203458+00:00"
- },
- {
-  "id": "vfd-group-md-nonso-okpala-buys",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T00:35:44.203606+00:00"
- },
- {
   "id": "vfd-group-md-nonso-okpala-buys",
   "target": "instagram",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": true,
   "message": "in today's email (sends 23:48)",
   "at": "2026-12-04T22:42:54.128181+00:00"
+ },
+ {
+  "id": "oganiru-classic-southeast-basketball-resurgence-takes",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T01:50:54.385378+00:00"
+ },
+ {
+  "id": "oganiru-classic-southeast-basketball-resurgence-takes",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T01:50:57.385528+00:00"
+ },
+ {
+  "id": "oganiru-classic-southeast-basketball-resurgence-takes",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T01:50:57.385589+00:00"
+ },
+ {
+  "id": "elvis-chuks-diamond-groove-pictures-debut",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T01:50:58.967882+00:00"
+ },
+ {
+  "id": "elvis-chuks-diamond-groove-pictures-debut",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T01:51:01.968031+00:00"
+ },
+ {
+  "id": "elvis-chuks-diamond-groove-pictures-debut",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T01:51:01.968093+00:00"
+ },
+ {
+  "id": "guled-wiliq-unveils-ebeeso-tackle-crossborder",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T01:51:04.272680+00:00"
+ },
+ {
+  "id": "guled-wiliq-unveils-ebeeso-tackle-crossborder",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T01:51:07.272817+00:00"
+ },
+ {
+  "id": "guled-wiliq-unveils-ebeeso-tackle-crossborder",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T01:51:07.272879+00:00"
  }
 ]
