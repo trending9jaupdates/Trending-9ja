@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "defence-minister-urges-nigerian-army-adopt": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "yutee-rone-present-echoes-silence-ss27": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerian-investor-jemimah-orevaoghene-backs-african": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "imo-police-inec-host-joint-security",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nipr-cautions-pr-professionals-against-spreading",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "simi-sanya-responds-backlash-intimate-posts",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "defence-minister-urges-nigerian-army-adopt",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "yutee-rone-present-echoes-silence-ss27",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-05T19:14:38.938187+01:00"
+ "updated": "2026-12-05T18:15:38.469610+00:00"
 }

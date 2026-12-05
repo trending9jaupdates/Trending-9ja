@@ -1,68 +1,5 @@
 [
  {
-  "id": "2027-obis-ibadan-event-reception-means",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T14:04:39.397669+00:00"
- },
- {
-  "id": "2027-atiku-tells-tinubu-prepare-handover",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-30T14:04:41.516037+00:00"
- },
- {
-  "id": "2027-atiku-tells-tinubu-prepare-handover",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T14:04:44.516209+00:00"
- },
- {
-  "id": "2027-atiku-tells-tinubu-prepare-handover",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T14:04:44.516294+00:00"
- },
- {
-  "id": "tinubu-fully-prepared-govern-nigeria-says",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-11-30T14:04:47.866469+00:00"
- },
- {
-  "id": "tinubu-fully-prepared-govern-nigeria-says",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T14:04:50.866594+00:00"
- },
- {
-  "id": "tinubu-fully-prepared-govern-nigeria-says",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-11-30T14:04:50.866654+00:00"
- },
- {
-  "id": "us-delivers-new-military-hardware-nigeria",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-01T06:01:24.147038+00:00"
- },
- {
-  "id": "us-delivers-new-military-hardware-nigeria",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-01T06:01:27.147183+00:00"
- },
- {
   "id": "us-delivers-new-military-hardware-nigeria",
   "target": "instagram",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-05T08:09:28.808654+00:00"
+ },
+ {
+  "id": "defence-minister-urges-nigerian-army-adopt",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T18:15:24.936192+00:00"
+ },
+ {
+  "id": "defence-minister-urges-nigerian-army-adopt",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T18:15:27.936310+00:00"
+ },
+ {
+  "id": "defence-minister-urges-nigerian-army-adopt",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T18:15:27.936368+00:00"
+ },
+ {
+  "id": "yutee-rone-present-echoes-silence-ss27",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T18:15:30.566448+00:00"
+ },
+ {
+  "id": "yutee-rone-present-echoes-silence-ss27",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T18:15:33.566609+00:00"
+ },
+ {
+  "id": "yutee-rone-present-echoes-silence-ss27",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T18:15:33.566676+00:00"
+ },
+ {
+  "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-05T18:15:35.466253+00:00"
+ },
+ {
+  "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T18:15:38.466412+00:00"
+ },
+ {
+  "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-05T18:15:38.466475+00:00"
  }
 ]
