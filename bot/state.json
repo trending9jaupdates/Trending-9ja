@@ -316,7 +316,15 @@
   "https://punchng.com/police-nab-suspect-recover-stolen-truck/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
   "https://www.premiumtimesng.com/promoted/930231-youve-turned-around-zamfaras-fortunes-senate-president-akpabio-tells-gov-lawal.html": "2026-12-05",
   "https://www.bellanaija.com/2026/12/diamond-groove-pictures-blacksheep/": "2026-12-05",
-  "https://techcabal.com/2026/12/04/e-beeso-guled-wiliq-journey/": "2026-12-05"
+  "https://techcabal.com/2026/12/04/e-beeso-guled-wiliq-journey/": "2026-12-05",
+  "https://punchng.com/oborevwori-signs-n1-27tn-2027-delta-budget-into-law/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
+  "https://punchng.com/morning-recap-atiku-apc-tackle-obasanjo-over-obi-endorsement-inec-moves-to-replace-stolen-pvcs-other-top-stories/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
+  "https://punchng.com/nauru-makes-hiv-testing-mandatory-for-travellers-from-fiji/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
+  "https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
+  "https://punchng.com/2027-eight-apm-councillors-defect-to-apc-in-bauchi/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
+  "https://punchng.com/nelfund-nans-opens-channels-for-complaints-over-delayed-refunds-overcharging/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-05",
+  "https://www.vanguardngr.com/2026/12/gambians-vote-in-presidential-poll-as-incumbent-seeks-third-term/": "2026-12-05",
+  "https://dailypost.ng/2026/12/05/2027-god-can-make-atiku-president-dele-momodu-replies-obasanjo/": "2026-12-05"
  },
  "published": [
   {
@@ -705,6 +713,24 @@
    "ts": "2026-12-05T02:50:08.206185+01:00",
    "ng": true,
    "src_title": "Guled Wiliq: The diplomat’s son building a fintech in M-Pesa’s backyard"
+  },
+  {
+   "id": "delta-governor-oborevwori-signs-n127tn-2027",
+   "date": "2026-12-05",
+   "title": "Delta Governor Oborevwori Signs N1.27tn 2027 Budget Into Law",
+   "category": "Business",
+   "ts": "2026-12-05T09:02:44.419431+01:00",
+   "ng": true,
+   "src_title": "Oborevwori signs N1.27tn 2027 Delta budget into law"
+  },
+  {
+   "id": "gambians-head-polls-president-adama-barrow",
+   "date": "2026-12-05",
+   "title": "Gambians Head to Polls as President Adama Barrow Seeks Third Term",
+   "category": "Politics",
+   "ts": "2026-12-05T09:06:11.388148+01:00",
+   "ng": true,
+   "src_title": "Gambians vote in presidential poll as incumbent seeks third term"
   }
  ],
  "retries": {
@@ -910,6 +936,7 @@
   "https://www.legit.ng/nigeria/1744973-boko-haram-kills-11-burns-40-houses-fresh-attacks/": 1
  },
  "image_hashes": [
+  "02d5f2bab9510bc50a58e5adac5125be",
   "0636e779a73f99e3535257ef08df439c",
   "102331edfbeb4ff85a0d6be7e85f5837",
   "174c28bade3726833928ffdc79b66718",
@@ -919,6 +946,7 @@
   "3f29015696253b2d64ce414f7280eac0",
   "44ab4230a3b07467cd5cbb1a3b1663a9",
   "4d22dbb5444e70421f01335058626631",
+  "59ebfbe4c95e6f83ff6b33fc601defcf",
   "67dff9c75e10a843fdaba6d88eb613e5",
   "86ce833e4d6ec8e8496680e805189e7b",
   "8a2d36c34a1aa4b730fc5d98d50621d4",
@@ -1508,7 +1536,18 @@
    "telegram": "2026-12-05T01:51:04.272638+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "delta-governor-oborevwori-signs-n127tn-2027": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "gambians-head-polls-president-adama-barrow": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1646,7 +1685,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-05": 3
+  "2026-12-05": 5
  },
  "newsletter_sent_on": "2026-12-04"
 }

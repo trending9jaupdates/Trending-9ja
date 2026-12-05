@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "delta-governor-oborevwori-signs-n127tn-2027": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "gambians-head-polls-president-adama-barrow": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T01:51:07.275304+00:00"
+ "updated": "2026-12-05T09:08:17.594625+01:00"
 }
