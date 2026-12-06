@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-polls-ndi-raises-concerns-nigeria": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "uk-cuts-23-occupations-from-immigration": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T18:15:38.469610+00:00"
+ "updated": "2026-12-06T01:21:59.755181+01:00"
 }
