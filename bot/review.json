@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-polls-ndi-raises-concerns-nigeria": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "uk-cuts-23-occupations-from-immigration": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "simi-sanya-responds-backlash-intimate-posts",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "senegal-protests-caf-awards-results-demands",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "old-clip-tinubu-criticising-obasanjo-lagos",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-polls-ndi-raises-concerns-nigeria",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "uk-cuts-23-occupations-from-immigration",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-06T01:21:59.755181+01:00"
+ "updated": "2026-12-06T00:23:13.248988+00:00"
 }

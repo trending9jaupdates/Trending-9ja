@@ -1,47 +1,5 @@
 [
  {
-  "id": "us-delivers-new-military-hardware-nigeria",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-01T06:01:27.147264+00:00"
- },
- {
-  "id": "unilever-nigeria-rewards-haulage-partners-drivers",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-01T06:01:29.876986+00:00"
- },
- {
-  "id": "unilever-nigeria-rewards-haulage-partners-drivers",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-01T06:01:32.877125+00:00"
- },
- {
-  "id": "unilever-nigeria-rewards-haulage-partners-drivers",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-01T06:01:32.877187+00:00"
- },
- {
-  "id": "apc-cuts-rally-directorate-attendance-60",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-02T02:51:49.882333+00:00"
- },
- {
-  "id": "apc-cuts-rally-directorate-attendance-60",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T02:51:52.882502+00:00"
- },
- {
   "id": "apc-cuts-rally-directorate-attendance-60",
   "target": "instagram",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-05T18:15:38.466475+00:00"
+ },
+ {
+  "id": "2027-polls-ndi-raises-concerns-nigeria",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T00:23:05.832559+00:00"
+ },
+ {
+  "id": "2027-polls-ndi-raises-concerns-nigeria",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T00:23:08.832710+00:00"
+ },
+ {
+  "id": "2027-polls-ndi-raises-concerns-nigeria",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T00:23:08.832769+00:00"
+ },
+ {
+  "id": "uk-cuts-23-occupations-from-immigration",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T00:23:10.246027+00:00"
+ },
+ {
+  "id": "uk-cuts-23-occupations-from-immigration",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T00:23:13.246175+00:00"
+ },
+ {
+  "id": "uk-cuts-23-occupations-from-immigration",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T00:23:13.246235+00:00"
  }
 ]
