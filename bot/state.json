@@ -1625,25 +1625,18 @@
   },
   "apc-uploads-200000-polling-agents-ahead": {
    "telegram": "2026-12-06T01:04:30.409564+00:00"
+  },
+  "2027-presidency-sowore-explains-decision-contest": {
+   "telegram": "2026-12-06T07:52:46.496071+00:00"
+  },
+  "apga-ward-coordinator-shot-dead-ebonyi": {
+   "telegram": "2026-12-06T07:52:50.654965+00:00"
+  },
+  "canada-offers-up-30000-loans-help": {
+   "telegram": "2026-12-06T07:52:55.852989+00:00"
   }
  },
- "approved_share": {
-  "2027-presidency-sowore-explains-decision-contest": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "apga-ward-coordinator-shot-dead-ebonyi": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "canada-offers-up-30000-loans-help": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

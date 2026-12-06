@@ -1,68 +1,5 @@
 [
  {
-  "id": "nsc-promises-overseas-training-revive-nigerian",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T03:07:42.069550+00:00"
- },
- {
-  "id": "oborevwori-urges-pfn-partner-with-delta",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-03T20:15:52.737715+00:00"
- },
- {
-  "id": "oborevwori-urges-pfn-partner-with-delta",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-03T20:15:55.737876+00:00"
- },
- {
-  "id": "oborevwori-urges-pfn-partner-with-delta",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-03T20:15:55.737948+00:00"
- },
- {
-  "id": "tunji-balogun-named-president-urban-music",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-03T20:16:09.648992+00:00"
- },
- {
-  "id": "tunji-balogun-named-president-urban-music",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-03T20:16:12.649252+00:00"
- },
- {
-  "id": "tunji-balogun-named-president-urban-music",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-03T20:16:12.649327+00:00"
- },
- {
-  "id": "tunji-balogun-named-president-urban-music",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:22)",
-  "at": "2026-12-03T20:16:13.168612+00:00"
- },
- {
-  "id": "oborevwori-urges-pfn-partner-with-delta",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:22)",
-  "at": "2026-12-03T20:16:13.168660+00:00"
- },
- {
   "id": "uk-french-german-envoys-hold-ukraine",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-06T01:04:33.409820+00:00"
+ },
+ {
+  "id": "2027-presidency-sowore-explains-decision-contest",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T07:52:46.496090+00:00"
+ },
+ {
+  "id": "2027-presidency-sowore-explains-decision-contest",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T07:52:49.496239+00:00"
+ },
+ {
+  "id": "2027-presidency-sowore-explains-decision-contest",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T07:52:49.496303+00:00"
+ },
+ {
+  "id": "apga-ward-coordinator-shot-dead-ebonyi",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T07:52:50.654981+00:00"
+ },
+ {
+  "id": "apga-ward-coordinator-shot-dead-ebonyi",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T07:52:53.655118+00:00"
+ },
+ {
+  "id": "apga-ward-coordinator-shot-dead-ebonyi",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T07:52:53.655182+00:00"
+ },
+ {
+  "id": "canada-offers-up-30000-loans-help",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T07:52:55.853006+00:00"
+ },
+ {
+  "id": "canada-offers-up-30000-loans-help",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T07:52:58.853117+00:00"
+ },
+ {
+  "id": "canada-offers-up-30000-loans-help",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T07:52:58.853175+00:00"
  }
 ]

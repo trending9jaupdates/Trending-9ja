@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-presidency-sowore-explains-decision-contest": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "apga-ward-coordinator-shot-dead-ebonyi": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "canada-offers-up-30000-loans-help": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "elvis-chuks-diamond-groove-pictures-debut",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "guled-wiliq-unveils-ebeeso-tackle-crossborder",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "delta-governor-oborevwori-signs-n127tn-2027",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "gambians-head-polls-president-adama-barrow",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-presidency-sowore-explains-decision-contest",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "apga-ward-coordinator-shot-dead-ebonyi",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "canada-offers-up-30000-loans-help",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-06T08:51:59.463798+01:00"
+ "updated": "2026-12-06T07:52:58.855671+00:00"
 }
