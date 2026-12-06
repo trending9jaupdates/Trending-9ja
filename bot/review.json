@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-presidency-sowore-explains-decision-contest": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "apga-ward-coordinator-shot-dead-ebonyi": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "canada-offers-up-30000-loans-help": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T01:04:33.413244+00:00"
+ "updated": "2026-12-06T08:51:59.463798+01:00"
 }
