@@ -1575,25 +1575,18 @@
   },
   "uk-cuts-23-occupations-from-immigration": {
    "telegram": "2026-12-06T00:23:10.246009+00:00"
+  },
+  "2027-polls-inec-warns-political-parties": {
+   "telegram": "2026-12-06T01:04:20.588890+00:00"
+  },
+  "lagos-food-security-hub-epe-set": {
+   "telegram": "2026-12-06T01:04:25.123101+00:00"
+  },
+  "apc-uploads-200000-polling-agents-ahead": {
+   "telegram": "2026-12-06T01:04:30.409564+00:00"
   }
  },
- "approved_share": {
-  "2027-polls-inec-warns-political-parties": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "lagos-food-security-hub-epe-set": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "apc-uploads-200000-polling-agents-ahead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

@@ -1,68 +1,5 @@
 [
  {
-  "id": "apc-cuts-rally-directorate-attendance-60",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T02:51:52.882564+00:00"
- },
- {
-  "id": "futo-vc-prof-dozie-highlights-land",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-02T02:51:54.347953+00:00"
- },
- {
-  "id": "futo-vc-prof-dozie-highlights-land",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T02:51:57.348103+00:00"
- },
- {
-  "id": "futo-vc-prof-dozie-highlights-land",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T02:51:57.348163+00:00"
- },
- {
-  "id": "oluwafemiayo-claims-double-gold-world-para",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-02T02:51:58.284872+00:00"
- },
- {
-  "id": "oluwafemiayo-claims-double-gold-world-para",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T02:52:01.285011+00:00"
- },
- {
-  "id": "oluwafemiayo-claims-double-gold-world-para",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T02:52:01.285075+00:00"
- },
- {
-  "id": "nsc-promises-overseas-training-revive-nigerian",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-02T03:07:39.069350+00:00"
- },
- {
-  "id": "nsc-promises-overseas-training-revive-nigerian",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-02T03:07:42.069492+00:00"
- },
- {
   "id": "nsc-promises-overseas-training-revive-nigerian",
   "target": "instagram",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-06T00:23:13.246235+00:00"
+ },
+ {
+  "id": "2027-polls-inec-warns-political-parties",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T01:04:20.588914+00:00"
+ },
+ {
+  "id": "2027-polls-inec-warns-political-parties",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T01:04:23.589126+00:00"
+ },
+ {
+  "id": "2027-polls-inec-warns-political-parties",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T01:04:23.589211+00:00"
+ },
+ {
+  "id": "lagos-food-security-hub-epe-set",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T01:04:25.123121+00:00"
+ },
+ {
+  "id": "lagos-food-security-hub-epe-set",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T01:04:28.123302+00:00"
+ },
+ {
+  "id": "lagos-food-security-hub-epe-set",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T01:04:28.123387+00:00"
+ },
+ {
+  "id": "apc-uploads-200000-polling-agents-ahead",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-06T01:04:30.409584+00:00"
+ },
+ {
+  "id": "apc-uploads-200000-polling-agents-ahead",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T01:04:33.409737+00:00"
+ },
+ {
+  "id": "apc-uploads-200000-polling-agents-ahead",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-06T01:04:33.409820+00:00"
  }
 ]

@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-polls-inec-warns-political-parties": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "lagos-food-security-hub-epe-set": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "apc-uploads-200000-polling-agents-ahead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "old-clip-tinubu-criticising-obasanjo-lagos",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "inec-shifts-pvc-collection-ward-level",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "oganiru-classic-southeast-basketball-resurgence-takes",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "elvis-chuks-diamond-groove-pictures-debut",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-polls-inec-warns-political-parties",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "lagos-food-security-hub-epe-set",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "apc-uploads-200000-polling-agents-ahead",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-06T02:03:33.493929+01:00"
+ "updated": "2026-12-06T01:04:33.413244+00:00"
 }
