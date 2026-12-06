@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-polls-inec-warns-political-parties": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "lagos-food-security-hub-epe-set": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "apc-uploads-200000-polling-agents-ahead": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T00:23:13.248988+00:00"
+ "updated": "2026-12-06T02:03:33.493929+01:00"
 }
