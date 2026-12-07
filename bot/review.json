@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "abuja-residents-turn-firewood-cooking-gas": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "abde-scores-100thminute-winner-real-betis": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "gambians-head-polls-president-adama-barrow",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "defence-minister-urges-nigerian-army-adopt",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "yutee-rone-present-echoes-silence-ss27",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "abuja-residents-turn-firewood-cooking-gas",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "abde-scores-100thminute-winner-real-betis",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-07T01:29:48.286756+01:00"
+ "updated": "2026-12-07T00:30:40.523796+00:00"
 }

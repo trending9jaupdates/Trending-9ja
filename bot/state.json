@@ -1639,20 +1639,15 @@
   },
   "canada-offers-up-30000-loans-help": {
    "telegram": "2026-12-06T07:52:55.852989+00:00"
+  },
+  "abuja-residents-turn-firewood-cooking-gas": {
+   "telegram": "2026-12-07T00:30:33.221115+00:00"
+  },
+  "abde-scores-100thminute-winner-real-betis": {
+   "telegram": "2026-12-07T00:30:37.521502+00:00"
   }
  },
- "approved_share": {
-  "abuja-residents-turn-firewood-cooking-gas": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "abde-scores-100thminute-winner-real-betis": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

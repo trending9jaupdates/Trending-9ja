@@ -1,47 +1,5 @@
 [
  {
-  "id": "uk-french-german-envoys-hold-ukraine",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-04T04:39:54.659892+00:00"
- },
- {
-  "id": "uk-french-german-envoys-hold-ukraine",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T04:39:57.660069+00:00"
- },
- {
-  "id": "uk-french-german-envoys-hold-ukraine",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T04:39:57.660171+00:00"
- },
- {
-  "id": "imo-police-inec-host-joint-security",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-04T04:39:59.436075+00:00"
- },
- {
-  "id": "imo-police-inec-host-joint-security",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T04:40:02.436272+00:00"
- },
- {
-  "id": "imo-police-inec-host-joint-security",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T04:40:02.436374+00:00"
- },
- {
   "id": "nipr-cautions-pr-professionals-against-spreading",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-06T07:52:58.853175+00:00"
+ },
+ {
+  "id": "abuja-residents-turn-firewood-cooking-gas",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-07T00:30:33.221138+00:00"
+ },
+ {
+  "id": "abuja-residents-turn-firewood-cooking-gas",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-07T00:30:36.221284+00:00"
+ },
+ {
+  "id": "abuja-residents-turn-firewood-cooking-gas",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-07T00:30:36.221353+00:00"
+ },
+ {
+  "id": "abde-scores-100thminute-winner-real-betis",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-07T00:30:37.521522+00:00"
+ },
+ {
+  "id": "abde-scores-100thminute-winner-real-betis",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-07T00:30:40.521675+00:00"
+ },
+ {
+  "id": "abde-scores-100thminute-winner-real-betis",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-07T00:30:40.521790+00:00"
  }
 ]
