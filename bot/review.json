@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "states-urged-subsidise-electricity-poor-households": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-polls-ndi-raises-concerns-nigeria",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "states-urged-subsidise-electricity-poor-households",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-07T14:51:39.904225+01:00"
+ "updated": "2026-12-07T13:52:30.005313+00:00"
 }

@@ -1690,15 +1690,12 @@
   },
   "olubadan-urges-judicial-officers-speed-up": {
    "telegram": "2026-12-07T01:19:49.074306+00:00"
+  },
+  "states-urged-subsidise-electricity-poor-households": {
+   "telegram": "2026-12-07T13:52:27.001887+00:00"
   }
  },
- "approved_share": {
-  "states-urged-subsidise-electricity-poor-households": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
