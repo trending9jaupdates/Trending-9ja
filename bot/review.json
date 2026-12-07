@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "olubadan-urges-judicial-officers-speed-up": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T00:30:40.523796+00:00"
+ "updated": "2026-12-07T02:18:41.660542+01:00"
 }
