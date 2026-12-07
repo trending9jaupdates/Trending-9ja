@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "states-urged-subsidise-electricity-poor-households": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T01:19:52.077560+00:00"
+ "updated": "2026-12-07T14:51:39.904225+01:00"
 }

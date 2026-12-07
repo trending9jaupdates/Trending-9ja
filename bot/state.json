@@ -332,7 +332,21 @@
   "https://punchng.com/2027-shettima-rallies-ogun-monarchs-support-for-tinubu/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
   "https://www.vanguardngr.com/2026/12/arteta-targets-end-to-draw-cycle-against-real-madrid/": "2026-12-07",
   "https://punchng.com/ndlea-arrests-lagos-couple-uncovers-2363-pvcs/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
-  "https://www.vanguardngr.com/2026/12/candidates-list-inec-makes-contingency-plans-for-last-minute-court-orders/": "2026-12-07"
+  "https://www.vanguardngr.com/2026/12/candidates-list-inec-makes-contingency-plans-for-last-minute-court-orders/": "2026-12-07",
+  "https://punchng.com/states-urged-to-subsidise-electricity-for-poor-households/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
+  "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss": "2026-12-07",
+  "https://nairametrics.com/2026/12/07/billionaire-elon-musks-tesla-spacex-end-merger-talks-over-valuation-disagreement/": "2026-12-07",
+  "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss": "2026-12-07",
+  "https://punchng.com/pencom-seeks-pension-coverage-for-nigerians-without-regular-salaries/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
+  "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss": "2026-12-07",
+  "https://www.vanguardngr.com/2026/12/super-falcons-retain-africas-top-spot-in-latest-fifa-womens-rankings/": "2026-12-07",
+  "https://punchng.com/ondo-senatorial-candidate-seeks-probe-of-disability-empowerment-scheme/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
+  "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss": "2026-12-07",
+  "https://punchng.com/2027-atiku-amaechi-to-lead-adc-mega-rally-in-edo-tuesday/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
+  "https://punchng.com/i-owned-four-cars-house-in-nigeria-now-struggling-in-uk-says-nigerian-man/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
+  "https://www.vanguardngr.com/2026/12/nine-agape-gospel-band-members-die-in-tanzania-road-crash/": "2026-12-07",
+  "https://punchng.com/kaduna-lawmaker-hails-abbas-legislative-record/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-07",
+  "https://www.vanguardngr.com/2026/12/us-clamps-down-on-nigerian-ivorian-sextortion-rings-over-teen-deaths/": "2026-12-07"
  },
  "published": [
   {
@@ -802,6 +816,15 @@
    "ts": "2026-12-07T02:17:32.906627+01:00",
    "ng": true,
    "src_title": "Olubadan calls for quick dispensation of justice"
+  },
+  {
+   "id": "states-urged-subsidise-electricity-poor-households",
+   "date": "2026-12-07",
+   "title": "States Urged To Subsidise Electricity For Poor Households",
+   "category": "Business",
+   "ts": "2026-12-07T14:49:30.545735+01:00",
+   "ng": true,
+   "src_title": "States urged to subsidise electricity for poor households"
   }
  ],
  "retries": {
@@ -1669,7 +1692,13 @@
    "telegram": "2026-12-07T01:19:49.074306+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "states-urged-subsidise-electricity-poor-households": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1807,7 +1836,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-07": 3
+  "2026-12-07": 4
  },
  "newsletter_sent_on": "2026-12-04"
 }
