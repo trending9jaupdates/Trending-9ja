@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "olubadan-urges-judicial-officers-speed-up": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "yutee-rone-present-echoes-silence-ss27",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "olubadan-urges-judicial-officers-speed-up",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-07T02:18:41.660542+01:00"
+ "updated": "2026-12-07T01:19:52.077560+00:00"
 }
