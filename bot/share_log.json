@@ -1,47 +1,5 @@
 [
  {
-  "id": "inec-shifts-pvc-collection-ward-level",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-04T22:42:50.557491+00:00"
- },
- {
-  "id": "inec-shifts-pvc-collection-ward-level",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T22:42:53.557666+00:00"
- },
- {
-  "id": "inec-shifts-pvc-collection-ward-level",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T22:42:53.557728+00:00"
- },
- {
-  "id": "inec-shifts-pvc-collection-ward-level",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128083+00:00"
- },
- {
-  "id": "old-clip-tinubu-criticising-obasanjo-lagos",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128120+00:00"
- },
- {
-  "id": "senegal-protests-caf-awards-results-demands",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128130+00:00"
- },
- {
   "id": "simi-sanya-responds-backlash-intimate-posts",
   "target": "newsletter",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-08T04:30:08.340597+00:00"
+ },
+ {
+  "id": "keyamo-outlines-how-tinubu-will-win",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-08T06:35:12.185659+00:00"
+ },
+ {
+  "id": "keyamo-outlines-how-tinubu-will-win",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T06:35:15.185804+00:00"
+ },
+ {
+  "id": "keyamo-outlines-how-tinubu-will-win",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T06:35:15.185863+00:00"
+ },
+ {
+  "id": "teaser-released-nollywood-postapocalyptic-film-lone",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-08T06:35:16.290955+00:00"
+ },
+ {
+  "id": "teaser-released-nollywood-postapocalyptic-film-lone",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T06:35:19.291120+00:00"
+ },
+ {
+  "id": "teaser-released-nollywood-postapocalyptic-film-lone",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T06:35:19.291186+00:00"
  }
 ]

@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "keyamo-outlines-how-tinubu-will-win": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "teaser-released-nollywood-postapocalyptic-film-lone": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "lagos-food-security-hub-epe-set",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "apc-uploads-200000-polling-agents-ahead",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-presidency-sowore-explains-decision-contest",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "keyamo-outlines-how-tinubu-will-win",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "teaser-released-nollywood-postapocalyptic-film-lone",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-08T07:34:24.211787+01:00"
+ "updated": "2026-12-08T06:35:19.293810+00:00"
 }
