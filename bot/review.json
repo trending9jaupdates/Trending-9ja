@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "tinubu-lobbied-lawmakers-night-help-me": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "elections-governor-nwifuru-warns-against-violence": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "taribo-west-explains-2022-prayer-president": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-polls-ndi-raises-concerns-nigeria",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "uk-cuts-23-occupations-from-immigration",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "2027-polls-inec-warns-political-parties",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "lagos-food-security-hub-epe-set",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "tinubu-lobbied-lawmakers-night-help-me",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "elections-governor-nwifuru-warns-against-violence",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "taribo-west-explains-2022-prayer-president",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-08T05:29:07.502968+01:00"
+ "updated": "2026-12-08T04:30:08.343922+00:00"
 }

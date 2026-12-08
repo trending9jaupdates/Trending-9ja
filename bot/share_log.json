@@ -1,68 +1,5 @@
 [
  {
-  "id": "simi-sanya-responds-backlash-intimate-posts",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-04T15:06:50.582537+00:00"
- },
- {
-  "id": "simi-sanya-responds-backlash-intimate-posts",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T15:06:53.582728+00:00"
- },
- {
-  "id": "simi-sanya-responds-backlash-intimate-posts",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T15:06:53.582800+00:00"
- },
- {
-  "id": "senegal-protests-caf-awards-results-demands",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-04T22:42:38.863172+00:00"
- },
- {
-  "id": "senegal-protests-caf-awards-results-demands",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T22:42:41.863340+00:00"
- },
- {
-  "id": "senegal-protests-caf-awards-results-demands",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T22:42:41.863399+00:00"
- },
- {
-  "id": "old-clip-tinubu-criticising-obasanjo-lagos",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-04T22:42:45.707168+00:00"
- },
- {
-  "id": "old-clip-tinubu-criticising-obasanjo-lagos",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T22:42:48.707324+00:00"
- },
- {
-  "id": "old-clip-tinubu-criticising-obasanjo-lagos",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-04T22:42:48.707383+00:00"
- },
- {
   "id": "inec-shifts-pvc-collection-ward-level",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-07T13:52:30.002096+00:00"
+ },
+ {
+  "id": "tinubu-lobbied-lawmakers-night-help-me",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-08T04:29:55.880721+00:00"
+ },
+ {
+  "id": "tinubu-lobbied-lawmakers-night-help-me",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T04:29:58.880877+00:00"
+ },
+ {
+  "id": "tinubu-lobbied-lawmakers-night-help-me",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T04:29:58.880938+00:00"
+ },
+ {
+  "id": "elections-governor-nwifuru-warns-against-violence",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-08T04:30:00.660843+00:00"
+ },
+ {
+  "id": "elections-governor-nwifuru-warns-against-violence",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T04:30:03.661004+00:00"
+ },
+ {
+  "id": "elections-governor-nwifuru-warns-against-violence",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T04:30:03.661073+00:00"
+ },
+ {
+  "id": "taribo-west-explains-2022-prayer-president",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-08T04:30:05.340372+00:00"
+ },
+ {
+  "id": "taribo-west-explains-2022-prayer-president",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T04:30:08.340534+00:00"
+ },
+ {
+  "id": "taribo-west-explains-2022-prayer-president",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-08T04:30:08.340597+00:00"
  }
 ]
