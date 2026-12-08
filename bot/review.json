@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "keyamo-outlines-how-tinubu-will-win": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "teaser-released-nollywood-postapocalyptic-film-lone": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T04:30:08.343922+00:00"
+ "updated": "2026-12-08T07:34:24.211787+01:00"
 }
