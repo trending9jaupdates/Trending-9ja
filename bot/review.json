@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "tinubu-lobbied-lawmakers-night-help-me": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "elections-governor-nwifuru-warns-against-violence": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "taribo-west-explains-2022-prayer-president": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T13:52:30.005313+00:00"
+ "updated": "2026-12-08T05:29:07.502968+01:00"
 }
