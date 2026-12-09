@@ -1,124 +1,5 @@
 [
  {
-  "id": "delta-governor-oborevwori-signs-n127tn-2027",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T08:09:24.254672+00:00"
- },
- {
-  "id": "delta-governor-oborevwori-signs-n127tn-2027",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T08:09:24.254752+00:00"
- },
- {
-  "id": "gambians-head-polls-president-adama-barrow",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-05T08:09:25.808423+00:00"
- },
- {
-  "id": "gambians-head-polls-president-adama-barrow",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T08:09:28.808589+00:00"
- },
- {
-  "id": "gambians-head-polls-president-adama-barrow",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T08:09:28.808654+00:00"
- },
- {
-  "id": "defence-minister-urges-nigerian-army-adopt",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-05T18:15:24.936192+00:00"
- },
- {
-  "id": "defence-minister-urges-nigerian-army-adopt",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T18:15:27.936310+00:00"
- },
- {
-  "id": "defence-minister-urges-nigerian-army-adopt",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T18:15:27.936368+00:00"
- },
- {
-  "id": "yutee-rone-present-echoes-silence-ss27",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-05T18:15:30.566448+00:00"
- },
- {
-  "id": "yutee-rone-present-echoes-silence-ss27",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T18:15:33.566609+00:00"
- },
- {
-  "id": "yutee-rone-present-echoes-silence-ss27",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T18:15:33.566676+00:00"
- },
- {
-  "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-05T18:15:35.466253+00:00"
- },
- {
-  "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T18:15:38.466412+00:00"
- },
- {
-  "id": "nigerian-investor-jemimah-orevaoghene-backs-african",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T18:15:38.466475+00:00"
- },
- {
-  "id": "2027-polls-ndi-raises-concerns-nigeria",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T00:23:05.832559+00:00"
- },
- {
-  "id": "2027-polls-ndi-raises-concerns-nigeria",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T00:23:08.832710+00:00"
- },
- {
-  "id": "2027-polls-ndi-raises-concerns-nigeria",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T00:23:08.832769+00:00"
- },
- {
   "id": "uk-cuts-23-occupations-from-immigration",
   "target": "telegram",
   "ok": true,
@@ -558,5 +439,124 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-09T06:04:02.471830+00:00"
+ },
+ {
+  "id": "tinubus-reforms-have-put-nigeria-track",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-09T21:25:13.187374+00:00"
+ },
+ {
+  "id": "tinubus-reforms-have-put-nigeria-track",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T21:25:16.187549+00:00"
+ },
+ {
+  "id": "tinubus-reforms-have-put-nigeria-track",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T21:25:16.187623+00:00"
+ },
+ {
+  "id": "como-held-goalless-draw-real-betis",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-09T21:25:17.770795+00:00"
+ },
+ {
+  "id": "como-held-goalless-draw-real-betis",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T21:25:20.770921+00:00"
+ },
+ {
+  "id": "como-held-goalless-draw-real-betis",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T21:25:20.770983+00:00"
+ },
+ {
+  "id": "governor-nwifuru-presents-87178bn-2027-budget",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-09T21:25:23.280816+00:00"
+ },
+ {
+  "id": "governor-nwifuru-presents-87178bn-2027-budget",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T21:25:26.280945+00:00"
+ },
+ {
+  "id": "governor-nwifuru-presents-87178bn-2027-budget",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T21:25:26.281011+00:00"
+ },
+ {
+  "id": "governor-nwifuru-presents-87178bn-2027-budget",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768328+00:00"
+ },
+ {
+  "id": "como-held-goalless-draw-real-betis",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768371+00:00"
+ },
+ {
+  "id": "tinubus-reforms-have-put-nigeria-track",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768383+00:00"
+ },
+ {
+  "id": "naira-weakens-against-dollar-yearend-demand",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768392+00:00"
+ },
+ {
+  "id": "tinubu-signs-constitutional-amendment-permitting-creation",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768401+00:00"
+ },
+ {
+  "id": "raphinha-strikes-late-barcelona-edge-manchester",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768410+00:00"
+ },
+ {
+  "id": "zamfara-proposes-n67bn-education-n63bn-health",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768419+00:00"
+ },
+ {
+  "id": "aliko-dangote-pauses-social-outings-30",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 22:31)",
+  "at": "2026-12-09T21:25:26.768433+00:00"
  }
 ]

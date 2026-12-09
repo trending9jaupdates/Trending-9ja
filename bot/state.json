@@ -1784,25 +1784,18 @@
   },
   "naira-weakens-against-dollar-yearend-demand": {
    "telegram": "2026-12-09T06:03:59.471568+00:00"
+  },
+  "tinubus-reforms-have-put-nigeria-track": {
+   "telegram": "2026-12-09T21:25:13.187352+00:00"
+  },
+  "como-held-goalless-draw-real-betis": {
+   "telegram": "2026-12-09T21:25:17.770777+00:00"
+  },
+  "governor-nwifuru-presents-87178bn-2027-budget": {
+   "telegram": "2026-12-09T21:25:23.280799+00:00"
   }
  },
- "approved_share": {
-  "tinubus-reforms-have-put-nigeria-track": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "como-held-goalless-draw-real-betis": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "governor-nwifuru-presents-87178bn-2027-budget": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1942,5 +1935,5 @@
  "auto_count": {
   "2026-12-09": 8
  },
- "newsletter_sent_on": "2026-12-04"
+ "newsletter_sent_on": "2026-12-09"
 }

@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "tinubus-reforms-have-put-nigeria-track": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "como-held-goalless-draw-real-betis": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "governor-nwifuru-presents-87178bn-2027-budget": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "olubadan-urges-judicial-officers-speed-up",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "states-urged-subsidise-electricity-poor-households",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "tinubu-lobbied-lawmakers-night-help-me",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "elections-governor-nwifuru-warns-against-violence",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "tinubus-reforms-have-put-nigeria-track",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "como-held-goalless-draw-real-betis",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "governor-nwifuru-presents-87178bn-2027-budget",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-09T22:23:45.699108+01:00"
+ "updated": "2026-12-09T21:25:26.771512+00:00"
 }
