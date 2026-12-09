@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "tinubus-reforms-have-put-nigeria-track": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "como-held-goalless-draw-real-betis": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "governor-nwifuru-presents-87178bn-2027-budget": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T06:04:02.474076+00:00"
+ "updated": "2026-12-09T22:23:45.699108+01:00"
 }

@@ -347,7 +347,19 @@
   "https://punchng.com/giang-zhang-win-firstbank-chinese-community-badminton-tourney/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
   "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-9-2026/": "2026-12-09",
   "https://dailypost.ng/2026/12/08/ucl-roundup-barcelona-edge-man-city-rb-leipzig-hold-man-utd-bayern-lose-again/": "2026-12-09",
-  "https://www.premiumtimesng.com/investigationspecial-reports/931188-failing-health-centres-put-pregnant-women-children-at-risk-in-sokoto.html": "2026-12-09"
+  "https://www.premiumtimesng.com/investigationspecial-reports/931188-failing-health-centres-put-pregnant-women-children-at-risk-in-sokoto.html": "2026-12-09",
+  "https://www.vanguardngr.com/2026/12/como-miss-chance-to-go-top-after-goalless-draw-at-real-betis/": "2026-12-09",
+  "https://punchng.com/tinubus-reforms-put-nigeria-on-path-to-prosperity-minister/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.bbc.co.uk/sport/articles/c8lyd3r063d0o?at_medium=RSS&at_campaign=rss": "2026-12-09",
+  "https://punchng.com/2027-atiku-woos-cross-river-voters-at-adc-rally-in-calabar/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://punchng.com/tinubu-10-times-better-than-obasanjo-in-governance-says-alake/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo?at_medium=RSS&at_campaign=rss": "2026-12-09",
+  "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss": "2026-12-09",
+  "https://punchng.com/tinubu-studied-finance-at-chicago-state-university-led-students-body-alake/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://punchng.com/cardoso-to-chair-global-islamic-finance-regulatory-body/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://punchng.com/kebbi-apc-chairman-accuses-opposition-of-destroying-campaign-billboards/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.premiumtimesng.com/news/top-news/931370-international-anti-corruption-day-cislac-expresses-worry-over-graft-in-public-finance-illicit-election-funding.html": "2026-12-09",
+  "https://www.channelstv.com/2026/12/09/nwifuru-presents-%e2%82%a6871-78bn-2027-budget-of-fulfilment-to-ebonyi-assembly/": "2026-12-09"
  },
  "published": [
   {
@@ -835,10 +847,36 @@
    "ts": "2026-12-09T06:56:22.287556+01:00",
    "ng": true,
    "src_title": "Dollar to Naira exchange rate today, December 9, 2026"
+  },
+  {
+   "id": "tinubus-reforms-have-put-nigeria-track",
+   "date": "2026-12-09",
+   "title": "Tinubu's Reforms Have Put Nigeria on Track to Prosperity, Minister Asserts",
+   "category": "Politics",
+   "ts": "2026-12-09T22:20:28.883213+01:00",
+   "ng": true,
+   "src_title": "Tinubu’s reforms put Nigeria on path to prosperity — Minister"
+  },
+  {
+   "id": "como-held-goalless-draw-real-betis",
+   "date": "2026-12-09",
+   "title": "Como Held to Goalless Draw by Real Betis in Champions League",
+   "category": "Sports",
+   "ts": "2026-12-09T22:21:28.611541+01:00",
+   "ng": false,
+   "src_title": "Como miss chance to go top after goalless draw at Real Betis"
+  },
+  {
+   "id": "governor-nwifuru-presents-87178bn-2027-budget",
+   "date": "2026-12-09",
+   "title": "Governor Nwifuru Presents ₦871.78bn 2027 Budget Proposal to Ebonyi Assembly",
+   "category": "Business",
+   "ts": "2026-12-09T22:23:45.699034+01:00",
+   "ng": true,
+   "src_title": "Nwifuru Presents ₦871.78bn 2027 ‘Budget Of Fulfilment’ To Ebonyi Assembly"
   }
  ],
  "retries": {
-  "https://punchng.com/nigerias-debts-and-future-development/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/10/26/visit-attacked-hit-communities-nyameh-tells-kefas/": 1,
   "https://punchng.com/china-condemns-us-designation-of-confucius-institutes-as-threat/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/10/no-rift-between-netanyahu-army-chief-on-iran-israel-defence-minister/": 1,
@@ -1037,7 +1075,8 @@
   "https://punchng.com/uk-based-nigerian-doctor-dies-in-his-sleep/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/12/08/amnesty-condemns-radda-over-appearance-of-alleged-bandit-leader-at-apc-rally/": 1,
   "https://www.channelstv.com/2026/12/07/editorial-plateau-killings-how-many-more-must-die/": 1,
-  "https://www.channelstv.com/2026/12/09/no-plot-to-bar-atiku-from-2027-presidential-race-fg/": 1
+  "https://www.channelstv.com/2026/12/09/no-plot-to-bar-atiku-from-2027-presidential-race-fg/": 1,
+  "https://dailypost.ng/2026/12/09/edo-23-year-old-passenger-slumps-dies-at-police-checkpoint-cp-orders-probe/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1059,6 +1098,7 @@
   "67dff9c75e10a843fdaba6d88eb613e5",
   "6c1d984cd556fda6882ca07fe2d8e369",
   "7ac0ea42ff8bde971cae90e667d0bff8",
+  "7adc05647185e7dccae74b051690f03c",
   "86ce833e4d6ec8e8496680e805189e7b",
   "878fe9d01572e03f488681133474ec24",
   "8a2d36c34a1aa4b730fc5d98d50621d4",
@@ -1067,6 +1107,7 @@
   "8de9a2ba497939dd5251e9a43f046d67",
   "984b65e88c1f75bf9a50b1e73105236c",
   "9db5886665b1b1a14c3c429d48766c4b",
+  "9efa41fe877b198bfa5c1e6554ecfe0c",
   "a0269d1ed781fdeb8c90c2ce3dc7b2dd",
   "a2063912793bf32113524cfedff12e2e",
   "a2783d1a9376aaa176437155ae57db05",
@@ -1076,6 +1117,7 @@
   "ab60b851959dbcec36755f89597d09e3",
   "b1d3e3448666af4733db8b8cdbf305a2",
   "bc8901e6c07b3b91e191d8775d7a2a2a",
+  "c2b1523501e306bcc02c36c9a8e49da3",
   "c6bb89482140c48e465596a6f4aa2bb9",
   "c9f7877832bd254a7d700a53ccd5913d",
   "cc53cb4cd2df7ca105a4d068c098e818",
@@ -1744,7 +1786,23 @@
    "telegram": "2026-12-09T06:03:59.471568+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "tinubus-reforms-have-put-nigeria-track": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "como-held-goalless-draw-real-betis": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "governor-nwifuru-presents-87178bn-2027-budget": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1882,7 +1940,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-09": 5
+  "2026-12-09": 8
  },
  "newsletter_sent_on": "2026-12-04"
 }
