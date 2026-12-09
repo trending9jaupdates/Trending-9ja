@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "tinubu-signs-constitutional-amendment-permitting-creation": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "naira-weakens-against-dollar-yearend-demand": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "abuja-residents-turn-firewood-cooking-gas",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "abde-scores-100thminute-winner-real-betis",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "olubadan-urges-judicial-officers-speed-up",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "tinubu-signs-constitutional-amendment-permitting-creation",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "naira-weakens-against-dollar-yearend-demand",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-09T07:02:50.204063+01:00"
+ "updated": "2026-12-09T06:04:02.474076+00:00"
 }
