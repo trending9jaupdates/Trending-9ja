@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "aliko-dangote-pauses-social-outings-30": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "zamfara-proposes-n67bn-education-n63bn-health": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "raphinha-strikes-late-barcelona-edge-manchester": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-presidency-sowore-explains-decision-contest",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "apga-ward-coordinator-shot-dead-ebonyi",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "canada-offers-up-30000-loans-help",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "abuja-residents-turn-firewood-cooking-gas",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "aliko-dangote-pauses-social-outings-30",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "zamfara-proposes-n67bn-education-n63bn-health",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "raphinha-strikes-late-barcelona-edge-manchester",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-09T05:14:23.022230+01:00"
+ "updated": "2026-12-09T04:15:21.835389+00:00"
 }

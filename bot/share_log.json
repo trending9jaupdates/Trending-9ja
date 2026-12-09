@@ -1,68 +1,5 @@
 [
  {
-  "id": "simi-sanya-responds-backlash-intimate-posts",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128138+00:00"
- },
- {
-  "id": "ndc-says-obasanjos-support-validates-obikwankwaso",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128146+00:00"
- },
- {
-  "id": "nipr-cautions-pr-professionals-against-spreading",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128157+00:00"
- },
- {
-  "id": "imo-police-inec-host-joint-security",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128169+00:00"
- },
- {
-  "id": "uk-french-german-envoys-hold-ukraine",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:48)",
-  "at": "2026-12-04T22:42:54.128181+00:00"
- },
- {
-  "id": "oganiru-classic-southeast-basketball-resurgence-takes",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-05T01:50:54.385378+00:00"
- },
- {
-  "id": "oganiru-classic-southeast-basketball-resurgence-takes",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T01:50:57.385528+00:00"
- },
- {
-  "id": "oganiru-classic-southeast-basketball-resurgence-takes",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-05T01:50:57.385589+00:00"
- },
- {
-  "id": "elvis-chuks-diamond-groove-pictures-debut",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-05T01:50:58.967882+00:00"
- },
- {
   "id": "elvis-chuks-diamond-groove-pictures-debut",
   "target": "facebook",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-08T06:35:19.291186+00:00"
+ },
+ {
+  "id": "aliko-dangote-pauses-social-outings-30",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-09T04:15:07.700249+00:00"
+ },
+ {
+  "id": "aliko-dangote-pauses-social-outings-30",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T04:15:10.700403+00:00"
+ },
+ {
+  "id": "aliko-dangote-pauses-social-outings-30",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T04:15:10.700470+00:00"
+ },
+ {
+  "id": "zamfara-proposes-n67bn-education-n63bn-health",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-09T04:15:12.421046+00:00"
+ },
+ {
+  "id": "zamfara-proposes-n67bn-education-n63bn-health",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T04:15:15.421240+00:00"
+ },
+ {
+  "id": "zamfara-proposes-n67bn-education-n63bn-health",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T04:15:15.421306+00:00"
+ },
+ {
+  "id": "raphinha-strikes-late-barcelona-edge-manchester",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-09T04:15:18.832146+00:00"
+ },
+ {
+  "id": "raphinha-strikes-late-barcelona-edge-manchester",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T04:15:21.832300+00:00"
+ },
+ {
+  "id": "raphinha-strikes-late-barcelona-edge-manchester",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-09T04:15:21.832362+00:00"
  }
 ]
