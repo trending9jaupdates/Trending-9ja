@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "tinubu-signs-constitutional-amendment-permitting-creation": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "naira-weakens-against-dollar-yearend-demand": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T04:15:21.835389+00:00"
+ "updated": "2026-12-09T07:02:50.204063+01:00"
 }

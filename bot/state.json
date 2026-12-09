@@ -334,7 +334,20 @@
   "https://www.vanguardngr.com/2026/12/zamfara-govt-earmarks-n67-billion-for-education-n63-billion-for-health-in-2027-budget/": "2026-12-09",
   "https://dailypost.ng/2026/12/08/champions-league-table-after-match-day-6-tuesday-fixtures/": "2026-12-09",
   "https://www.premiumtimesng.com/news/top-news/931198-fg-denies-plotting-to-stop-ex-vp-atiku-from-contesting-2027-election.html": "2026-12-09",
-  "https://www.channelstv.com/2026/12/08/raphinha-hands-barcelona-champions-league-win-over-man-city/": "2026-12-09"
+  "https://www.channelstv.com/2026/12/08/raphinha-hands-barcelona-champions-league-win-over-man-city/": "2026-12-09",
+  "https://punchng.com/state-police-eight-things-nigerians-should-know-about-the-new-law/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.vanguardngr.com/2026/12/nigerias-pmi-rises-to-54-3pts-as-26-sectors-grow-cbn/": "2026-12-09",
+  "https://punchng.com/asake-tems-feature-on-obamas-2026-favourite-songs-list/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://punchng.com/lekki-residents-threaten-fresh-protests-over-erratic-power-supply/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://punchng.com/2027-ogun-group-mobilises-votes-for-apc/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.vanguardngr.com/2026/12/dangote-terminal-accounts-for-89-of-lekki-port-cargo-as-vessel-calls-rise-63-2/": "2026-12-09",
+  "https://punchng.com/nff-appoints-edibi-as-head-of-refereeing-unit/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.vanguardngr.com/2026/12/dont-risk-your-health-manager-warns-osimhen/": "2026-12-09",
+  "https://www.premiumtimesng.com/news/top-news/931162-appeal-court-upholds-sss-officials-n100m-defamation-award-against-serap-group-heads-to-supreme-court.html": "2026-12-09",
+  "https://punchng.com/giang-zhang-win-firstbank-chinese-community-badminton-tourney/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-09",
+  "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-9-2026/": "2026-12-09",
+  "https://dailypost.ng/2026/12/08/ucl-roundup-barcelona-edge-man-city-rb-leipzig-hold-man-utd-bayern-lose-again/": "2026-12-09",
+  "https://www.premiumtimesng.com/investigationspecial-reports/931188-failing-health-centres-put-pregnant-women-children-at-risk-in-sokoto.html": "2026-12-09"
  },
  "published": [
   {
@@ -804,10 +817,27 @@
    "ts": "2026-12-09T05:14:23.022140+01:00",
    "ng": false,
    "src_title": "Raphinha Hands Barcelona Champions League Win Over Man City"
+  },
+  {
+   "id": "tinubu-signs-constitutional-amendment-permitting-creation",
+   "date": "2026-12-09",
+   "title": "Tinubu Signs Constitutional Amendment Permitting Creation Of State Police",
+   "category": "Politics",
+   "ts": "2026-12-09T06:55:50.535967+01:00",
+   "ng": true,
+   "src_title": "State police: Eight things Nigerians should know about the new law"
+  },
+  {
+   "id": "naira-weakens-against-dollar-yearend-demand",
+   "date": "2026-12-09",
+   "title": "Naira Weakens Against Dollar as Year-End Demand Pressures FX Markets",
+   "category": "Business",
+   "ts": "2026-12-09T06:56:22.287556+01:00",
+   "ng": true,
+   "src_title": "Dollar to Naira exchange rate today, December 9, 2026"
   }
  ],
  "retries": {
-  "https://www.channelstv.com/2026/10/25/2024-inability-to-transmit-2023-presidential-election-results-eroded-trust-in-inec-ex-rec-igini/": 1,
   "https://punchng.com/nigerias-debts-and-future-development/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/10/26/visit-attacked-hit-communities-nyameh-tells-kefas/": 1,
   "https://punchng.com/china-condemns-us-designation-of-confucius-institutes-as-threat/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -1006,10 +1036,12 @@
   "https://dailypost.ng/2026/12/06/police-rescue-18-year-old-abducted-teenager-in-bauchi/": 1,
   "https://punchng.com/uk-based-nigerian-doctor-dies-in-his-sleep/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/12/08/amnesty-condemns-radda-over-appearance-of-alleged-bandit-leader-at-apc-rally/": 1,
-  "https://www.channelstv.com/2026/12/07/editorial-plateau-killings-how-many-more-must-die/": 1
+  "https://www.channelstv.com/2026/12/07/editorial-plateau-killings-how-many-more-must-die/": 1,
+  "https://www.channelstv.com/2026/12/09/no-plot-to-bar-atiku-from-2027-presidential-race-fg/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
+  "030a8f29342e0fe49ce337577dff9e47",
   "0636e779a73f99e3535257ef08df439c",
   "102331edfbeb4ff85a0d6be7e85f5837",
   "174c28bade3726833928ffdc79b66718",
@@ -1025,6 +1057,7 @@
   "4d22dbb5444e70421f01335058626631",
   "59ebfbe4c95e6f83ff6b33fc601defcf",
   "67dff9c75e10a843fdaba6d88eb613e5",
+  "6c1d984cd556fda6882ca07fe2d8e369",
   "7ac0ea42ff8bde971cae90e667d0bff8",
   "86ce833e4d6ec8e8496680e805189e7b",
   "878fe9d01572e03f488681133474ec24",
@@ -1705,7 +1738,18 @@
    "telegram": "2026-12-09T04:15:18.832129+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "tinubu-signs-constitutional-amendment-permitting-creation": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "naira-weakens-against-dollar-yearend-demand": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1843,7 +1887,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-09": 3
+  "2026-12-09": 5
  },
  "newsletter_sent_on": "2026-12-04"
 }
