@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nigerian-navy-opens-288-apartments-cctv": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "african-startups-raise-328-billion-11": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "elections-governor-nwifuru-warns-against-violence",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "taribo-west-explains-2022-prayer-president",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "keyamo-outlines-how-tinubu-will-win",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nigerian-navy-opens-288-apartments-cctv",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "african-startups-raise-328-billion-11",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-10T09:24:49.321734+01:00"
+ "updated": "2026-12-10T08:26:06.236602+00:00"
 }

@@ -1,47 +1,5 @@
 [
  {
-  "id": "uk-cuts-23-occupations-from-immigration",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T00:23:10.246027+00:00"
- },
- {
-  "id": "uk-cuts-23-occupations-from-immigration",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T00:23:13.246175+00:00"
- },
- {
-  "id": "uk-cuts-23-occupations-from-immigration",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T00:23:13.246235+00:00"
- },
- {
-  "id": "2027-polls-inec-warns-political-parties",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T01:04:20.588914+00:00"
- },
- {
-  "id": "2027-polls-inec-warns-political-parties",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T01:04:23.589126+00:00"
- },
- {
-  "id": "2027-polls-inec-warns-political-parties",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T01:04:23.589211+00:00"
- },
- {
   "id": "lagos-food-security-hub-epe-set",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": true,
   "message": "in today's email (sends 22:31)",
   "at": "2026-12-09T21:25:26.768433+00:00"
+ },
+ {
+  "id": "nigerian-navy-opens-288-apartments-cctv",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-10T08:25:57.934332+00:00"
+ },
+ {
+  "id": "nigerian-navy-opens-288-apartments-cctv",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T08:26:00.934501+00:00"
+ },
+ {
+  "id": "nigerian-navy-opens-288-apartments-cctv",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T08:26:00.934570+00:00"
+ },
+ {
+  "id": "african-startups-raise-328-billion-11",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-10T08:26:03.232992+00:00"
+ },
+ {
+  "id": "african-startups-raise-328-billion-11",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T08:26:06.233124+00:00"
+ },
+ {
+  "id": "african-startups-raise-328-billion-11",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T08:26:06.233188+00:00"
  }
 ]
