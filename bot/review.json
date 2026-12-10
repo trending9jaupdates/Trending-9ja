@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "nigerian-navy-opens-288-apartments-cctv": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "african-startups-raise-328-billion-11": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T21:25:26.771512+00:00"
+ "updated": "2026-12-10T09:24:49.321734+01:00"
 }
