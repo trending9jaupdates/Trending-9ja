@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "sultan-declares-dec-11-start-islamic": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-elections-benue-police-inec-partner": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "keyamo-outlines-how-tinubu-will-win",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "teaser-released-nollywood-postapocalyptic-film-lone",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "aliko-dangote-pauses-social-outings-30",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "sultan-declares-dec-11-start-islamic",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "2027-elections-benue-police-inec-partner",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-10T10:49:21.216880+01:00"
+ "updated": "2026-12-10T09:50:56.341040+00:00"
 }

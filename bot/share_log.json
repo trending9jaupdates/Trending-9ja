@@ -1,47 +1,5 @@
 [
  {
-  "id": "lagos-food-security-hub-epe-set",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T01:04:25.123121+00:00"
- },
- {
-  "id": "lagos-food-security-hub-epe-set",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T01:04:28.123302+00:00"
- },
- {
-  "id": "lagos-food-security-hub-epe-set",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T01:04:28.123387+00:00"
- },
- {
-  "id": "apc-uploads-200000-polling-agents-ahead",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T01:04:30.409584+00:00"
- },
- {
-  "id": "apc-uploads-200000-polling-agents-ahead",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T01:04:33.409737+00:00"
- },
- {
-  "id": "apc-uploads-200000-polling-agents-ahead",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T01:04:33.409820+00:00"
- },
- {
   "id": "2027-presidency-sowore-explains-decision-contest",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-10T08:26:06.233188+00:00"
+ },
+ {
+  "id": "sultan-declares-dec-11-start-islamic",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-10T09:50:48.175659+00:00"
+ },
+ {
+  "id": "sultan-declares-dec-11-start-islamic",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T09:50:51.175843+00:00"
+ },
+ {
+  "id": "sultan-declares-dec-11-start-islamic",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T09:50:51.175914+00:00"
+ },
+ {
+  "id": "2027-elections-benue-police-inec-partner",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-10T09:50:53.337469+00:00"
+ },
+ {
+  "id": "2027-elections-benue-police-inec-partner",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T09:50:56.337659+00:00"
+ },
+ {
+  "id": "2027-elections-benue-police-inec-partner",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-10T09:50:56.337733+00:00"
  }
 ]
