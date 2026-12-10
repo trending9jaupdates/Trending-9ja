@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "sultan-declares-dec-11-start-islamic": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-elections-benue-police-inec-partner": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T08:26:06.236602+00:00"
+ "updated": "2026-12-10T10:49:21.216880+01:00"
 }
