@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "ekiti-police-restrict-vehicle-movement-saturday": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "semi-ajayi-says-hull-city-using": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "no-new-immigration-data-leak-fg": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "como-held-goalless-draw-real-betis",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "governor-nwifuru-presents-87178bn-2027-budget",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigerian-navy-opens-288-apartments-cctv",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "african-startups-raise-328-billion-11",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "ekiti-police-restrict-vehicle-movement-saturday",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "semi-ajayi-says-hull-city-using",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "no-new-immigration-data-leak-fg",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-11T19:06:27.662981+01:00"
+ "updated": "2026-12-11T18:07:44.667561+00:00"
 }

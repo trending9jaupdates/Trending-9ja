@@ -1882,25 +1882,18 @@
   },
   "ai-could-surpass-human-capabilities-late": {
    "telegram": "2026-12-11T09:47:44.561266+00:00"
+  },
+  "ekiti-police-restrict-vehicle-movement-saturday": {
+   "telegram": "2026-12-11T18:07:33.776376+00:00"
+  },
+  "semi-ajayi-says-hull-city-using": {
+   "telegram": "2026-12-11T18:07:37.861356+00:00"
+  },
+  "no-new-immigration-data-leak-fg": {
+   "telegram": "2026-12-11T18:07:41.665181+00:00"
   }
  },
- "approved_share": {
-  "ekiti-police-restrict-vehicle-movement-saturday": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "semi-ajayi-says-hull-city-using": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "no-new-immigration-data-leak-fg": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

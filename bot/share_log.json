@@ -1,68 +1,5 @@
 [
  {
-  "id": "states-urged-subsidise-electricity-poor-households",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-07T13:52:27.001909+00:00"
- },
- {
-  "id": "states-urged-subsidise-electricity-poor-households",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T13:52:30.002032+00:00"
- },
- {
-  "id": "states-urged-subsidise-electricity-poor-households",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T13:52:30.002096+00:00"
- },
- {
-  "id": "tinubu-lobbied-lawmakers-night-help-me",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-08T04:29:55.880721+00:00"
- },
- {
-  "id": "tinubu-lobbied-lawmakers-night-help-me",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-08T04:29:58.880877+00:00"
- },
- {
-  "id": "tinubu-lobbied-lawmakers-night-help-me",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-08T04:29:58.880938+00:00"
- },
- {
-  "id": "elections-governor-nwifuru-warns-against-violence",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-08T04:30:00.660843+00:00"
- },
- {
-  "id": "elections-governor-nwifuru-warns-against-violence",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-08T04:30:03.661004+00:00"
- },
- {
-  "id": "elections-governor-nwifuru-warns-against-violence",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-08T04:30:03.661073+00:00"
- },
- {
   "id": "taribo-west-explains-2022-prayer-president",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-11T09:47:47.561515+00:00"
+ },
+ {
+  "id": "ekiti-police-restrict-vehicle-movement-saturday",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T18:07:33.776398+00:00"
+ },
+ {
+  "id": "ekiti-police-restrict-vehicle-movement-saturday",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T18:07:36.776613+00:00"
+ },
+ {
+  "id": "ekiti-police-restrict-vehicle-movement-saturday",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T18:07:36.776681+00:00"
+ },
+ {
+  "id": "semi-ajayi-says-hull-city-using",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T18:07:37.861375+00:00"
+ },
+ {
+  "id": "semi-ajayi-says-hull-city-using",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T18:07:40.861526+00:00"
+ },
+ {
+  "id": "semi-ajayi-says-hull-city-using",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T18:07:40.861596+00:00"
+ },
+ {
+  "id": "no-new-immigration-data-leak-fg",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T18:07:41.665200+00:00"
+ },
+ {
+  "id": "no-new-immigration-data-leak-fg",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T18:07:44.665361+00:00"
+ },
+ {
+  "id": "no-new-immigration-data-leak-fg",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T18:07:44.665429+00:00"
  }
 ]
