@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nigerian-breweries-rewards-80-winners-with": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "oyo-2027-adekanmbi-denies-gov-makinde": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "techcabal-unveils-process-2025-african-tech": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "aliko-dangote-pauses-social-outings-30",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "zamfara-proposes-n67bn-education-n63bn-health",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "raphinha-strikes-late-barcelona-edge-manchester",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "tinubu-signs-constitutional-amendment-permitting-creation",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nigerian-breweries-rewards-80-winners-with",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "oyo-2027-adekanmbi-denies-gov-makinde",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "techcabal-unveils-process-2025-african-tech",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-11T07:03:47.357852+01:00"
+ "updated": "2026-12-11T06:05:09.847546+00:00"
 }

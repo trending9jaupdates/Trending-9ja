@@ -1,68 +1,5 @@
 [
  {
-  "id": "2027-presidency-sowore-explains-decision-contest",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T07:52:46.496090+00:00"
- },
- {
-  "id": "2027-presidency-sowore-explains-decision-contest",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T07:52:49.496239+00:00"
- },
- {
-  "id": "2027-presidency-sowore-explains-decision-contest",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T07:52:49.496303+00:00"
- },
- {
-  "id": "apga-ward-coordinator-shot-dead-ebonyi",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T07:52:50.654981+00:00"
- },
- {
-  "id": "apga-ward-coordinator-shot-dead-ebonyi",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T07:52:53.655118+00:00"
- },
- {
-  "id": "apga-ward-coordinator-shot-dead-ebonyi",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T07:52:53.655182+00:00"
- },
- {
-  "id": "canada-offers-up-30000-loans-help",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-06T07:52:55.853006+00:00"
- },
- {
-  "id": "canada-offers-up-30000-loans-help",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T07:52:58.853117+00:00"
- },
- {
-  "id": "canada-offers-up-30000-loans-help",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-06T07:52:58.853175+00:00"
- },
- {
   "id": "abuja-residents-turn-firewood-cooking-gas",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-10T09:50:56.337733+00:00"
+ },
+ {
+  "id": "nigerian-breweries-rewards-80-winners-with",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T06:04:57.725119+00:00"
+ },
+ {
+  "id": "nigerian-breweries-rewards-80-winners-with",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T06:05:00.725238+00:00"
+ },
+ {
+  "id": "nigerian-breweries-rewards-80-winners-with",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T06:05:00.725299+00:00"
+ },
+ {
+  "id": "oyo-2027-adekanmbi-denies-gov-makinde",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T06:05:01.952997+00:00"
+ },
+ {
+  "id": "oyo-2027-adekanmbi-denies-gov-makinde",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T06:05:04.953162+00:00"
+ },
+ {
+  "id": "oyo-2027-adekanmbi-denies-gov-makinde",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T06:05:04.953233+00:00"
+ },
+ {
+  "id": "techcabal-unveils-process-2025-african-tech",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T06:05:06.844138+00:00"
+ },
+ {
+  "id": "techcabal-unveils-process-2025-african-tech",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T06:05:09.844294+00:00"
+ },
+ {
+  "id": "techcabal-unveils-process-2025-african-tech",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T06:05:09.844355+00:00"
  }
 ]
