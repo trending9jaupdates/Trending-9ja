@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "ekiti-police-restrict-vehicle-movement-saturday": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "semi-ajayi-says-hull-city-using": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "no-new-immigration-data-leak-fg": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T09:47:47.564960+00:00"
+ "updated": "2026-12-11T19:06:27.662981+01:00"
 }
