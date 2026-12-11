@@ -337,7 +337,19 @@
   "https://www.premiumtimesng.com/opinion/931668-friday-sermon-sunday-igboho-you-cannot-shatter-the-brotherhood-between-the-north-and-the-south-by-murtadha-gusau.html": "2026-12-11",
   "https://www.channelstv.com/2026/12/10/oyo-2027-i-was-not-imposed-as-apm-governorship-candidate-by-makinde-adekanmbi/": "2026-12-11",
   "https://www.bellanaija.com/2026/12/clout-africa-experience-2026-december/": "2026-12-11",
-  "https://techcabal.com/2026/12/10/how-we-selected-our-second-builders-list/": "2026-12-11"
+  "https://techcabal.com/2026/12/10/how-we-selected-our-second-builders-list/": "2026-12-11",
+  "https://punchng.com/2027-inec-distributes-194230-pvcs-in-kaduna/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-11",
+  "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss": "2026-12-11",
+  "https://punchng.com/bayelsa-boat-tragedy-niwa-reps-donate-250-life-jackets-six-still-missing/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-11",
+  "https://www.vanguardngr.com/2026/12/ai-could-surpass-human-capabilities-by-late-2028-report/": "2026-12-11",
+  "https://punchng.com/immigration-system-foiled-72-million-cyberattack-attempts-minister/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-11",
+  "https://punchng.com/2027-soyinka-backs-obasanjos-call-for-younger-candidates/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-11",
+  "https://www.vanguardngr.com/2026/12/epl-arteta-seeks-answers-to-arsenal-struggles-man-utd-basement-battle/": "2026-12-11",
+  "https://punchng.com/nigerias-sports-budget-up-over-600-since-nsc-return-dikko/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-11",
+  "https://punchng.com/i-wont-criticise-tinubu-to-entertain-people-says-wole-soyinka/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-11",
+  "https://dailypost.ng/2026/12/11/uba-sani-flags-off-kwoi-kafanchan-road-project-harps-on-fg-states-synergy/": "2026-12-11",
+  "https://www.premiumtimesng.com/entertainment/artsbooks/931723-nigerian-author-revisits-1980s-childhood-in-debut-book.html": "2026-12-11",
+  "https://www.channelstv.com/2026/12/11/ai-could-surpass-human-capabilities-by-late-2028-anthropic-economists/": "2026-12-11"
  },
  "published": [
   {
@@ -843,10 +855,36 @@
    "ts": "2026-12-11T07:03:47.357754+01:00",
    "ng": true,
    "src_title": "How we selected our second Builders’ List"
+  },
+  {
+   "id": "inec-distributes-194000-voter-cards-kaduna",
+   "date": "2026-12-11",
+   "title": "INEC Distributes Over 194,000 Voter Cards in Kaduna Ahead of 2027",
+   "category": "Politics",
+   "ts": "2026-12-11T10:43:38.341441+01:00",
+   "ng": true,
+   "src_title": "2027: INEC distributes 194,230 PVCs in Kaduna"
+  },
+  {
+   "id": "gov-uba-sani-flags-off-36km",
+   "date": "2026-12-11",
+   "title": "Gov Uba Sani Flags Off 36km Kwoi–Kafanchan Road in Kaduna State",
+   "category": "Politics",
+   "ts": "2026-12-11T10:46:00.516543+01:00",
+   "ng": true,
+   "src_title": "Uba Sani flags off Kwoi—Kafanchan Road project, harps on FG-states synergy"
+  },
+  {
+   "id": "ai-could-surpass-human-capabilities-late",
+   "date": "2026-12-11",
+   "title": "AI Could Surpass Human Capabilities By Late 2028, Study Warns",
+   "category": "Tech/AI",
+   "ts": "2026-12-11T10:46:48.791719+01:00",
+   "ng": true,
+   "src_title": "AI Could Surpass Human Capabilities By Late 2028 — Anthropic Economists"
   }
  ],
  "retries": {
-  "https://punchng.com/stepmother-19-year-old-arrested-over-bauchi-childrens-deaths/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/katsina-gov-mourns-slain-islamic-cleric-calls-for-probe/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/10/27/african-leaders-asked-to-confront-russia-over-recruitment-of-citizens-for-ukraine-war/": 1,
   "https://dailypost.ng/2026/10/27/two-dead-over-disagreement-in-money-sharing-formula-in-ibadan/": 1,
@@ -1045,7 +1083,8 @@
   "https://www.legit.ng/entertainment/celebrities/1745891-parents-killed-rhemas-childhood-story-emerges-assault-case/": 1,
   "https://punchng.com/tanzanian-preachers-may-warning-resurfaces-after-crash-kills-gospel-singers/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/igbohos-iru-ekun-rejects-militia-tag-says-its-a-registered-security-outfit/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://www.legit.ng/entertainment/celebrities/1746079-phyna-nkechi-blessings-n50m-dispute-mike-premium-announces-fresh-move-promises-evidence/": 1
+  "https://www.legit.ng/entertainment/celebrities/1746079-phyna-nkechi-blessings-n50m-dispute-mike-premium-announces-fresh-move-promises-evidence/": 1,
+  "https://www.vanguardngr.com/2026/12/nis-cyber-attack-we-fixed-data-leaks-built-centre-to-prevent-recurrence-tunji-ojo/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1061,6 +1100,7 @@
   "28b428edf4323d00378fc814a8a08fb9",
   "2a439de7e07754cdb39f6d4bc263cd79",
   "2abcf7c43fdd27caac07e1279f0d73e2",
+  "2da23933993c396a3ae6660b4972d7a6",
   "3715f4a0cc491b4e6f7b53c77055a476",
   "3a1db3ea70ddba506ddb2dc9604ae26d",
   "3f29015696253b2d64ce414f7280eac0",
@@ -1068,8 +1108,10 @@
   "4afa2d41c84fae24ffe5ce9a71891c5d",
   "4d22dbb5444e70421f01335058626631",
   "59ebfbe4c95e6f83ff6b33fc601defcf",
+  "631fe6a90bfca4e8886eda08173fd8d7",
   "67dff9c75e10a843fdaba6d88eb613e5",
   "6c1d984cd556fda6882ca07fe2d8e369",
+  "72affdac6045a88c31208d15b86a8216",
   "73b544f04076007f959a2736ad8f8301",
   "7ac0ea42ff8bde971cae90e667d0bff8",
   "7adc05647185e7dccae74b051690f03c",
@@ -1792,7 +1834,23 @@
    "telegram": "2026-12-11T06:05:06.844123+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "inec-distributes-194000-voter-cards-kaduna": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "gov-uba-sani-flags-off-36km": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ai-could-surpass-human-capabilities-late": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1930,7 +1988,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-11": 3
+  "2026-12-11": 6
  },
  "newsletter_sent_on": "2026-12-09"
 }

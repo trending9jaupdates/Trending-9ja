@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "inec-distributes-194000-voter-cards-kaduna": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "gov-uba-sani-flags-off-36km": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ai-could-surpass-human-capabilities-late": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T06:05:09.847546+00:00"
+ "updated": "2026-12-11T10:46:48.791804+01:00"
 }
