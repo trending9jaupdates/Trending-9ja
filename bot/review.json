@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-ohanaeze-warns-governors-against-using": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "african-startups-raise-328-billion-11",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "sultan-declares-dec-11-start-islamic",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-ohanaeze-warns-governors-against-using",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-12T00:50:57.401149+01:00"
+ "updated": "2026-12-11T23:51:52.809157+00:00"
 }
