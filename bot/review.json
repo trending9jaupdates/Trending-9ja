@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "inec-distributes-194000-voter-cards-kaduna": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "gov-uba-sani-flags-off-36km": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ai-could-surpass-human-capabilities-late": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "tinubu-signs-constitutional-amendment-permitting-creation",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "naira-weakens-against-dollar-yearend-demand",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "tinubus-reforms-have-put-nigeria-track",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "como-held-goalless-draw-real-betis",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "inec-distributes-194000-voter-cards-kaduna",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "gov-uba-sani-flags-off-36km",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "ai-could-surpass-human-capabilities-late",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-11T10:46:48.791804+01:00"
+ "updated": "2026-12-11T09:47:47.564960+00:00"
 }

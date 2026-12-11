@@ -1,68 +1,5 @@
 [
  {
-  "id": "abuja-residents-turn-firewood-cooking-gas",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-07T00:30:33.221138+00:00"
- },
- {
-  "id": "abuja-residents-turn-firewood-cooking-gas",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T00:30:36.221284+00:00"
- },
- {
-  "id": "abuja-residents-turn-firewood-cooking-gas",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T00:30:36.221353+00:00"
- },
- {
-  "id": "abde-scores-100thminute-winner-real-betis",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-07T00:30:37.521522+00:00"
- },
- {
-  "id": "abde-scores-100thminute-winner-real-betis",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T00:30:40.521675+00:00"
- },
- {
-  "id": "abde-scores-100thminute-winner-real-betis",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T00:30:40.521790+00:00"
- },
- {
-  "id": "olubadan-urges-judicial-officers-speed-up",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-07T01:19:49.074329+00:00"
- },
- {
-  "id": "olubadan-urges-judicial-officers-speed-up",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T01:19:52.074488+00:00"
- },
- {
-  "id": "olubadan-urges-judicial-officers-speed-up",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-07T01:19:52.074556+00:00"
- },
- {
   "id": "states-urged-subsidise-electricity-poor-households",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-11T06:05:09.844355+00:00"
+ },
+ {
+  "id": "inec-distributes-194000-voter-cards-kaduna",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T09:47:35.901356+00:00"
+ },
+ {
+  "id": "inec-distributes-194000-voter-cards-kaduna",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T09:47:38.901513+00:00"
+ },
+ {
+  "id": "inec-distributes-194000-voter-cards-kaduna",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T09:47:38.901575+00:00"
+ },
+ {
+  "id": "gov-uba-sani-flags-off-36km",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T09:47:40.723638+00:00"
+ },
+ {
+  "id": "gov-uba-sani-flags-off-36km",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T09:47:43.723800+00:00"
+ },
+ {
+  "id": "gov-uba-sani-flags-off-36km",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T09:47:43.723872+00:00"
+ },
+ {
+  "id": "ai-could-surpass-human-capabilities-late",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-11T09:47:44.561283+00:00"
+ },
+ {
+  "id": "ai-could-surpass-human-capabilities-late",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T09:47:47.561450+00:00"
+ },
+ {
+  "id": "ai-could-surpass-human-capabilities-late",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-11T09:47:47.561515+00:00"
  }
 ]

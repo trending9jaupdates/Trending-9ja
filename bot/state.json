@@ -1832,25 +1832,18 @@
   },
   "techcabal-unveils-process-2025-african-tech": {
    "telegram": "2026-12-11T06:05:06.844123+00:00"
+  },
+  "inec-distributes-194000-voter-cards-kaduna": {
+   "telegram": "2026-12-11T09:47:35.901333+00:00"
+  },
+  "gov-uba-sani-flags-off-36km": {
+   "telegram": "2026-12-11T09:47:40.723621+00:00"
+  },
+  "ai-could-surpass-human-capabilities-late": {
+   "telegram": "2026-12-11T09:47:44.561266+00:00"
   }
  },
- "approved_share": {
-  "inec-distributes-194000-voter-cards-kaduna": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "gov-uba-sani-flags-off-36km": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ai-could-surpass-human-capabilities-late": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
