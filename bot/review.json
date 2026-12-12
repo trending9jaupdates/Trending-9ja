@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "ogun-2027-adeola-promises-under40-youth": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "canada-sets-fivemonth-processing-target-citizenship": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "igp-disu-orders-nationwide-clampdown-illegal": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "sultan-declares-dec-11-start-islamic",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "2027-elections-benue-police-inec-partner",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigerian-breweries-rewards-80-winners-with",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "oyo-2027-adekanmbi-denies-gov-makinde",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "ogun-2027-adeola-promises-under40-youth",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "canada-sets-fivemonth-processing-target-citizenship",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "igp-disu-orders-nationwide-clampdown-illegal",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-12T11:10:02.112507+01:00"
+ "updated": "2026-12-12T10:11:24.753353+00:00"
 }

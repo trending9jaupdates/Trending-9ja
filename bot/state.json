@@ -1919,25 +1919,18 @@
   },
   "2027-ohanaeze-warns-governors-against-using": {
    "telegram": "2026-12-11T23:51:49.806218+00:00"
+  },
+  "ogun-2027-adeola-promises-under40-youth": {
+   "telegram": "2026-12-12T10:11:09.971346+00:00"
+  },
+  "canada-sets-fivemonth-processing-target-citizenship": {
+   "telegram": "2026-12-12T10:11:16.285384+00:00"
+  },
+  "igp-disu-orders-nationwide-clampdown-illegal": {
+   "telegram": "2026-12-12T10:11:21.750735+00:00"
   }
  },
- "approved_share": {
-  "ogun-2027-adeola-promises-under40-youth": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "canada-sets-fivemonth-processing-target-citizenship": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "igp-disu-orders-nationwide-clampdown-illegal": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
