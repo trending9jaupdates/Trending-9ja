@@ -363,7 +363,17 @@
   "https://punchng.com/nrc-suspends-warri-itakpe-train-service-after-derailment/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
   "https://www.channelstv.com/2026/12/12/nrc-temporarily-suspends-warri-itakpe-train-service-after-derailment/": "2026-12-12",
   "https://www.vanguardngr.com/2026/12/canada-reduces-citizenship-certificate-wait-to-five-months-for-two-categories/": "2026-12-12",
-  "https://dailypost.ng/2026/12/12/2027-igp-disu-orders-nationwide-crackdown-on-illegal-firearms-ahead-general-elections/": "2026-12-12"
+  "https://dailypost.ng/2026/12/12/2027-igp-disu-orders-nationwide-crackdown-on-illegal-firearms-ahead-general-elections/": "2026-12-12",
+  "https://punchng.com/sustain-democracy-hold-elected-leaders-accountable-ex-lawmaker-urges-nigerians/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
+  "https://www.channelstv.com/2026/12/12/igp-orders-nationwide-crackdown-on-illegal-firearms-ahead-of-2027-general-elections/": "2026-12-12",
+  "https://punchng.com/2027-returning-presidency-to-north-after-four-years-unfair-says-ganduje/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
+  "https://punchng.com/lagos-prepares-to-airlift-over-200-christian-pilgrims-to-israel-jordan/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
+  "https://punchng.com/photos-apc-holds-presidential-campaign-rally-in-kwara/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
+  "https://businessday.ng/transport/article/nrc-suspends-warri-itakpe-train-service-after-passenger-train-derailment/": "2026-12-12",
+  "https://punchng.com/joshua-faces-x-ray-over-suspected-broken-jaw-after-fury-fight/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
+  "https://punchng.com/plateau-attacks-army-rejects-complicity-claim-says-two-soldiers-killed/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-12",
+  "https://www.vanguardngr.com/2026/12/police-decorate-singer-teni-as-ambassador-at-powa-convention/": "2026-12-12",
+  "https://dailypost.ng/2026/12/12/npfl-biffo-calls-for-fan-support-as-enyimba-prepare-for-oriental-derby/": "2026-12-12"
  },
  "published": [
   {
@@ -941,6 +951,33 @@
    "ts": "2026-12-12T11:10:02.112429+01:00",
    "ng": true,
    "src_title": "2027: IGP Disu orders nationwide crackdown on illegal firearms ahead of general elections"
+  },
+  {
+   "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
+   "date": "2026-12-12",
+   "title": "Sustain Democracy And Hold Leaders Accountable, Ex-Lawmaker Tells Nigerians",
+   "category": "Politics",
+   "ts": "2026-12-12T15:55:00.960237+01:00",
+   "ng": true,
+   "src_title": "Sustain democracy, hold elected leaders accountable, ex-lawmaker urges Nigerians"
+  },
+  {
+   "id": "police-appoint-singer-teni-ambassador-powa",
+   "date": "2026-12-12",
+   "title": "Police Appoint Singer Teni as Ambassador at POWA Convention in Lagos",
+   "category": "Music",
+   "ts": "2026-12-12T15:55:45.189718+01:00",
+   "ng": true,
+   "src_title": "Police decorate singer Teni as ambassador at POWA convention"
+  },
+  {
+   "id": "npfl-biffo-rallies-enyimba-fans-ahead",
+   "date": "2026-12-12",
+   "title": "NPFL: Biffo Rallies Enyimba Fans Ahead Of Crucial Rangers Derby",
+   "category": "Sports",
+   "ts": "2026-12-12T15:56:16.067392+01:00",
+   "ng": true,
+   "src_title": "NPFL: Biffo calls for fans' support as Enyimba get set for Oriental derby"
   }
  ],
  "retries": {
@@ -1209,7 +1246,9 @@
   "d4f8e1510c7a77c1c190b2f63b881837",
   "d76d28d75cd4c2d0468251fef2d9b5b8",
   "d7ae2b51a0d2146a335f1639e702bac9",
+  "d827638782d8bd671408d9a50169d8d1",
   "db6cf83ffb00a760abf14b1d401a67f6",
+  "dfd6d3221aa49fa8a41bd0bd85e2ea0c",
   "e2bfa194fe57fa4c52d934e5b725b935",
   "e5311a8cf4c539f74a88a839f426306a",
   "edc0de9c9005712e600c249577d57a5c",
@@ -1219,7 +1258,8 @@
   "f62df628bf63a2083adfeccbf3d74262",
   "f6821e0d90ee046d6b1707be708b9997",
   "f858d81bb777fb76973d428ec373f895",
-  "ff162aabdfd328537e07dc11888febe4"
+  "ff162aabdfd328537e07dc11888febe4",
+  "ff9fc7e87818090aec7841685545afe8"
  ],
  "telegram_posted": [
   "us-relaxes-select-canadian-import-tariffs",
@@ -1930,7 +1970,23 @@
    "telegram": "2026-12-12T10:11:21.750735+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "sustain-democracy-hold-leaders-accountable-exlawmaker": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "police-appoint-singer-teni-ambassador-powa": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "npfl-biffo-rallies-enyimba-fans-ahead": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2068,7 +2124,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-12": 4
+  "2026-12-12": 7
  },
  "newsletter_sent_on": "2026-12-09"
 }

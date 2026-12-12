@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "sustain-democracy-hold-leaders-accountable-exlawmaker": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "police-appoint-singer-teni-ambassador-powa": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "npfl-biffo-rallies-enyimba-fans-ahead": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T10:11:24.753353+00:00"
+ "updated": "2026-12-12T15:56:16.067491+01:00"
 }
