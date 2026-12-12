@@ -1968,25 +1968,18 @@
   },
   "igp-disu-orders-nationwide-clampdown-illegal": {
    "telegram": "2026-12-12T10:11:21.750735+00:00"
+  },
+  "sustain-democracy-hold-leaders-accountable-exlawmaker": {
+   "telegram": "2026-12-12T14:57:22.951319+00:00"
+  },
+  "police-appoint-singer-teni-ambassador-powa": {
+   "telegram": "2026-12-12T14:57:27.936871+00:00"
+  },
+  "npfl-biffo-rallies-enyimba-fans-ahead": {
+   "telegram": "2026-12-12T14:57:32.802403+00:00"
   }
  },
- "approved_share": {
-  "sustain-democracy-hold-leaders-accountable-exlawmaker": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "police-appoint-singer-teni-ambassador-powa": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "npfl-biffo-rallies-enyimba-fans-ahead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

@@ -1,68 +1,5 @@
 [
  {
-  "id": "zamfara-proposes-n67bn-education-n63bn-health",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-09T04:15:12.421046+00:00"
- },
- {
-  "id": "zamfara-proposes-n67bn-education-n63bn-health",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T04:15:15.421240+00:00"
- },
- {
-  "id": "zamfara-proposes-n67bn-education-n63bn-health",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T04:15:15.421306+00:00"
- },
- {
-  "id": "raphinha-strikes-late-barcelona-edge-manchester",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-09T04:15:18.832146+00:00"
- },
- {
-  "id": "raphinha-strikes-late-barcelona-edge-manchester",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T04:15:21.832300+00:00"
- },
- {
-  "id": "raphinha-strikes-late-barcelona-edge-manchester",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T04:15:21.832362+00:00"
- },
- {
-  "id": "tinubu-signs-constitutional-amendment-permitting-creation",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-09T06:03:55.344583+00:00"
- },
- {
-  "id": "tinubu-signs-constitutional-amendment-permitting-creation",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T06:03:58.344733+00:00"
- },
- {
-  "id": "tinubu-signs-constitutional-amendment-permitting-creation",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T06:03:58.344802+00:00"
- },
- {
   "id": "naira-weakens-against-dollar-yearend-demand",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-12T10:11:24.751149+00:00"
+ },
+ {
+  "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-12T14:57:22.951339+00:00"
+ },
+ {
+  "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-12T14:57:25.951488+00:00"
+ },
+ {
+  "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-12T14:57:25.951549+00:00"
+ },
+ {
+  "id": "police-appoint-singer-teni-ambassador-powa",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-12T14:57:27.936887+00:00"
+ },
+ {
+  "id": "police-appoint-singer-teni-ambassador-powa",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-12T14:57:30.937033+00:00"
+ },
+ {
+  "id": "police-appoint-singer-teni-ambassador-powa",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-12T14:57:30.937089+00:00"
+ },
+ {
+  "id": "npfl-biffo-rallies-enyimba-fans-ahead",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-12T14:57:32.802418+00:00"
+ },
+ {
+  "id": "npfl-biffo-rallies-enyimba-fans-ahead",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-12T14:57:35.802566+00:00"
+ },
+ {
+  "id": "npfl-biffo-rallies-enyimba-fans-ahead",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-12T14:57:35.802627+00:00"
  }
 ]

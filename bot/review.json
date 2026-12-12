@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "sustain-democracy-hold-leaders-accountable-exlawmaker": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "police-appoint-singer-teni-ambassador-powa": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "npfl-biffo-rallies-enyimba-fans-ahead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "oyo-2027-adekanmbi-denies-gov-makinde",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "techcabal-unveils-process-2025-african-tech",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "inec-distributes-194000-voter-cards-kaduna",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "gov-uba-sani-flags-off-36km",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "police-appoint-singer-teni-ambassador-powa",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "npfl-biffo-rallies-enyimba-fans-ahead",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-12T15:56:16.067491+01:00"
+ "updated": "2026-12-12T14:57:35.805879+00:00"
 }
