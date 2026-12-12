@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "ogun-2027-adeola-promises-under40-youth": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "canada-sets-fivemonth-processing-target-citizenship": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "igp-disu-orders-nationwide-clampdown-illegal": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T23:51:52.809157+00:00"
+ "updated": "2026-12-12T11:10:02.112507+01:00"
 }
