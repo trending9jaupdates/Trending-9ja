@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "how-nigerian-edtech-startup-class54-was": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T14:57:35.805879+00:00"
+ "updated": "2026-12-13T07:04:38.113823+01:00"
 }
