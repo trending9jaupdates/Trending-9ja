@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "how-nigerian-edtech-startup-class54-was": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "gov-uba-sani-flags-off-36km",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "ai-could-surpass-human-capabilities-late",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "how-nigerian-edtech-startup-class54-was",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-13T07:04:38.113823+01:00"
+ "updated": "2026-12-13T06:05:25.865289+00:00"
 }

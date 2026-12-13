@@ -1,26 +1,5 @@
 [
  {
-  "id": "naira-weakens-against-dollar-yearend-demand",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-09T06:03:59.471588+00:00"
- },
- {
-  "id": "naira-weakens-against-dollar-yearend-demand",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T06:04:02.471759+00:00"
- },
- {
-  "id": "naira-weakens-against-dollar-yearend-demand",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T06:04:02.471830+00:00"
- },
- {
   "id": "tinubus-reforms-have-put-nigeria-track",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-12T14:57:35.802627+00:00"
+ },
+ {
+  "id": "how-nigerian-edtech-startup-class54-was",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-13T06:05:22.862974+00:00"
+ },
+ {
+  "id": "how-nigerian-edtech-startup-class54-was",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-13T06:05:25.863104+00:00"
+ },
+ {
+  "id": "how-nigerian-edtech-startup-class54-was",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-13T06:05:25.863166+00:00"
  }
 ]
