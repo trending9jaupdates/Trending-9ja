@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "diana-eneje-hosts-igbothemed-bridesmaid-proposal": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigerian-firms-raise-n176-trillion-commercial": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T06:05:25.865289+00:00"
+ "updated": "2026-12-13T09:04:34.862089+01:00"
 }
