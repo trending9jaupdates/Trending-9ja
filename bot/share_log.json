@@ -1,82 +1,5 @@
 [
  {
-  "id": "governor-nwifuru-presents-87178bn-2027-budget",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-09T21:25:23.280816+00:00"
- },
- {
-  "id": "governor-nwifuru-presents-87178bn-2027-budget",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T21:25:26.280945+00:00"
- },
- {
-  "id": "governor-nwifuru-presents-87178bn-2027-budget",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-09T21:25:26.281011+00:00"
- },
- {
-  "id": "governor-nwifuru-presents-87178bn-2027-budget",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768328+00:00"
- },
- {
-  "id": "como-held-goalless-draw-real-betis",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768371+00:00"
- },
- {
-  "id": "tinubus-reforms-have-put-nigeria-track",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768383+00:00"
- },
- {
-  "id": "naira-weakens-against-dollar-yearend-demand",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768392+00:00"
- },
- {
-  "id": "tinubu-signs-constitutional-amendment-permitting-creation",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768401+00:00"
- },
- {
-  "id": "raphinha-strikes-late-barcelona-edge-manchester",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768410+00:00"
- },
- {
-  "id": "zamfara-proposes-n67bn-education-n63bn-health",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768419+00:00"
- },
- {
-  "id": "aliko-dangote-pauses-social-outings-30",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 22:31)",
-  "at": "2026-12-09T21:25:26.768433+00:00"
- },
- {
   "id": "nigerian-navy-opens-288-apartments-cctv",
   "target": "telegram",
   "ok": true,
@@ -558,5 +481,82 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-13T08:05:49.992449+00:00"
+ },
+ {
+  "id": "epl-mateta-nets-brace-crystal-palace",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-13T21:58:45.362835+00:00"
+ },
+ {
+  "id": "epl-mateta-nets-brace-crystal-palace",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-13T21:58:48.362985+00:00"
+ },
+ {
+  "id": "epl-mateta-nets-brace-crystal-palace",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-13T21:58:48.363047+00:00"
+ },
+ {
+  "id": "malawi-star-temwa-chawinga-wins-bbc",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-13T21:58:50.107517+00:00"
+ },
+ {
+  "id": "malawi-star-temwa-chawinga-wins-bbc",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-13T21:58:53.107663+00:00"
+ },
+ {
+  "id": "malawi-star-temwa-chawinga-wins-bbc",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-13T21:58:53.107730+00:00"
+ },
+ {
+  "id": "malawi-star-temwa-chawinga-wins-bbc",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:04)",
+  "at": "2026-12-13T21:58:53.607207+00:00"
+ },
+ {
+  "id": "epl-mateta-nets-brace-crystal-palace",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:04)",
+  "at": "2026-12-13T21:58:53.607244+00:00"
+ },
+ {
+  "id": "nigerian-firms-raise-n176-trillion-commercial",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:04)",
+  "at": "2026-12-13T21:58:53.607252+00:00"
+ },
+ {
+  "id": "diana-eneje-hosts-igbothemed-bridesmaid-proposal",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:04)",
+  "at": "2026-12-13T21:58:53.607259+00:00"
+ },
+ {
+  "id": "how-nigerian-edtech-startup-class54-was",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:04)",
+  "at": "2026-12-13T21:58:53.607264+00:00"
  }
 ]

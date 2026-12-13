@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "epl-mateta-nets-brace-crystal-palace": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "malawi-star-temwa-chawinga-wins-bbc": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "semi-ajayi-says-hull-city-using",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "no-new-immigration-data-leak-fg",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-ohanaeze-warns-governors-against-using",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "epl-mateta-nets-brace-crystal-palace",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "malawi-star-temwa-chawinga-wins-bbc",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-13T22:57:39.396780+01:00"
+ "updated": "2026-12-13T21:58:53.609855+00:00"
 }

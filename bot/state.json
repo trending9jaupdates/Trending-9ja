@@ -1377,12 +1377,6 @@
   "telegram"
  ],
  "shared": {
-  "taraba-poly-denies-online-report-proposed": {
-   "telegram": "2026-11-02T16:41:43.855336+00:00"
-  },
-  "inec-promises-inclusive-2027-elections-persons": {
-   "telegram": "2026-11-02T19:30:05.892979+00:00"
-  },
   "alnassr-thrash-pakhtakor-62-champions-league": {
    "telegram": "2026-11-03T08:28:30.317686+00:00"
   },
@@ -1997,20 +1991,15 @@
   },
   "nigerian-firms-raise-n176-trillion-commercial": {
    "telegram": "2026-12-13T08:05:46.992221+00:00"
+  },
+  "epl-mateta-nets-brace-crystal-palace": {
+   "telegram": "2026-12-13T21:58:45.362812+00:00"
+  },
+  "malawi-star-temwa-chawinga-wins-bbc": {
+   "telegram": "2026-12-13T21:58:50.107502+00:00"
   }
  },
- "approved_share": {
-  "epl-mateta-nets-brace-crystal-palace": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "malawi-star-temwa-chawinga-wins-bbc": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2150,5 +2139,5 @@
  "auto_count": {
   "2026-12-13": 5
  },
- "newsletter_sent_on": "2026-12-09"
+ "newsletter_sent_on": "2026-12-13"
 }
