@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "epl-mateta-nets-brace-crystal-palace": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "malawi-star-temwa-chawinga-wins-bbc": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T08:05:49.995209+00:00"
+ "updated": "2026-12-13T22:57:39.396780+01:00"
 }
