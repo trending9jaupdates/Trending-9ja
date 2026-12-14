@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "tinubu-celebrates-uzodimma-68-applauds-his": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nuc-claims-nigerian-university-degrees-are": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "igp-disu-orders-nationwide-clampdown-illegal",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "police-appoint-singer-teni-ambassador-powa",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "tinubu-celebrates-uzodimma-68-applauds-his",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nuc-claims-nigerian-university-degrees-are",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-14T09:44:21.046137+01:00"
+ "updated": "2026-12-14T08:45:16.711318+00:00"
 }
