@@ -1377,16 +1377,6 @@
   "telegram"
  ],
  "shared": {
-  "alnassr-thrash-pakhtakor-62-champions-league": {
-   "telegram": "2026-11-03T08:28:30.317686+00:00"
-  },
-  "nigeria-france-target-higher-energy-investments": {
-   "telegram": "2026-11-03T17:14:59.030868+00:00"
-  },
-  "gombe-varsity-asuu-rejects-salary-arrears": {
-   "telegram": "2026-11-03T18:03:52.367758+00:00",
-   "newsletter": "2026-11-03T18:03:56.185639+00:00"
-  },
   "2027-ogun-indigenes-back-adebutu-under": {
    "telegram": "2026-11-03T22:41:30.219707+00:00"
   },
@@ -1997,25 +1987,18 @@
   },
   "malawi-star-temwa-chawinga-wins-bbc": {
    "telegram": "2026-12-13T21:58:50.107502+00:00"
+  },
+  "nigerian-assets-becoming-more-attractive-investors": {
+   "telegram": "2026-12-14T05:31:33.721998+00:00"
+  },
+  "petrol-prices-drop-n1130-per-litre": {
+   "telegram": "2026-12-14T05:31:38.514572+00:00"
+  },
+  "actress-linda-osifo-weds-partner-ose": {
+   "telegram": "2026-12-14T05:31:43.333191+00:00"
   }
  },
- "approved_share": {
-  "nigerian-assets-becoming-more-attractive-investors": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "petrol-prices-drop-n1130-per-litre": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "actress-linda-osifo-weds-partner-ose": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

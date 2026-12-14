@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nigerian-assets-becoming-more-attractive-investors": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "petrol-prices-drop-n1130-per-litre": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "actress-linda-osifo-weds-partner-ose": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-ohanaeze-warns-governors-against-using",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "ogun-2027-adeola-promises-under40-youth",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "canada-sets-fivemonth-processing-target-citizenship",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "igp-disu-orders-nationwide-clampdown-illegal",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nigerian-assets-becoming-more-attractive-investors",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "petrol-prices-drop-n1130-per-litre",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "actress-linda-osifo-weds-partner-ose",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-14T06:30:47.523610+01:00"
+ "updated": "2026-12-14T05:31:46.335613+00:00"
 }

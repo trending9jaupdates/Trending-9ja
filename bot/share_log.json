@@ -1,68 +1,5 @@
 [
  {
-  "id": "nigerian-navy-opens-288-apartments-cctv",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-10T08:25:57.934332+00:00"
- },
- {
-  "id": "nigerian-navy-opens-288-apartments-cctv",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-10T08:26:00.934501+00:00"
- },
- {
-  "id": "nigerian-navy-opens-288-apartments-cctv",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-10T08:26:00.934570+00:00"
- },
- {
-  "id": "african-startups-raise-328-billion-11",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-10T08:26:03.232992+00:00"
- },
- {
-  "id": "african-startups-raise-328-billion-11",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-10T08:26:06.233124+00:00"
- },
- {
-  "id": "african-startups-raise-328-billion-11",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-10T08:26:06.233188+00:00"
- },
- {
-  "id": "sultan-declares-dec-11-start-islamic",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-10T09:50:48.175659+00:00"
- },
- {
-  "id": "sultan-declares-dec-11-start-islamic",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-10T09:50:51.175843+00:00"
- },
- {
-  "id": "sultan-declares-dec-11-start-islamic",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-10T09:50:51.175914+00:00"
- },
- {
   "id": "2027-elections-benue-police-inec-partner",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": true,
   "message": "in today's email (sends 23:04)",
   "at": "2026-12-13T21:58:53.607264+00:00"
+ },
+ {
+  "id": "nigerian-assets-becoming-more-attractive-investors",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-14T05:31:33.722018+00:00"
+ },
+ {
+  "id": "nigerian-assets-becoming-more-attractive-investors",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-14T05:31:36.722157+00:00"
+ },
+ {
+  "id": "nigerian-assets-becoming-more-attractive-investors",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-14T05:31:36.722228+00:00"
+ },
+ {
+  "id": "petrol-prices-drop-n1130-per-litre",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-14T05:31:38.514590+00:00"
+ },
+ {
+  "id": "petrol-prices-drop-n1130-per-litre",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-14T05:31:41.514747+00:00"
+ },
+ {
+  "id": "petrol-prices-drop-n1130-per-litre",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-14T05:31:41.514815+00:00"
+ },
+ {
+  "id": "actress-linda-osifo-weds-partner-ose",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-14T05:31:43.333210+00:00"
+ },
+ {
+  "id": "actress-linda-osifo-weds-partner-ose",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-14T05:31:46.333342+00:00"
+ },
+ {
+  "id": "actress-linda-osifo-weds-partner-ose",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-14T05:31:46.333412+00:00"
  }
 ]
