@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "nigerian-assets-becoming-more-attractive-investors": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "petrol-prices-drop-n1130-per-litre": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "actress-linda-osifo-weds-partner-ose": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T21:58:53.609855+00:00"
+ "updated": "2026-12-14T06:30:47.523610+01:00"
 }

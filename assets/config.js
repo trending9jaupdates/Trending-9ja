@@ -79,11 +79,28 @@ var MONETAG_CONFIG = {
   "sponsored": {
     "url": "https://uplcm.com/4/12034916",
     "label": "Sponsored",
-    "text": "Discover today’s top trending offers →",
-    "afterParagraph": 3,
-    "afterStory": true,
+    "texts": [
+      "Discover today’s top trending offers →",
+      "Trending now: offers Nigerians are talking about →",
+      "Don’t miss today’s hottest deals →",
+      "See what’s popular right now →"
+    ],
+    "urls": {}
+  },
+  "layout": {
+    "topStrip": true,
+    "homeBannerAfterCards": 4,
     "feedEvery": 8,
-    "feedMax": 2
+    "feedMax": 2,
+    "sidebar": 2,
+    "inArticleAfter": [
+      2,
+      6
+    ],
+    "afterStory": true,
+    "beforeRelated": true,
+    "mobileAnchor": true,
+    "footerStrip": true
   },
   "zones": [
     {

@@ -246,3 +246,39 @@ main.page a{color:var(--green)}
 /* ===== sponsored card ===== */
 .sponsored-card .sp-ph{height:200px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font-size:1.1rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#4a4a4a,#7a7a7a)}
 .sponsored-card .category-tag{background:#777}
+
+/* ===== THEME SKIN (managed by the bot - edit bot/config.json, not this file) ===== */
+html{background:#004d33}
+body{background-color:#005a39;background-image:radial-gradient(1100px 520px at 12% -8%,rgba(0,168,107,.55),transparent 62%),radial-gradient(900px 480px at 100% 6%,rgba(0,135,81,.5),transparent 60%),linear-gradient(180deg,#006640 0%,#005a39 45%,#00432b 100%);background-attachment:fixed;background-repeat:no-repeat;min-height:100vh}
+header{position:sticky;top:12px;z-index:1000;margin:12px auto 0;width:calc(100% - 24px);max-width:1240px;border-radius:22px;background:linear-gradient(150deg,#ffffff 0%,#eef6f1 100%);box-shadow:0 22px 40px rgba(0,0,0,.38),0 6px 14px rgba(0,0,0,.22),inset 0 1px 0 #fff,inset 0 -4px 0 rgba(0,102,64,.2);perspective:1000px;--hy:0%;--rx:0deg;--ry:0deg;transform:translate3d(0,var(--hy),0) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .35s ease,opacity .3s ease}
+header.hdr-hidden{--hy:-175%;opacity:0;pointer-events:none}
+.nav-container{padding:.6rem 1.4rem;transform-style:preserve-3d}
+.logo img{height:52px;border-radius:10px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+nav ul{flex-wrap:wrap;gap:.3rem .6rem;justify-content:center}
+nav a{display:inline-block;padding:.4rem .8rem;border-radius:999px;transition:background .25s,color .25s,transform .25s}
+nav a:hover{background:rgba(0,135,81,.12);transform:translateY(-2px)}
+nav a.active{background:var(--green);color:#fff;border-bottom:0;box-shadow:0 6px 12px rgba(0,135,81,.45)}
+@keyframes t9float{0%,100%{transform:translateY(-2px) rotateX(1.6deg)}50%{transform:translateY(3px) rotateX(-1.2deg)}}
+@media (prefers-reduced-motion:no-preference){.nav-container{animation:t9float 7s ease-in-out infinite}.logo img{transition:transform .3s}.logo img:hover{transform:translateZ(30px) scale(1.06) rotate(-2deg)}}
+@media (prefers-reduced-motion:reduce){header{transition:none}}
+.hero{max-width:1240px;width:calc(100% - 24px);margin:1.2rem auto 0;border-radius:28px;background:linear-gradient(135deg,rgba(0,102,64,.78),rgba(0,168,107,.5));box-shadow:0 22px 50px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.25);backdrop-filter:blur(6px)}
+.posts-section,.categories,.related-wrap{background:rgba(255,255,255,.97);border-radius:26px;padding:2rem;margin:2rem auto;max-width:1240px;width:calc(100% - 24px);box-shadow:0 22px 50px rgba(0,0,0,.28)}
+.article-layout{margin-top:1.4rem}
+.ad-strip{max-width:1240px;width:calc(100% - 24px);margin:12px auto 0;border-radius:14px;border-bottom:0;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+footer{border-radius:30px 30px 0 0;margin-top:3rem}
+@media(max-width:720px){header{top:6px;margin-top:6px;width:calc(100% - 12px);border-radius:16px}.nav-container{padding:.5rem .8rem;gap:.4rem}.logo img{height:42px}nav a{padding:.3rem .55rem;font-size:.85rem}.hero{width:calc(100% - 12px);border-radius:20px}.posts-section,.categories,.related-wrap{padding:1rem;border-radius:18px;width:calc(100% - 12px);margin:1rem auto}}
+/* ===== END THEME SKIN ===== */
+
+/* ===== ad layout ===== */
+.ad-strip{display:flex;gap:.6rem;align-items:center;justify-content:center;padding:.45rem 1rem;background:#f4f7f5;border-bottom:1px solid #dbe4df;font-size:.88rem}
+.ad-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:#777}
+.ad-link{color:#006640;font-weight:600;text-decoration:none}
+.ad-link:hover{text-decoration:underline}
+.ad-box{display:flex;flex-direction:column;gap:.35rem;padding:1rem;background:#fff;border:1px solid #dbe4df;border-radius:12px;text-align:center}
+.ad-box .ad-link{font-size:1.05rem}
+.ad-box .ad-go{font-size:.85rem;color:#777}
+.ad-wide{margin:1.2rem 0;grid-column:1 / -1}
+.ad-sticky{position:sticky;top:1rem}
+.ad-anchor{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:.6rem;align-items:center;justify-content:center;padding:.7rem 2.6rem .7rem 1rem;background:#fff;border-top:1px solid #dbe4df;box-shadow:0 -2px 10px rgba(0,0,0,.12);font-size:.92rem}
+.ad-anchor .ad-close{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;background:transparent;font-size:1.5rem;color:#555;cursor:pointer}
+@media(min-width:701px){.ad-anchor{display:none}}
