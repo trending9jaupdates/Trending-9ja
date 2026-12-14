@@ -1797,20 +1797,34 @@ def apply_content_fixes(state, today):
 
 
 # --------------------------------------------------------------------------- Monetag (ads) - controlled from bot/config.json
-MONETAG_JS = "  // ---- Monetag (bot-managed) ----\n  (function () {\n    var M = window.MONETAG_CONFIG || {};\n    if (!M.enabled) return;\n    var path = location.pathname;\n    var inNews = path.indexOf('/news/') >= 0;\n    var isHome = path === '/' || /(^|\\/)index\\.html$/.test(path) || /\\/Trending-9ja\\/?$/.test(path);\n    var art = document.getElementsByClassName('full-post')[0];\n    if (inNews) {\n      if (!art) return;\n      var words = (art.textContent || '').replace(/\\s+/g, ' ').trim().split(' ').length;\n      if (words < (M.minWords || 150)) return;            // thin pages get no ads\n    }\n    var S = M.sponsored || {};\n    function has(e, re) { return re.test((e && e.className) || ''); }\n    function skip(p) {\n      for (var e = p; e && e !== art; e = e.parentNode) {\n        if (has(e, /(^|\\s)(prev-box|listen-box|share|update-box|nl-box|signup-box|related|sources|credit|meta)(\\s|$)/)) return true;\n      }\n      return false;\n    }\n    function line() {\n      var d = document.createElement('div'); d.className = 'sponsor-line';\n      var l = document.createElement('span'); l.textContent = S.label || 'Sponsored';\n      var a = document.createElement('a'); a.href = S.url; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';\n      a.textContent = S.text || 'Learn more';\n      d.appendChild(l); d.appendChild(a); return d;\n    }\n    function feedCard() {\n      var c = document.createElement('article'); c.className = 'post-card sponsored-card';\n      var a = document.createElement('a'); a.className = 'card-link'; a.href = S.url; a.target = '_blank';\n      a.rel = 'sponsored nofollow noopener'; a.setAttribute('aria-label', S.label || 'Sponsored');\n      var ph = document.createElement('div'); ph.className = 'ph sp-ph'; ph.textContent = S.text || 'Learn more';\n      var b = document.createElement('div'); b.className = 'post-content';\n      var t = document.createElement('span'); t.className = 'category-tag'; t.textContent = S.label || 'Sponsored';\n      b.appendChild(t); c.appendChild(a); c.appendChild(ph); c.appendChild(b); return c;\n    }\n    if (inNews && S.url) {\n      var ps = [].filter.call(art.getElementsByTagName('p'), function (p) { return !skip(p); });\n      var n = S.afterParagraph || 3;\n      var at = ps[Math.min(n - 1, ps.length - 1)];\n      if (at && at.parentNode) at.parentNode.insertBefore(line(), at.nextSibling);\n      if (S.afterStory && ps.length > n + 2) {\n        var last = ps[ps.length - 1];\n        if (last.parentNode) last.parentNode.insertBefore(line(), last.nextSibling);\n      }\n    }\n    if (!inNews && S.url && S.feedEvery > 0) {\n      var grids = document.getElementsByClassName('posts-grid'), placed = 0, max = S.feedMax || 2;\n      for (var g = 0; g < grids.length && placed < max; g++) {\n        var cards = [].filter.call(grids[g].children, function (c) { return has(c, /(^|\\s)post-card(\\s|$)/) && c.style.display !== 'none'; });\n        for (var i = S.feedEvery - 1; i < cards.length && placed < max; i += S.feedEvery) {\n          if (cards[i].parentNode) { cards[i].parentNode.insertBefore(feedCard(), cards[i].nextSibling); placed++; }\n        }\n      }\n    }\n    (M.zones || []).forEach(function (z) {\n      if (!z || !z.zone || !z.src) return;\n      var on = z.on || 'story_open';\n      if (on === 'story_open' && !inNews) return;\n      if (on === 'home' && !isHome) return;\n      var sc = document.createElement('script'); sc.dataset.zone = z.zone; sc.src = z.src; sc.async = true;\n      (document.body || document.documentElement).appendChild(sc);\n    });\n  })();\n  // ---- end Monetag ----\n"
-MONETAG_CSS = '\n/* ===== sponsored card ===== */\n.sponsored-card .sp-ph{height:200px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font-size:1.1rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#4a4a4a,#7a7a7a)}\n.sponsored-card .category-tag{background:#777}\n'
+MONETAG_JS = "  // ---- Monetag (bot-managed) ----\n  (function () {\n    var M = window.MONETAG_CONFIG || {};\n    if (!M.enabled) return;\n    var path = location.pathname;\n    if (/(^|\\/)(about|contact|privacy|terms)\\.html$/.test(path)) return;      // no ads on the policy pages\n    var inNews = path.indexOf('/news/') >= 0;\n    var isHome = path === '/' || /(^|\\/)index\\.html$/.test(path) || /\\/Trending-9ja\\/?$/.test(path);\n    var art = document.getElementsByClassName('full-post')[0];\n    if (inNews) {\n      if (!art) return;\n      var words = (art.textContent || '').replace(/\\s+/g, ' ').trim().split(' ').length;\n      if (words < (M.minWords || 150)) return;                                  // thin pages get no ads\n    }\n    var S = M.sponsored || {}, L = M.layout || {};\n    var texts = (S.texts && S.texts.length) ? S.texts : [S.text || 'Learn more'], tix = 0;\n    function nextText() { return texts[(tix++) % texts.length]; }\n    function urlFor(slot) { return (S.urls && S.urls[slot]) || S.url; }\n    function has(e, re) { return re.test((e && e.className) || ''); }\n    function mk(tag, cls, text) { var e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; }\n    function link(slot, cls) {\n      var a = mk('a', cls, nextText()); a.href = urlFor(slot); a.target = '_blank'; a.rel = 'sponsored nofollow noopener'; return a;\n    }\n    function strip(slot) { var d = mk('div', 'ad-strip'); d.appendChild(mk('span', 'ad-label', S.label || 'Sponsored')); d.appendChild(link(slot, 'ad-link')); return d; }\n    function box(slot, extra) {\n      var d = mk('div', 'ad-box' + (extra ? ' ' + extra : '')); d.appendChild(mk('span', 'ad-label', S.label || 'Sponsored'));\n      d.appendChild(link(slot, 'ad-link')); d.appendChild(mk('span', 'ad-go', 'Learn more \\u2192')); return d;\n    }\n    function line(slot) {\n      var d = mk('div', 'sponsor-line'); d.appendChild(mk('span', '', S.label || 'Sponsored')); d.appendChild(link(slot, '')); return d;\n    }\n    function feedCard() {\n      var c = mk('article', 'post-card sponsored-card');\n      var a = mk('a', 'card-link'); a.href = urlFor('feed'); a.target = '_blank'; a.rel = 'sponsored nofollow noopener'; a.setAttribute('aria-label', S.label || 'Sponsored');\n      var b = mk('div', 'post-content'); b.appendChild(mk('span', 'category-tag', S.label || 'Sponsored'));\n      c.appendChild(a); c.appendChild(mk('div', 'ph sp-ph', nextText())); c.appendChild(b); return c;\n    }\n    function after(node, el) { if (node && node.parentNode) node.parentNode.insertBefore(el, node.nextSibling); }\n    function skip(p) {\n      for (var e = p; e && e !== art; e = e.parentNode) {\n        if (has(e, /(^|\\s)(prev-box|listen-box|share|update-box|nl-box|signup-box|related|sources|credit|meta)(\\s|$)/)) return true;\n      }\n      return false;\n    }\n    if (S.url) {\n      var hdr = document.getElementsByTagName('header')[0];\n      if (L.topStrip) after(hdr, strip('top'));\n      if (inNews) {\n        var ps = [].filter.call(art.getElementsByTagName('p'), function (p) { return !skip(p); });\n        var marks = Array.isArray(L.inArticleAfter) ? L.inArticleAfter : [3], seen = {}, targets = [];\n        marks.forEach(function (n) { var p = ps[Math.min(n, ps.length) - 1]; if (p && !seen[n]) { seen[n] = 1; targets.push(p); } });\n        if (L.afterStory && ps.length > 5) targets.push(ps[ps.length - 1]);\n        targets.forEach(function (p, i) { after(p, line(i === targets.length - 1 && L.afterStory ? 'end' : 'article' + i)); });\n        var rel = document.getElementsByClassName('related-wrap')[0];\n        if (L.beforeRelated && rel && rel.parentNode) rel.parentNode.insertBefore(box('related', 'ad-wide'), rel);\n      }\n      var side = document.getElementsByClassName('side-col')[0];\n      if (side && L.sidebar > 0) {\n        side.insertBefore(box('side1', 'ad-sticky'), side.firstChild);\n        if (L.sidebar > 1) side.appendChild(box('side2'));\n      }\n      if (!inNews) {\n        var grids = document.getElementsByClassName('posts-grid');\n        var shown = grids[0] ? [].filter.call(grids[0].children, function (c) { return has(c, /(^|\\s)post-card(\\s|$)/) && c.style.display !== 'none'; }) : [];\n        if (L.homeBannerAfterCards > 0 && shown.length >= L.homeBannerAfterCards) after(shown[L.homeBannerAfterCards - 1], box('home', 'ad-wide'));\n        var placed = 0, max = L.feedMax || 2;\n        for (var g = 0; g < grids.length && L.feedEvery > 0 && placed < max; g++) {\n          var cards = [].filter.call(grids[g].children, function (c) { return has(c, /(^|\\s)post-card(\\s|$)/) && c.style.display !== 'none'; });\n          for (var i = L.feedEvery - 1; i < cards.length && placed < max; i += L.feedEvery) { after(cards[i], feedCard()); placed++; }\n        }\n      }\n      var ft = document.getElementsByTagName('footer')[0];\n      if (L.footerStrip && ft && ft.parentNode) ft.parentNode.insertBefore(strip('footer'), ft);\n      var closed = false; try { closed = !!sessionStorage.getItem('adAnchorClosed'); } catch (e) { /* private mode */ }\n      if (L.mobileAnchor && !closed && (window.innerWidth || 1024) <= 700 && document.body) {\n        var an = mk('div', 'ad-anchor'); an.appendChild(mk('span', 'ad-label', S.label || 'Sponsored')); an.appendChild(link('anchor', 'ad-link'));\n        var x = mk('button', 'ad-close', '\\u00d7'); x.setAttribute('aria-label', 'Close');\n        x.onclick = function () { if (an.parentNode) an.parentNode.removeChild(an); document.body.style.paddingBottom = ''; try { sessionStorage.setItem('adAnchorClosed', '1'); } catch (e) { /* ignore */ } };\n        an.appendChild(x); document.body.appendChild(an); document.body.style.paddingBottom = '64px';\n      }\n    }\n    (M.zones || []).forEach(function (z) {\n      if (!z || !z.zone || !z.src) return;\n      var on = z.on || 'story_open';\n      if (on === 'story_open' && !inNews) return;\n      if (on === 'home' && !isHome) return;\n      var sc = document.createElement('script'); sc.dataset.zone = z.zone; sc.src = z.src; sc.async = true;\n      (document.body || document.documentElement).appendChild(sc);\n    });\n  })();\n  // ---- end Monetag ----\n"
+MONETAG_CSS = '\n/* ===== ad layout ===== */\n.ad-strip{display:flex;gap:.6rem;align-items:center;justify-content:center;padding:.45rem 1rem;background:#f4f7f5;border-bottom:1px solid #dbe4df;font-size:.88rem}\n.ad-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:#777}\n.ad-link{color:#006640;font-weight:600;text-decoration:none}\n.ad-link:hover{text-decoration:underline}\n.ad-box{display:flex;flex-direction:column;gap:.35rem;padding:1rem;background:#fff;border:1px solid #dbe4df;border-radius:12px;text-align:center}\n.ad-box .ad-link{font-size:1.05rem}\n.ad-box .ad-go{font-size:.85rem;color:#777}\n.ad-wide{margin:1.2rem 0;grid-column:1 / -1}\n.ad-sticky{position:sticky;top:1rem}\n.ad-anchor{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:.6rem;align-items:center;justify-content:center;padding:.7rem 2.6rem .7rem 1rem;background:#fff;border-top:1px solid #dbe4df;box-shadow:0 -2px 10px rgba(0,0,0,.12);font-size:.92rem}\n.ad-anchor .ad-close{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;background:transparent;font-size:1.5rem;color:#555;cursor:pointer}\n@media(min-width:701px){.ad-anchor{display:none}}\n'
 _MT_META = re.compile(r'<meta name="monetag" content="[^"]*">')
 
 
 def _monetag_block(m):
-    s = m.get("sponsored") or {}
+    s_ = m.get("sponsored") or {}
+    L = m.get("layout") or {}
+    texts = s_.get("texts") or ([s_["text"]] if s_.get("text") else ["Learn more"])
+    after = L.get("in_article_after")
+    if after is None:
+        after = [int(s_.get("after_paragraph", 3))]
     obj = {"enabled": bool(m.get("enabled"))}
     if obj["enabled"]:
         obj.update({
             "minWords": int(m.get("min_story_words", 150)),
-            "sponsored": {"url": s.get("url", ""), "label": s.get("label", "Sponsored"), "text": s.get("text", "Learn more"),
-                          "afterParagraph": int(s.get("after_paragraph", 3)), "afterStory": bool(s.get("after_story", True)),
-                          "feedEvery": int(s.get("feed_every", 0)), "feedMax": int(s.get("feed_max", 2))},
+            "sponsored": {"url": s_.get("url", ""), "label": s_.get("label", "Sponsored"), "texts": texts,
+                          "urls": {k: v for k, v in (s_.get("urls") or {}).items() if str(v).startswith("https://")}},
+            "layout": {"topStrip": bool(L.get("top_strip", False)),
+                       "homeBannerAfterCards": int(L.get("home_banner_after_cards", 0)),
+                       "feedEvery": int(L.get("feed_every", s_.get("feed_every", 0))),
+                       "feedMax": int(L.get("feed_max", s_.get("feed_max", 2))),
+                       "sidebar": int(L.get("sidebar", 0)),
+                       "inArticleAfter": [int(x) for x in after],
+                       "afterStory": bool(L.get("after_story", s_.get("after_story", True))),
+                       "beforeRelated": bool(L.get("before_related", False)),
+                       "mobileAnchor": bool(L.get("mobile_anchor", False)),
+                       "footerStrip": bool(L.get("footer_strip", False))},
             "zones": [{"zone": str(z.get("zone", "")), "src": z.get("src", ""), "on": z.get("on", "story_open")}
                       for z in (m.get("zones") or [])
                       if z.get("zone") and str(z.get("src", "")).startswith("https://") and z.get("on", "story_open") != "off"]})
@@ -1852,7 +1866,7 @@ def apply_monetag():
             write(sj, new)
             changed += 1
     css = ROOT / "assets" / "style.css"
-    if css.exists() and "sponsored card" not in read(css):
+    if css.exists() and "===== ad layout =====" not in read(css):
         write(css, read(css) + MONETAG_CSS)
         changed += 1
     tag = (m.get("verification_meta") or "").strip()
@@ -1868,6 +1882,52 @@ def apply_monetag():
             new = new.replace("<head>", "<head>" + want, 1)
         if new != t:
             write(p, new)
+            changed += 1
+    return changed
+
+
+
+# --------------------------------------------------------------------------- theme: green screen, floating header
+THEME_CSS = '\n/* ===== THEME SKIN (managed by the bot - edit bot/config.json, not this file) ===== */\nhtml{background:#004d33}\nbody{background-color:#005a39;background-image:radial-gradient(1100px 520px at 12% -8%,rgba(0,168,107,.55),transparent 62%),radial-gradient(900px 480px at 100% 6%,rgba(0,135,81,.5),transparent 60%),linear-gradient(180deg,#006640 0%,#005a39 45%,#00432b 100%);background-attachment:fixed;background-repeat:no-repeat;min-height:100vh}\nheader{position:sticky;top:12px;z-index:1000;margin:12px auto 0;width:calc(100% - 24px);max-width:1240px;border-radius:22px;background:linear-gradient(150deg,#ffffff 0%,#eef6f1 100%);box-shadow:0 22px 40px rgba(0,0,0,.38),0 6px 14px rgba(0,0,0,.22),inset 0 1px 0 #fff,inset 0 -4px 0 rgba(0,102,64,.2);perspective:1000px;--hy:0%;--rx:0deg;--ry:0deg;transform:translate3d(0,var(--hy),0) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .35s ease,opacity .3s ease}\nheader.hdr-hidden{--hy:-175%;opacity:0;pointer-events:none}\n.nav-container{padding:.6rem 1.4rem;transform-style:preserve-3d}\n.logo img{height:52px;border-radius:10px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}\nnav ul{flex-wrap:wrap;gap:.3rem .6rem;justify-content:center}\nnav a{display:inline-block;padding:.4rem .8rem;border-radius:999px;transition:background .25s,color .25s,transform .25s}\nnav a:hover{background:rgba(0,135,81,.12);transform:translateY(-2px)}\nnav a.active{background:var(--green);color:#fff;border-bottom:0;box-shadow:0 6px 12px rgba(0,135,81,.45)}\n@keyframes t9float{0%,100%{transform:translateY(-2px) rotateX(1.6deg)}50%{transform:translateY(3px) rotateX(-1.2deg)}}\n@media (prefers-reduced-motion:no-preference){.nav-container{animation:t9float 7s ease-in-out infinite}.logo img{transition:transform .3s}.logo img:hover{transform:translateZ(30px) scale(1.06) rotate(-2deg)}}\n@media (prefers-reduced-motion:reduce){header{transition:none}}\n.hero{max-width:1240px;width:calc(100% - 24px);margin:1.2rem auto 0;border-radius:28px;background:linear-gradient(135deg,rgba(0,102,64,.78),rgba(0,168,107,.5));box-shadow:0 22px 50px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.25);backdrop-filter:blur(6px)}\n.posts-section,.categories,.related-wrap{background:rgba(255,255,255,.97);border-radius:26px;padding:2rem;margin:2rem auto;max-width:1240px;width:calc(100% - 24px);box-shadow:0 22px 50px rgba(0,0,0,.28)}\n.article-layout{margin-top:1.4rem}\n.ad-strip{max-width:1240px;width:calc(100% - 24px);margin:12px auto 0;border-radius:14px;border-bottom:0;box-shadow:0 8px 20px rgba(0,0,0,.2)}\nfooter{border-radius:30px 30px 0 0;margin-top:3rem}\n@media(max-width:720px){header{top:6px;margin-top:6px;width:calc(100% - 12px);border-radius:16px}.nav-container{padding:.5rem .8rem;gap:.4rem}.logo img{height:42px}nav a{padding:.3rem .55rem;font-size:.85rem}.hero{width:calc(100% - 12px);border-radius:20px}.posts-section,.categories,.related-wrap{padding:1rem;border-radius:18px;width:calc(100% - 12px);margin:1rem auto}}\n/* ===== END THEME SKIN ===== */\n'
+THEME_JS = "  // ---- Floating header (theme, bot-managed) ----\n  (function () {\n    var HIDE = __HIDE__, UP = __UP__;\n    var h = document.getElementsByTagName('header')[0];\n    if (!h) return;\n    var lastY = window.pageYOffset || 0, ticking = false, upDist = 0;\n    function show() { h.className = h.className.replace(/\\s*hdr-hidden/g, ''); }\n    function hide() { if (!/hdr-hidden/.test(h.className)) h.className += ' hdr-hidden'; }\n    function step() {\n      ticking = false;\n      var y = window.pageYOffset || (document.documentElement && document.documentElement.scrollTop) || 0, dy = y - lastY;\n      lastY = y;\n      if (y < 80) { show(); upDist = 0; return; }\n      if (dy > 4) { upDist = 0; hide(); }\n      else if (dy < -4 && UP) { upDist += -dy; if (upDist > 60) show(); }\n    }\n    if (HIDE) window.addEventListener('scroll', function () {\n      if (!ticking) { ticking = true; (window.requestAnimationFrame || window.setTimeout)(step); }\n    }, { passive: true });\n    h.addEventListener('focusin', show);\n    try {\n      if (window.matchMedia && window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {\n        h.addEventListener('mousemove', function (e) {\n          var r = h.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;\n          h.style.setProperty('--ry', (x * 4).toFixed(2) + 'deg'); h.style.setProperty('--rx', (-y * 5).toFixed(2) + 'deg');\n        });\n        h.addEventListener('mouseleave', function () { h.style.setProperty('--rx', '0deg'); h.style.setProperty('--ry', '0deg'); });\n      }\n    } catch (e) { /* no tilt */ }\n  })();\n  // ---- end Floating header ----\n"
+
+
+def apply_theme():
+    """Full-screen theme colour, a floating 3D header that slides away while scrolling. bot/config.json > theme."""
+    t = CFG.get("theme")
+    if t is None:
+        return None
+    on = bool(t.get("enabled"))
+    changed = 0
+    css = ROOT / "assets" / "style.css"
+    if css.exists():
+        c = read(css)
+        m = re.search(r"\n?/\* ===== THEME SKIN \(managed.*?===== END THEME SKIN ===== \*/\n?", c, flags=re.S)
+        if on and m and m.group(0).strip() == THEME_CSS.strip():
+            c2 = c                                   # already up to date
+        else:
+            c2 = (c[:m.start()] + c[m.end():]) if m else c
+            if on:
+                c2 = c2.rstrip("\n") + "\n" + THEME_CSS
+        if c2 != c:
+            write(css, c2)
+            changed += 1
+    sj = ROOT / "assets" / "site.js"
+    if sj.exists():
+        s_ = read(sj)
+        pat = r"  // ---- Floating header \(theme, bot-managed\) ----.*?  // ---- end Floating header ----\n"
+        js = (THEME_JS.replace("__HIDE__", "true" if t.get("hide_header_on_scroll", True) else "false")
+              .replace("__UP__", "true" if t.get("show_header_on_scroll_up", True) else "false"))
+        m = re.search(pat, s_, flags=re.S)
+        if on and m and m.group(0) == js:
+            s2 = s_
+        else:
+            s2 = (s_[:m.start()] + s_[m.end():]) if m else s_
+            if on:
+                i = s2.find("  // ---- cookie notice ----")
+                s2 = (s2[:i] + js + s2[i:]) if i >= 0 else s2 + "\n" + js
+        if s2 != s_:
+            write(sj, s2)
             changed += 1
     return changed
 
@@ -2103,6 +2163,9 @@ def main(argv=None):
         ad_changed = apply_adsense()
         if ad_changed:
             summary.append(f"- AdSense code {'added to' if (CFG.get('adsense_client') or '').strip() else 'removed from'} {ad_changed} files.")
+        th_changed = apply_theme()
+        if th_changed:
+            summary.append(f"- Theme applied ({'ON' if (CFG.get('theme') or {}).get('enabled') else 'OFF'}, {th_changed} files updated).")
         mt_changed = apply_monetag()
         if mt_changed:
             summary.append(f"- Monetag settings applied ({mt_changed} files updated; "

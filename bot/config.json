@@ -56,11 +56,28 @@
     "sponsored": {
       "url": "https://uplcm.com/4/12034916",
       "label": "Sponsored",
-      "text": "Discover today’s top trending offers →",
-      "after_paragraph": 3,
-      "after_story": true,
+      "texts": [
+        "Discover today’s top trending offers →",
+        "Trending now: offers Nigerians are talking about →",
+        "Don’t miss today’s hottest deals →",
+        "See what’s popular right now →"
+      ],
+      "urls": {}
+    },
+    "layout": {
+      "top_strip": true,
+      "home_banner_after_cards": 4,
       "feed_every": 8,
-      "feed_max": 2
+      "feed_max": 2,
+      "sidebar": 2,
+      "in_article_after": [
+        2,
+        6
+      ],
+      "after_story": true,
+      "before_related": true,
+      "mobile_anchor": true,
+      "footer_strip": true
     },
     "zones": [
       {
@@ -69,5 +86,10 @@
         "on": "story_open"
       }
     ]
+  },
+  "theme": {
+    "enabled": true,
+    "hide_header_on_scroll": true,
+    "show_header_on_scroll_up": true
   }
 }
