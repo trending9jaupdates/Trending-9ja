@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "tinubu-celebrates-uzodimma-68-applauds-his": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nuc-claims-nigerian-university-degrees-are": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T05:31:46.335613+00:00"
+ "updated": "2026-12-14T09:44:21.046137+01:00"
 }
