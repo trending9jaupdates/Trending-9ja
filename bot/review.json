@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "immigration-profiles-3300-nigerien-nomads-yobe": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "veekee-james-crafts-folktaleinspired-couture-gown": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "strict-collateral-rules-limiting-african-climate": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "police-appoint-singer-teni-ambassador-powa",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "npfl-biffo-rallies-enyimba-fans-ahead",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "how-nigerian-edtech-startup-class54-was",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "diana-eneje-hosts-igbothemed-bridesmaid-proposal",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "immigration-profiles-3300-nigerien-nomads-yobe",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "veekee-james-crafts-folktaleinspired-couture-gown",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "strict-collateral-rules-limiting-african-climate",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-15T05:52:59.338515+01:00"
+ "updated": "2026-12-15T04:54:21.531571+00:00"
 }

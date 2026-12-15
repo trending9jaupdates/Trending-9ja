@@ -1356,16 +1356,6 @@
   "telegram"
  ],
  "shared": {
-  "state-police-bill-clears-assembly-threshold": {
-   "telegram": "2026-11-04T06:21:28.232260+00:00",
-   "newsletter": "2026-11-04T06:21:32.478099+00:00"
-  },
-  "us-midterms-democrats-win-texas-governor": {
-   "telegram": "2026-11-04T13:14:59.107033+00:00"
-  },
-  "nigerianborn-scholar-dapo-akande-elected-icj": {
-   "telegram": "2026-11-04T13:48:12.022173+00:00"
-  },
   "west-ham-appoint-former-captain-scott": {
    "telegram": "2026-11-04T13:48:16.814838+00:00"
   },
@@ -1974,25 +1964,18 @@
   },
   "nuc-claims-nigerian-university-degrees-are": {
    "telegram": "2026-12-14T08:45:13.708362+00:00"
+  },
+  "immigration-profiles-3300-nigerien-nomads-yobe": {
+   "telegram": "2026-12-15T04:54:07.560232+00:00"
+  },
+  "veekee-james-crafts-folktaleinspired-couture-gown": {
+   "telegram": "2026-12-15T04:54:13.054957+00:00"
+  },
+  "strict-collateral-rules-limiting-african-climate": {
+   "telegram": "2026-12-15T04:54:18.528610+00:00"
   }
  },
- "approved_share": {
-  "immigration-profiles-3300-nigerien-nomads-yobe": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "veekee-james-crafts-folktaleinspired-couture-gown": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "strict-collateral-rules-limiting-african-climate": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
