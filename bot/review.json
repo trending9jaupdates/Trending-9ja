@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "immigration-profiles-3300-nigerien-nomads-yobe": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "veekee-james-crafts-folktaleinspired-couture-gown": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "strict-collateral-rules-limiting-african-climate": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T14:29:32.735775+00:00"
+ "updated": "2026-12-15T05:52:59.338515+01:00"
 }
