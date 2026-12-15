@@ -377,7 +377,18 @@
   "https://punchng.com/lagos-seals-lounge-over-parking-violations-assault-on-officials/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
   "https://www.vanguardngr.com/2026/12/obis-kano-votes-will-cancel-apcs-votes-in-three-states-ndc-campaign-dg/": "2026-12-15",
   "https://dailypost.ng/2026/12/15/nigeria-belongs-to-us-all-protect-it-ibb-babangida/": "2026-12-15",
-  "https://www.premiumtimesng.com/news/headlines/932615-womens-evolving-role-in-the-lake-chad-basins-illicit-economies.html": "2026-12-15"
+  "https://www.premiumtimesng.com/news/headlines/932615-womens-evolving-role-in-the-lake-chad-basins-illicit-economies.html": "2026-12-15",
+  "https://www.vanguardngr.com/2026/12/cbn-unveils-one-view-system-to-unify-digitise-faac-management/": "2026-12-15",
+  "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss": "2026-12-15",
+  "https://punchng.com/three-injured-in-plane-collision-on-jfk-airport-taxiway/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://punchng.com/ex-adviser-to-shagari-obasanjo-philip-asiodu-dies-at-92/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://punchng.com/nigerias-inflation-dropped-to-13-92-in-november-nbs/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://www.premiumtimesng.com/news/headlines/932625-appeal-court-reinstates-uzodimma-as-senatorial-candidate.html": "2026-12-15",
+  "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss": "2026-12-15",
+  "https://punchng.com/islamic-scholar-kaola-unveils-university-project-seeks-public-donations/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://www.channelstv.com/2026/12/15/court-dismisses-suit-challenging-tunji-ojos-nysc-certificate-eligibility/": "2026-12-15",
+  "https://punchng.com/lnsc-nabs-five-students-with-cutlass-in-school/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://dailypost.ng/2026/12/15/bolaji-idowu-i-love-lesbians-homosexuals-older-video-of-hicc-pastor-resurfaces-amid-fresh-scandal/": "2026-12-15"
  },
  "published": [
   {
@@ -991,10 +1002,18 @@
    "ts": "2026-12-15T13:11:24.404868+01:00",
    "ng": true,
    "src_title": "Nigeria belongs to us all, protect it - IBB Babangida to citizens"
+  },
+  {
+   "id": "cbn-unveils-digital-one-view-system",
+   "date": "2026-12-15",
+   "title": "CBN Unveils Digital 'One View' System to Streamline FAAC Revenue Management",
+   "category": "Business",
+   "ts": "2026-12-15T15:43:48.165377+01:00",
+   "ng": true,
+   "src_title": "CBN unveils ‘one view’ system to unify, digitise FAAC management"
   }
  ],
  "retries": {
-  "https://punchng.com/everton-beat-newcastle-3-1-to-reach-league-cup-quarter-finals/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/10/29/2027-ogun-guber-inec-throws-out-adebutus-petition-as-pantami-kano-ndc-candidate-make-list/": 1,
   "https://punchng.com/nasarawa-partners-who-unicef-to-tackle-polio-spread/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/obi-faults-tinubu-campaign-posture-questions-capacity-to-govern/?utm_source=rss.punchng.com&utm_medium=web": 2,
@@ -1193,7 +1212,8 @@
   "https://www.vanguardngr.com/2026/12/former-bayelsa-governor-timipre-sylva-reportedly-arrested-in-uk/": 1,
   "https://punchng.com/if-your-father-is-poor-you-may-not-get-cbn-nnpc-jobs-peterside/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.channelstv.com/2026/12/14/amachree-alleges-minerals-fuelling-attacks-in-plateau/": 1,
-  "https://www.legit.ng/politics/1746690-2-adc-members-gunned-rivers-atikus-campaign-organisation-insists/": 1
+  "https://www.legit.ng/politics/1746690-2-adc-members-gunned-rivers-atikus-campaign-organisation-insists/": 1,
+  "https://punchng.com/russia-sentences-us-citizen-for-drug-smuggling/?utm_source=rss.punchng.com&utm_medium=web": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -2007,7 +2027,13 @@
    "telegram": "2026-12-15T12:13:26.497637+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "cbn-unveils-digital-one-view-system": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2145,7 +2171,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-15": 5
+  "2026-12-15": 6
  },
  "newsletter_sent_on": "2026-12-13"
 }
