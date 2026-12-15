@@ -365,7 +365,19 @@
   "https://dailypost.ng/2026/12/14/exchange-rate-today-december-14-2026-naira-records-mixed-sentiments-against-dollar-across-fx-markets-the-naira-recorded-mixed-sentiments-against-the-united-states-dollar-at-the-start-of-the-week-on-mo/": "2026-12-15",
   "https://www.premiumtimesng.com/news/top-news/932558-federal-high-court-has-219826-pending-cases-says-chief-judge.html": "2026-12-15",
   "https://www.bellanaija.com/2026/12/veekee-james-osas-ighodaro-web-of-stories/": "2026-12-15",
-  "https://techcabal.com/2026/12/14/moonshot-climate-tech-stage/": "2026-12-15"
+  "https://techcabal.com/2026/12/14/moonshot-climate-tech-stage/": "2026-12-15",
+  "https://punchng.com/just-in-soyinka-denies-asking-tinubu-atiku-to-step-down-for-youths/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss": "2026-12-15",
+  "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss": "2026-12-15",
+  "https://punchng.com/anyanwu-wins-miss-nigeria-crowned-46th-queen/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://punchng.com/fg-to-link-secondary-schools-funding-to-performance-needs-nssec-boss/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss": "2026-12-15",
+  "https://punchng.com/ekiti-federal-poly-denies-paying-phd-scholars-n50000/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://punchng.com/uk-orders-meta-to-open-whatsapp-to-rival-ai-agents/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://punchng.com/lagos-seals-lounge-over-parking-violations-assault-on-officials/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-15",
+  "https://www.vanguardngr.com/2026/12/obis-kano-votes-will-cancel-apcs-votes-in-three-states-ndc-campaign-dg/": "2026-12-15",
+  "https://dailypost.ng/2026/12/15/nigeria-belongs-to-us-all-protect-it-ibb-babangida/": "2026-12-15",
+  "https://www.premiumtimesng.com/news/headlines/932615-womens-evolving-role-in-the-lake-chad-basins-illicit-economies.html": "2026-12-15"
  },
  "published": [
   {
@@ -961,6 +973,24 @@
    "ts": "2026-12-15T05:52:59.338447+01:00",
    "ng": true,
    "src_title": "At Moonshot, climate founders say collateral rules block cheaper debt"
+  },
+  {
+   "id": "2027-kano-votes-obi-will-neutralise",
+   "date": "2026-12-15",
+   "title": "2027: Kano Votes For Obi Will Neutralise APC In North-West, Says NDC DG",
+   "category": "Politics",
+   "ts": "2026-12-15T13:10:29.580890+01:00",
+   "ng": true,
+   "src_title": "Obi’s Kano votes will cancel APC’s votes in three states – NDC Campaign DG"
+  },
+  {
+   "id": "ibb-urges-nigerians-protect-nation-emphasizes",
+   "date": "2026-12-15",
+   "title": "IBB Urges Nigerians to Protect Nation, Emphasizes Unity at Book Launch",
+   "category": "Politics",
+   "ts": "2026-12-15T13:11:24.404868+01:00",
+   "ng": true,
+   "src_title": "Nigeria belongs to us all, protect it - IBB Babangida to citizens"
   }
  ],
  "retries": {
@@ -1170,6 +1200,7 @@
   "030a8f29342e0fe49ce337577dff9e47",
   "0337cf00202e2986def8ac04d33db488",
   "0636e779a73f99e3535257ef08df439c",
+  "098826b953ce58484d960943901f2b08",
   "098cfcd21633d7cf064db6e951f44f20",
   "102331edfbeb4ff85a0d6be7e85f5837",
   "121de1c8485f5ceb6cd8ee1e7d3d84e8",
@@ -1191,6 +1222,7 @@
   "4afa2d41c84fae24ffe5ce9a71891c5d",
   "4b1d079e231ce8485146b05ec1833cf1",
   "4d22dbb5444e70421f01335058626631",
+  "579a2bc51f56197b779e3fc28d87a7d2",
   "59ebfbe4c95e6f83ff6b33fc601defcf",
   "5f1537956f2648d675fa9444bf26725e",
   "631fe6a90bfca4e8886eda08173fd8d7",
@@ -1975,7 +2007,18 @@
    "telegram": "2026-12-15T04:54:18.528610+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "2027-kano-votes-obi-will-neutralise": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ibb-urges-nigerians-protect-nation-emphasizes": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2113,7 +2156,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-15": 3
+  "2026-12-15": 5
  },
  "newsletter_sent_on": "2026-12-13"
 }

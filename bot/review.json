@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-kano-votes-obi-will-neutralise": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ibb-urges-nigerians-protect-nation-emphasizes": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T04:54:21.531571+00:00"
+ "updated": "2026-12-15T13:12:10.115680+01:00"
 }
