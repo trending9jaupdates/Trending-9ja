@@ -1,26 +1,5 @@
 [
  {
-  "id": "ekiti-police-restrict-vehicle-movement-saturday",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-11T18:07:33.776398+00:00"
- },
- {
-  "id": "ekiti-police-restrict-vehicle-movement-saturday",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T18:07:36.776613+00:00"
- },
- {
-  "id": "ekiti-police-restrict-vehicle-movement-saturday",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T18:07:36.776681+00:00"
- },
- {
   "id": "semi-ajayi-says-hull-city-using",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-15T12:13:29.497903+00:00"
+ },
+ {
+  "id": "cbn-unveils-digital-one-view-system",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-15T14:48:09.392229+00:00"
+ },
+ {
+  "id": "cbn-unveils-digital-one-view-system",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-15T14:48:12.392440+00:00"
+ },
+ {
+  "id": "cbn-unveils-digital-one-view-system",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-15T14:48:12.392511+00:00"
  }
 ]
