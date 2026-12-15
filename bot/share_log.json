@@ -1,47 +1,5 @@
 [
  {
-  "id": "gov-uba-sani-flags-off-36km",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-11T09:47:40.723638+00:00"
- },
- {
-  "id": "gov-uba-sani-flags-off-36km",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T09:47:43.723800+00:00"
- },
- {
-  "id": "gov-uba-sani-flags-off-36km",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T09:47:43.723872+00:00"
- },
- {
-  "id": "ai-could-surpass-human-capabilities-late",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-11T09:47:44.561283+00:00"
- },
- {
-  "id": "ai-could-surpass-human-capabilities-late",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T09:47:47.561450+00:00"
- },
- {
-  "id": "ai-could-surpass-human-capabilities-late",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T09:47:47.561515+00:00"
- },
- {
   "id": "ekiti-police-restrict-vehicle-movement-saturday",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-15T04:54:21.528823+00:00"
+ },
+ {
+  "id": "2027-kano-votes-obi-will-neutralise",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-15T12:13:20.525190+00:00"
+ },
+ {
+  "id": "2027-kano-votes-obi-will-neutralise",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-15T12:13:23.525329+00:00"
+ },
+ {
+  "id": "2027-kano-votes-obi-will-neutralise",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-15T12:13:23.525411+00:00"
+ },
+ {
+  "id": "ibb-urges-nigerians-protect-nation-emphasizes",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-15T12:13:26.497656+00:00"
+ },
+ {
+  "id": "ibb-urges-nigerians-protect-nation-emphasizes",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-15T12:13:29.497830+00:00"
+ },
+ {
+  "id": "ibb-urges-nigerians-protect-nation-emphasizes",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-15T12:13:29.497903+00:00"
  }
 ]

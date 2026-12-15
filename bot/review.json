@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-kano-votes-obi-will-neutralise": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ibb-urges-nigerians-protect-nation-emphasizes": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "diana-eneje-hosts-igbothemed-bridesmaid-proposal",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigerian-firms-raise-n176-trillion-commercial",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "epl-mateta-nets-brace-crystal-palace",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-kano-votes-obi-will-neutralise",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "ibb-urges-nigerians-protect-nation-emphasizes",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-15T13:12:10.115680+01:00"
+ "updated": "2026-12-15T12:13:29.683126+00:00"
 }
