@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "oauthc-defends-using-repurposed-fan-bases": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "malawi-star-temwa-chawinga-wins-bbc",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "nigerian-assets-becoming-more-attractive-investors",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "oauthc-defends-using-repurposed-fan-bases",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-16T07:07:35.627991+01:00"
+ "updated": "2026-12-16T06:08:25.086673+00:00"
 }
