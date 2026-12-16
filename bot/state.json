@@ -376,7 +376,18 @@
   "https://punchng.com/im-ashamed-of-you-osimhen-blasts-galatasaray-fans-over-fake-injury-claims/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
   "https://www.premiumtimesng.com/news/top-news/932840-former-military-spokesperson-eneche-reacts-to-nigerias-ranking-as-worlds-second-deadliest-country.html": "2026-12-16",
   "https://www.channelstv.com/2026/12/16/backing-nvidia-ceo-was-necessary-to-avoid-financial-crisis-trump/": "2026-12-16",
-  "https://www.bellanaija.com/2026/12/goldberg-seyi-vibez-wande-coal/": "2026-12-16"
+  "https://www.bellanaija.com/2026/12/goldberg-seyi-vibez-wande-coal/": "2026-12-16",
+  "https://punchng.com/ogun-assembly-to-screen-five-civil-service-commission-nominees-friday/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
+  "https://punchng.com/mixed-reactions-trail-celestial-churchs-hosting-of-islamic-preacher-at-concert/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
+  "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss": "2026-12-16",
+  "https://punchng.com/us-court-jails-ghanaian-american-banker-10-years-over-1m-bribery-scheme/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
+  "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss": "2026-12-16",
+  "https://punchng.com/full-list-oyebanji-appoints-16-education-secretaries-in-ekiti/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
+  "https://www.premiumtimesng.com/health/health-news/932965-anthrax-outbreak-five-die-over-150-develop-symptoms-after-eating-hippo-meat-in-kenya.html": "2026-12-16",
+  "https://punchng.com/e-invoicing-why-tax-advisers-matter/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
+  "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss": "2026-12-16",
+  "https://punchng.com/nigerian-man-gets-eight-year-us-prison-term-for-2-5m-sextortion-romance-scam/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-16",
+  "https://dailypost.ng/2026/12/16/cislac-calls-for-50-increase-taxes-on-tobacco-alcohol-sugary-drinks/": "2026-12-16"
  },
  "published": [
   {
@@ -945,10 +956,18 @@
    "ts": "2026-12-16T10:02:20.240086+01:00",
    "ng": true,
    "src_title": "Backing Nvidia CEO Was Necessary To Avoid Financial Crisis – Trump"
+  },
+  {
+   "id": "ogun-assembly-sets-date-screen-five",
+   "date": "2026-12-16",
+   "title": "Ogun Assembly Sets Date To Screen Five Civil Service Commission Nominees",
+   "category": "Politics",
+   "ts": "2026-12-16T18:26:06.133404+01:00",
+   "ng": true,
+   "src_title": "Ogun Assembly to screen five civil service commission nominees Friday"
   }
  ],
  "retries": {
-  "https://dailypost.ng/2026/10/30/okorocha-uzodimma-14-day-rule-raises-questions-over-court-ruling-says-ahiakwo/": 1,
   "https://punchng.com/nscdc-busts-illegal-diesel-refining-site-in-kano-arrests-five-suspects/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/10/gunmen-attack-adc-guber-candidates-convoy-in-sokoto-candidate-escapes/": 1,
   "https://punchng.com/human-trafficking-police-rescue-three-girls-in-lagos/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -1147,7 +1166,8 @@
   "https://punchng.com/19-women-accuse-west-ham-co-owner-sullivan-of-misconduct/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/12/police-arrest-17-over-alleged-fake-ice-cream-production-in-ondo/": 1,
   "https://dailypost.ng/2026/12/16/lagos-four-injured-as-bus-overturns-on-third-mainland-bridge/": 1,
-  "https://www.legit.ng/nigeria/1746985-harvesters-church-sends-message-members-pastor-bolaji-controversy/": 1
+  "https://www.legit.ng/nigeria/1746985-harvesters-church-sends-message-members-pastor-bolaji-controversy/": 1,
+  "https://www.vanguardngr.com/2026/12/hakeem-petitions-inec-seeks-recognition-as-authentic-sdp-candidate/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1156,6 +1176,7 @@
   "0636e779a73f99e3535257ef08df439c",
   "098826b953ce58484d960943901f2b08",
   "098cfcd21633d7cf064db6e951f44f20",
+  "0d7eab120a67e2ab6d6729c563a96d76",
   "102331edfbeb4ff85a0d6be7e85f5837",
   "121de1c8485f5ceb6cd8ee1e7d3d84e8",
   "174c28bade3726833928ffdc79b66718",
@@ -1963,7 +1984,13 @@
    "telegram": "2026-12-16T09:05:19.582990+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "ogun-assembly-sets-date-screen-five": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2101,7 +2128,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-16": 2
+  "2026-12-16": 3
  },
  "newsletter_sent_on": "2026-12-13"
 }
