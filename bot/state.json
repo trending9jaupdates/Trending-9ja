@@ -1365,9 +1365,6 @@
   "telegram"
  ],
  "shared": {
-  "ijesaland-panel-urges-residents-use-adr": {
-   "telegram": "2026-11-06T05:05:47.955314+00:00"
-  },
   "tinubu-set-visit-akwa-ibom-rivers": {
    "telegram": "2026-11-06T05:05:52.927503+00:00"
   },
@@ -1982,15 +1979,12 @@
   },
   "trump-defends-backing-nvidia-boss-jensen": {
    "telegram": "2026-12-16T09:05:19.582990+00:00"
+  },
+  "ogun-assembly-sets-date-screen-five": {
+   "telegram": "2026-12-16T17:33:28.083903+00:00"
   }
  },
- "approved_share": {
-  "ogun-assembly-sets-date-screen-five": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

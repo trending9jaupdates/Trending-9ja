@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "ogun-assembly-sets-date-screen-five": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "petrol-prices-drop-n1130-per-litre",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "actress-linda-osifo-weds-partner-ose",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "ogun-assembly-sets-date-screen-five",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-16T18:32:19.806778+01:00"
+ "updated": "2026-12-16T17:33:31.086950+00:00"
 }

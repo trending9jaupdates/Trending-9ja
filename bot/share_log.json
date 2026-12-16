@@ -1,26 +1,5 @@
 [
  {
-  "id": "2027-ohanaeze-warns-governors-against-using",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-11T23:51:49.806237+00:00"
- },
- {
-  "id": "2027-ohanaeze-warns-governors-against-using",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T23:51:52.806395+00:00"
- },
- {
-  "id": "2027-ohanaeze-warns-governors-against-using",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-11T23:51:52.806459+00:00"
- },
- {
   "id": "ogun-2027-adeola-promises-under40-youth",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-16T09:05:22.583227+00:00"
+ },
+ {
+  "id": "ogun-assembly-sets-date-screen-five",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-16T17:33:28.083923+00:00"
+ },
+ {
+  "id": "ogun-assembly-sets-date-screen-five",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-16T17:33:31.084102+00:00"
+ },
+ {
+  "id": "ogun-assembly-sets-date-screen-five",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-16T17:33:31.084186+00:00"
  }
 ]
