@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "trump-defends-backing-nvidia-boss-jensen": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "nigerian-assets-becoming-more-attractive-investors",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "petrol-prices-drop-n1130-per-litre",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "trump-defends-backing-nvidia-boss-jensen",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-16T10:04:11.106710+01:00"
+ "updated": "2026-12-16T09:05:22.586236+00:00"
 }
