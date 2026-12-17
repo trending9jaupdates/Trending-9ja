@@ -1,26 +1,5 @@
 [
  {
-  "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-12T14:57:22.951339+00:00"
- },
- {
-  "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T14:57:25.951488+00:00"
- },
- {
-  "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T14:57:25.951549+00:00"
- },
- {
   "id": "police-appoint-singer-teni-ambassador-powa",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-17T01:04:24.039541+00:00"
+ },
+ {
+  "id": "2027-polls-group-partners-civil-society",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:01)",
+  "at": "2026-12-17T19:55:43.892531+00:00"
+ },
+ {
+  "id": "tinubu-approves-up-2bn-plan-revive",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:01)",
+  "at": "2026-12-17T19:55:43.892585+00:00"
+ },
+ {
+  "id": "fintech-platform-bokra-secures-74m-funding",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:01)",
+  "at": "2026-12-17T19:55:43.892596+00:00"
  }
 ]
