@@ -1308,12 +1308,6 @@
   "telegram"
  ],
  "shared": {
-  "dubai-outlines-fee-steps-golden-visa": {
-   "telegram": "2026-11-06T05:05:57.162684+00:00"
-  },
-  "nma-rejects-bill-seeking-jail-doctors": {
-   "telegram": "2026-11-06T05:06:01.102538+00:00"
-  },
   "democrats-sweep-2026-us-midterms-historic": {
    "telegram": "2026-11-06T11:32:56.664350+00:00",
    "newsletter": "2026-11-06T11:33:20.752639+00:00"
@@ -1925,20 +1919,15 @@
   },
   "fintech-platform-bokra-secures-74m-funding": {
    "telegram": "2026-12-17T00:27:58.517274+00:00"
+  },
+  "tinubu-approves-up-2bn-plan-revive": {
+   "telegram": "2026-12-17T01:04:16.839943+00:00"
+  },
+  "2027-polls-group-partners-civil-society": {
+   "telegram": "2026-12-17T01:04:21.039231+00:00"
   }
  },
- "approved_share": {
-  "tinubu-approves-up-2bn-plan-revive": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-polls-group-partners-civil-society": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

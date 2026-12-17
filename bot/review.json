@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "tinubu-approves-up-2bn-plan-revive": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-polls-group-partners-civil-society": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "tinubu-celebrates-uzodimma-68-applauds-his",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nuc-claims-nigerian-university-degrees-are",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "immigration-profiles-3300-nigerien-nomads-yobe",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "tinubu-approves-up-2bn-plan-revive",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "2027-polls-group-partners-civil-society",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-17T02:03:11.669093+01:00"
+ "updated": "2026-12-17T01:04:24.041674+00:00"
 }

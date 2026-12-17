@@ -1,47 +1,5 @@
 [
  {
-  "id": "canada-sets-fivemonth-processing-target-citizenship",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-12T10:11:16.285403+00:00"
- },
- {
-  "id": "canada-sets-fivemonth-processing-target-citizenship",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T10:11:19.285584+00:00"
- },
- {
-  "id": "canada-sets-fivemonth-processing-target-citizenship",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T10:11:19.285663+00:00"
- },
- {
-  "id": "igp-disu-orders-nationwide-clampdown-illegal",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-12T10:11:21.750814+00:00"
- },
- {
-  "id": "igp-disu-orders-nationwide-clampdown-illegal",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T10:11:24.751072+00:00"
- },
- {
-  "id": "igp-disu-orders-nationwide-clampdown-illegal",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T10:11:24.751149+00:00"
- },
- {
   "id": "sustain-democracy-hold-leaders-accountable-exlawmaker",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-17T00:28:01.517571+00:00"
+ },
+ {
+  "id": "tinubu-approves-up-2bn-plan-revive",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-17T01:04:16.839967+00:00"
+ },
+ {
+  "id": "tinubu-approves-up-2bn-plan-revive",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T01:04:19.840117+00:00"
+ },
+ {
+  "id": "tinubu-approves-up-2bn-plan-revive",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T01:04:19.840188+00:00"
+ },
+ {
+  "id": "2027-polls-group-partners-civil-society",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-17T01:04:21.039251+00:00"
+ },
+ {
+  "id": "2027-polls-group-partners-civil-society",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T01:04:24.039474+00:00"
+ },
+ {
+  "id": "2027-polls-group-partners-civil-society",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T01:04:24.039541+00:00"
  }
 ]
