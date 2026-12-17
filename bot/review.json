@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "mr-p-drops-official-video-no": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T19:55:43.895297+00:00"
+ "updated": "2026-12-17T21:16:17.572677+01:00"
 }
