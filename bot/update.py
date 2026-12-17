@@ -1877,6 +1877,9 @@ def apply_monetag():
         t = read(p)
         if "<head>" not in t or 'name="robots" content="noindex' in t:
             continue
+        cur = _MT_META.findall(t)
+        if (want and cur == [want]) or (not want and not cur):
+            continue
         new = _MT_META.sub("", t)
         if want:
             new = new.replace("<head>", "<head>" + want, 1)
@@ -1899,6 +1902,23 @@ def apply_theme():
         return None
     on = bool(t.get("enabled"))
     changed = 0
+    color = (t.get("browser_color") or "").strip()
+    want = f'<meta name="theme-color" content="{color}">' if (on and re.match(r"^#[0-9a-fA-F]{6}$", color)) else ""
+    for pg in list(ROOT.glob("*.html")) + list((ROOT / "news").glob("*.html")) + [BOT / "story_template.html"]:
+        if not pg.exists():
+            continue
+        h = read(pg)
+        if "<head>" not in h or 'name="robots" content="noindex' in h:
+            continue
+        cur = re.findall(r'<meta name="theme-color" content="[^"]*">', h)
+        if (want and cur == [want]) or (not want and not cur):
+            continue
+        h2 = re.sub(r'<meta name="theme-color" content="[^"]*">', "", h)
+        if want:
+            h2 = h2.replace("<head>", "<head>" + want, 1)
+        if h2 != h:
+            write(pg, h2)
+            changed += 1
     css = ROOT / "assets" / "style.css"
     if css.exists():
         c = read(css)
@@ -1930,6 +1950,66 @@ def apply_theme():
             write(sj, s2)
             changed += 1
     return changed
+
+
+
+# --------------------------------------------------------------------------- popup advert (direct advertiser)
+POPUP_JS = "  // ---- Popup ad (bot-managed) ----\n  (function () {\n    var P = __POPUP__;\n    if (!P || !P.image || !P.url) return;\n    var path = location.pathname;\n    if (/(^|\\/)(about|contact|privacy|terms)\\.html$/.test(path)) return;      // never on the policy pages\n    var inNews = path.indexOf('/news/') >= 0;\n    var home = path === '/' || /(^|\\/)index\\.html$/.test(path) || /\\/Trending-9ja\\/?$/.test(path);\n    var kind = inNews ? 'story' : (home ? 'home' : 'category');\n    if ((P.pages || []).indexOf(kind) < 0) return;\n    if (inNews) {\n      var art = document.getElementsByClassName('full-post')[0];\n      if (!art) return;\n      var words = (art.textContent || '').replace(/\\s+/g, ' ').trim().split(' ').length;\n      if (words < (P.minWords || 150)) return;                                  // thin pages get no ads\n    }\n    var key = 'popup_' + P.campaign, now = Date.now();\n    try {\n      var last = parseInt(localStorage.getItem(key) || '0', 10);\n      if (last && now - last < (P.everyHours || 12) * 3600000) return;          // once per visitor per period\n    } catch (e) { /* storage blocked: still show, but only once per page */ }\n    function mk(tag, cls, text) { var e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; }\n    function open() {\n      if (document.getElementById('t9-popup') || !document.body) return;\n      var ov = mk('div', 't9-popup'); ov.id = 't9-popup'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');\n      ov.setAttribute('aria-label', (P.label || 'Sponsored') + ': ' + (P.alt || ''));\n      var card = mk('div', 't9-popup-card'), tag = mk('span', 't9-popup-tag', P.label || 'Sponsored');\n      var x = mk('button', 't9-popup-close', '\\u00d7'); x.setAttribute('aria-label', 'Close advert');\n      var a = document.createElement('a'); a.href = P.url; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';\n      var img = document.createElement('img'); img.src = P.image; img.alt = P.alt || ''; a.appendChild(img);\n      card.appendChild(tag); card.appendChild(x); card.appendChild(a); ov.appendChild(card); document.body.appendChild(ov);\n      document.body.className += ' t9-popup-open';\n      function onKey(e) { if (e.key === 'Escape' || e.keyCode === 27) close(); }\n      function close() {\n        if (ov.parentNode) ov.parentNode.removeChild(ov);\n        document.body.className = document.body.className.replace(/\\s*t9-popup-open/g, '');\n        document.removeEventListener('keydown', onKey);\n      }\n      x.onclick = close;\n      ov.onclick = function (e) { if (e.target === ov) close(); };\n      a.onclick = function () { setTimeout(close, 300); };\n      document.addEventListener('keydown', onKey);\n      try { x.focus(); } catch (e) { /* ignore */ }\n      try { localStorage.setItem(key, String(now)); } catch (e) { /* ignore */ }\n    }\n    setTimeout(open, (P.delaySeconds || 8) * 1000);\n  })();\n  // ---- end Popup ad ----\n"
+POPUP_CSS = '\n/* ===== POPUP AD (managed by the bot - edit bot/config.json, not this file) ===== */\n.t9-popup{position:fixed;top:0;right:0;bottom:0;left:0;z-index:2000;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:12px;animation:t9fade .25s ease}\n.t9-popup-card{position:relative;width:min(92vw,520px);max-height:94vh;background:#111;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}\n.t9-popup-card img{display:block;width:100%;height:auto;max-height:92vh;object-fit:contain}\n.t9-popup-tag{position:absolute;left:10px;top:10px;z-index:2;background:rgba(0,0,0,.7);color:#fff;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;padding:.25rem .6rem;border-radius:999px}\n.t9-popup-close{position:absolute;right:8px;top:8px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.75);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}\nbody.t9-popup-open{overflow:hidden}\n@keyframes t9fade{from{opacity:0}to{opacity:1}}\n/* ===== END POPUP AD ===== */\n'
+
+
+def apply_popup():
+    """A popup advert for a direct advertiser (e.g. Wonda Luxe). Returns (files_changed, note)."""
+    p = CFG.get("popup")
+    if p is None:
+        return None, None
+    on, note = bool(p.get("enabled")), None
+    img = (p.get("image") or "").lstrip("/")
+    ipath = (ROOT / img).resolve() if img else None
+    if on and (not ipath or ROOT.resolve() not in ipath.parents or not ipath.exists()):
+        on, note = False, f"The popup ad is switched off until its picture is in the repo: upload it as {img or 'the image file'}."
+    url = (p.get("url") or "").strip()
+    if on and not url.startswith("https://"):
+        on, note = False, "The popup ad needs a web address starting with https:// (config: popup.url)."
+    if on and p.get("utm", True):
+        sep = "&" if "?" in url else "?"
+        if "utm_source" not in url:
+            url += f"{sep}utm_source=trending9ja&utm_medium=popup&utm_campaign={p.get('campaign', 'popup')}"
+    changed = 0
+    css = ROOT / "assets" / "style.css"
+    if css.exists():
+        c = read(css)
+        m = re.search(r"\n?/\* ===== POPUP AD \(managed.*?===== END POPUP AD ===== \*/\n?", c, flags=re.S)
+        if on and m and m.group(0).strip() == POPUP_CSS.strip():
+            c2 = c
+        else:
+            c2 = (c[:m.start()] + c[m.end():]) if m else c
+            if on:
+                c2 = c2.rstrip("\n") + "\n" + POPUP_CSS
+        if c2 != c:
+            write(css, c2)
+            changed += 1
+    sj = ROOT / "assets" / "site.js"
+    if sj.exists():
+        s_ = read(sj)
+        conf = {"campaign": p.get("campaign", "popup"), "image": "/" + img, "url": url, "alt": p.get("alt", ""),
+                "label": p.get("label", "Sponsored"), "delaySeconds": int(p.get("delay_seconds", 8)),
+                "everyHours": float(p.get("every_hours", 12)), "pages": list(p.get("pages") or ["home", "story"]),
+                "minWords": int(p.get("min_story_words", 150))}
+        js = POPUP_JS.replace("__POPUP__", json.dumps(conf, ensure_ascii=False))
+        pat = r"  // ---- Popup ad \(bot-managed\) ----.*?  // ---- end Popup ad ----\n"
+        m = re.search(pat, s_, flags=re.S)
+        if on and m and m.group(0) == js:
+            s2 = s_
+        else:
+            s2 = (s_[:m.start()] + s_[m.end():]) if m else s_
+            if on:
+                i = s2.find("  // ---- cookie notice ----")
+                s2 = (s2[:i] + js + s2[i:]) if i >= 0 else s2 + "\n" + js
+        if s2 != s_:
+            write(sj, s2)
+            changed += 1
+    return changed, note
 
 
 # --------------------------------------------------------------------------- drafts, gist, summary
@@ -2166,6 +2246,11 @@ def main(argv=None):
         th_changed = apply_theme()
         if th_changed:
             summary.append(f"- Theme applied ({'ON' if (CFG.get('theme') or {}).get('enabled') else 'OFF'}, {th_changed} files updated).")
+        pu_changed, pu_note = apply_popup()
+        if pu_changed:
+            summary.append(f"- Popup ad settings applied ({pu_changed} files updated; {'ON' if (CFG.get('popup') or {}).get('enabled') and not pu_note else 'OFF'}).")
+        if pu_note:
+            summary.append("- " + pu_note)
         mt_changed = apply_monetag()
         if mt_changed:
             summary.append(f"- Monetag settings applied ({mt_changed} files updated; "

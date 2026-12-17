@@ -90,6 +90,23 @@
   "theme": {
     "enabled": true,
     "hide_header_on_scroll": true,
-    "show_header_on_scroll_up": true
+    "show_header_on_scroll_up": true,
+    "browser_color": "#006640"
+  },
+  "popup": {
+    "enabled": true,
+    "campaign": "wondaluxe-1",
+    "image": "assets/wondaluxe-ad.jpg",
+    "url": "https://wondaluxe.com.ng/",
+    "alt": "Wonda Luxe - hair, beauty, fragrance and body care. Order on WhatsApp 08064674290",
+    "label": "Sponsored",
+    "delay_seconds": 8,
+    "every_hours": 12,
+    "pages": [
+      "home",
+      "story"
+    ],
+    "min_story_words": 150,
+    "utm": true
   }
 }
