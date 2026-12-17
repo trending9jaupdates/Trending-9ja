@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "fintech-platform-bokra-secures-74m-funding": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "actress-linda-osifo-weds-partner-ose",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "tinubu-celebrates-uzodimma-68-applauds-his",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "fintech-platform-bokra-secures-74m-funding",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-17T01:26:48.537730+01:00"
+ "updated": "2026-12-17T00:28:01.523072+00:00"
 }

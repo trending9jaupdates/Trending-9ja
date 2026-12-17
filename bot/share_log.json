@@ -1,26 +1,5 @@
 [
  {
-  "id": "ogun-2027-adeola-promises-under40-youth",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-12T10:11:09.971370+00:00"
- },
- {
-  "id": "ogun-2027-adeola-promises-under40-youth",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T10:11:12.971549+00:00"
- },
- {
-  "id": "ogun-2027-adeola-promises-under40-youth",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T10:11:12.971621+00:00"
- },
- {
   "id": "canada-sets-fivemonth-processing-target-citizenship",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-16T17:33:31.084186+00:00"
+ },
+ {
+  "id": "fintech-platform-bokra-secures-74m-funding",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-17T00:27:58.517301+00:00"
+ },
+ {
+  "id": "fintech-platform-bokra-secures-74m-funding",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T00:28:01.517455+00:00"
+ },
+ {
+  "id": "fintech-platform-bokra-secures-74m-funding",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T00:28:01.517571+00:00"
  }
 ]
