@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "tinubu-approves-up-2bn-plan-revive": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-polls-group-partners-civil-society": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T00:28:01.523072+00:00"
+ "updated": "2026-12-17T02:03:11.669093+01:00"
 }
