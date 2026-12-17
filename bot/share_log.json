@@ -1,26 +1,5 @@
 [
  {
-  "id": "police-appoint-singer-teni-ambassador-powa",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-12T14:57:27.936887+00:00"
- },
- {
-  "id": "police-appoint-singer-teni-ambassador-powa",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T14:57:30.937033+00:00"
- },
- {
-  "id": "police-appoint-singer-teni-ambassador-powa",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T14:57:30.937089+00:00"
- },
- {
   "id": "npfl-biffo-rallies-enyimba-fans-ahead",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": true,
   "message": "in today's email (sends 21:01)",
   "at": "2026-12-17T19:55:43.892596+00:00"
+ },
+ {
+  "id": "mr-p-drops-official-video-no",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-17T20:17:29.026294+00:00"
+ },
+ {
+  "id": "mr-p-drops-official-video-no",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T20:17:32.026446+00:00"
+ },
+ {
+  "id": "mr-p-drops-official-video-no",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-17T20:17:32.026512+00:00"
  }
 ]

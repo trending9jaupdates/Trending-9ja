@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "mr-p-drops-official-video-no": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "immigration-profiles-3300-nigerien-nomads-yobe",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "veekee-james-crafts-folktaleinspired-couture-gown",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "mr-p-drops-official-video-no",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-17T21:16:17.572677+01:00"
+ "updated": "2026-12-17T20:17:32.030158+00:00"
 }
