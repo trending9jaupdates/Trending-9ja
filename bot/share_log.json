@@ -1,26 +1,5 @@
 [
  {
-  "id": "how-nigerian-edtech-startup-class54-was",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-13T06:05:22.862974+00:00"
- },
- {
-  "id": "how-nigerian-edtech-startup-class54-was",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-13T06:05:25.863104+00:00"
- },
- {
-  "id": "how-nigerian-edtech-startup-class54-was",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-13T06:05:25.863166+00:00"
- },
- {
   "id": "diana-eneje-hosts-igbothemed-bridesmaid-proposal",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-18T00:55:36.957477+00:00"
+ },
+ {
+  "id": "ogun-2027-adeola-adebutu-lawal-lead",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-18T05:00:14.720043+00:00"
+ },
+ {
+  "id": "ogun-2027-adeola-adebutu-lawal-lead",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T05:00:17.720172+00:00"
+ },
+ {
+  "id": "ogun-2027-adeola-adebutu-lawal-lead",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T05:00:17.720237+00:00"
  }
 ]

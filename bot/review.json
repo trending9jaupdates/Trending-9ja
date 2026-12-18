@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "ogun-2027-adeola-adebutu-lawal-lead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "strict-collateral-rules-limiting-african-climate",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-kano-votes-obi-will-neutralise",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "ogun-2027-adeola-adebutu-lawal-lead",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-18T05:59:07.014981+01:00"
+ "updated": "2026-12-18T05:00:17.723593+00:00"
 }

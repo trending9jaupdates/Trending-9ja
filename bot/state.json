@@ -1333,10 +1333,6 @@
   "telegram"
  ],
  "shared": {
-  "group-rallies-southsouth-youths-women-tinubu": {
-   "telegram": "2026-11-06T18:47:49.624654+00:00",
-   "newsletter": "2026-11-06T18:48:13.668991+00:00"
-  },
   "daily-living-costs-drove-us-midterm": {
    "telegram": "2026-11-06T18:47:54.553289+00:00",
    "newsletter": "2026-11-06T18:48:13.669034+00:00"
@@ -1948,15 +1944,12 @@
   },
   "2027-kebbi-teachers-union-endorses-tinubu": {
    "telegram": "2026-12-18T00:55:33.957266+00:00"
+  },
+  "ogun-2027-adeola-adebutu-lawal-lead": {
+   "telegram": "2026-12-18T05:00:14.720021+00:00"
   }
  },
- "approved_share": {
-  "ogun-2027-adeola-adebutu-lawal-lead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
