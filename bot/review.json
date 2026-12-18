@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-kebbi-teachers-union-endorses-tinubu": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T22:54:56.737815+00:00"
+ "updated": "2026-12-18T01:54:28.958670+01:00"
 }
