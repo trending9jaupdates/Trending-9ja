@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "nnewi-south-wins-anambra-female-volleyball": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "endrick-seeks-real-madrid-exit-lack": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "uzodimma-will-step-down-if-elected": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T05:00:17.723593+00:00"
+ "updated": "2026-12-18T10:52:07.523565+01:00"
 }
