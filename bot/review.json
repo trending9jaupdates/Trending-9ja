@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nnewi-south-wins-anambra-female-volleyball": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "endrick-seeks-real-madrid-exit-lack": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "uzodimma-will-step-down-if-elected": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-kano-votes-obi-will-neutralise",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "ibb-urges-nigerians-protect-nation-emphasizes",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "cbn-unveils-digital-one-view-system",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "oauthc-defends-using-repurposed-fan-bases",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nnewi-south-wins-anambra-female-volleyball",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "endrick-seeks-real-madrid-exit-lack",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "uzodimma-will-step-down-if-elected",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-18T10:52:07.523565+01:00"
+ "updated": "2026-12-18T09:53:31.610806+00:00"
 }
