@@ -1,26 +1,5 @@
 [
  {
-  "id": "npfl-biffo-rallies-enyimba-fans-ahead",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-12T14:57:32.802418+00:00"
- },
- {
-  "id": "npfl-biffo-rallies-enyimba-fans-ahead",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T14:57:35.802566+00:00"
- },
- {
-  "id": "npfl-biffo-rallies-enyimba-fans-ahead",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-12T14:57:35.802627+00:00"
- },
- {
   "id": "how-nigerian-edtech-startup-class54-was",
   "target": "telegram",
   "ok": true,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-17T20:17:32.026512+00:00"
+ },
+ {
+  "id": "2027-kebbi-teachers-union-endorses-tinubu",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-18T00:55:33.957287+00:00"
+ },
+ {
+  "id": "2027-kebbi-teachers-union-endorses-tinubu",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T00:55:36.957401+00:00"
+ },
+ {
+  "id": "2027-kebbi-teachers-union-endorses-tinubu",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T00:55:36.957477+00:00"
  }
 ]

@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-kebbi-teachers-union-endorses-tinubu": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "veekee-james-crafts-folktaleinspired-couture-gown",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "strict-collateral-rules-limiting-african-climate",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-kebbi-teachers-union-endorses-tinubu",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-18T01:54:28.958670+01:00"
+ "updated": "2026-12-18T00:55:36.959869+00:00"
 }
