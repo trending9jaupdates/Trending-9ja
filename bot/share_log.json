@@ -1,68 +1,5 @@
 [
  {
-  "id": "malawi-star-temwa-chawinga-wins-bbc",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-13T21:58:50.107517+00:00"
- },
- {
-  "id": "malawi-star-temwa-chawinga-wins-bbc",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-13T21:58:53.107663+00:00"
- },
- {
-  "id": "malawi-star-temwa-chawinga-wins-bbc",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-13T21:58:53.107730+00:00"
- },
- {
-  "id": "malawi-star-temwa-chawinga-wins-bbc",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:04)",
-  "at": "2026-12-13T21:58:53.607207+00:00"
- },
- {
-  "id": "epl-mateta-nets-brace-crystal-palace",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:04)",
-  "at": "2026-12-13T21:58:53.607244+00:00"
- },
- {
-  "id": "nigerian-firms-raise-n176-trillion-commercial",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:04)",
-  "at": "2026-12-13T21:58:53.607252+00:00"
- },
- {
-  "id": "diana-eneje-hosts-igbothemed-bridesmaid-proposal",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:04)",
-  "at": "2026-12-13T21:58:53.607259+00:00"
- },
- {
-  "id": "how-nigerian-edtech-startup-class54-was",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:04)",
-  "at": "2026-12-13T21:58:53.607264+00:00"
- },
- {
-  "id": "nigerian-assets-becoming-more-attractive-investors",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-14T05:31:33.722018+00:00"
- },
- {
   "id": "nigerian-assets-becoming-more-attractive-investors",
   "target": "facebook",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-18T09:53:31.607655+00:00"
+ },
+ {
+  "id": "us-congress-overrides-trump-veto-epstein",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-18T22:18:45.865429+00:00"
+ },
+ {
+  "id": "us-congress-overrides-trump-veto-epstein",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:18:48.865570+00:00"
+ },
+ {
+  "id": "us-congress-overrides-trump-veto-epstein",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:18:48.865638+00:00"
+ },
+ {
+  "id": "us-congress-overrides-trump-veto-epstein",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:24)",
+  "at": "2026-12-18T22:18:49.307165+00:00"
+ },
+ {
+  "id": "uzodimma-will-step-down-if-elected",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:24)",
+  "at": "2026-12-18T22:18:49.307198+00:00"
+ },
+ {
+  "id": "endrick-seeks-real-madrid-exit-lack",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:24)",
+  "at": "2026-12-18T22:18:49.307205+00:00"
+ },
+ {
+  "id": "nnewi-south-wins-anambra-female-volleyball",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:24)",
+  "at": "2026-12-18T22:18:49.307211+00:00"
+ },
+ {
+  "id": "ogun-2027-adeola-adebutu-lawal-lead",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:24)",
+  "at": "2026-12-18T22:18:49.307216+00:00"
+ },
+ {
+  "id": "2027-kebbi-teachers-union-endorses-tinubu",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 23:24)",
+  "at": "2026-12-18T22:18:49.307222+00:00"
  }
 ]

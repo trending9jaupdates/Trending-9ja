@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "us-congress-overrides-trump-veto-epstein": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "oauthc-defends-using-repurposed-fan-bases",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "trump-defends-backing-nvidia-boss-jensen",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "us-congress-overrides-trump-veto-epstein",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-18T23:17:18.935686+01:00"
+ "updated": "2026-12-18T22:18:49.309404+00:00"
 }
