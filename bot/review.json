@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "ogun-2027-adeola-adebutu-lawal-lead": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T00:55:36.959869+00:00"
+ "updated": "2026-12-18T05:59:07.014981+01:00"
 }

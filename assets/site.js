@@ -182,6 +182,54 @@
     } catch (e) { /* no tilt */ }
   })();
   // ---- end Floating header ----
+  // ---- Popup ad (bot-managed) ----
+  (function () {
+    var P = {"campaign": "wondaluxe-1", "image": "/assets/wondaluxe-ad.jpg", "url": "https://wondaluxe.com.ng/?utm_source=trending9ja&utm_medium=popup&utm_campaign=wondaluxe-1", "alt": "Wonda Luxe - hair, beauty, fragrance and body care. Order on WhatsApp 08064674290", "label": "Sponsored", "delaySeconds": 8, "everyHours": 12.0, "pages": ["home", "story"], "minWords": 150};
+    if (!P || !P.image || !P.url) return;
+    var path = location.pathname;
+    if (/(^|\/)(about|contact|privacy|terms)\.html$/.test(path)) return;      // never on the policy pages
+    var inNews = path.indexOf('/news/') >= 0;
+    var home = path === '/' || /(^|\/)index\.html$/.test(path) || /\/Trending-9ja\/?$/.test(path);
+    var kind = inNews ? 'story' : (home ? 'home' : 'category');
+    if ((P.pages || []).indexOf(kind) < 0) return;
+    if (inNews) {
+      var art = document.getElementsByClassName('full-post')[0];
+      if (!art) return;
+      var words = (art.textContent || '').replace(/\s+/g, ' ').trim().split(' ').length;
+      if (words < (P.minWords || 150)) return;                                  // thin pages get no ads
+    }
+    var key = 'popup_' + P.campaign, now = Date.now();
+    try {
+      var last = parseInt(localStorage.getItem(key) || '0', 10);
+      if (last && now - last < (P.everyHours || 12) * 3600000) return;          // once per visitor per period
+    } catch (e) { /* storage blocked: still show, but only once per page */ }
+    function mk(tag, cls, text) { var e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; }
+    function open() {
+      if (document.getElementById('t9-popup') || !document.body) return;
+      var ov = mk('div', 't9-popup'); ov.id = 't9-popup'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
+      ov.setAttribute('aria-label', (P.label || 'Sponsored') + ': ' + (P.alt || ''));
+      var card = mk('div', 't9-popup-card'), tag = mk('span', 't9-popup-tag', P.label || 'Sponsored');
+      var x = mk('button', 't9-popup-close', '\u00d7'); x.setAttribute('aria-label', 'Close advert');
+      var a = document.createElement('a'); a.href = P.url; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';
+      var img = document.createElement('img'); img.src = P.image; img.alt = P.alt || ''; a.appendChild(img);
+      card.appendChild(tag); card.appendChild(x); card.appendChild(a); ov.appendChild(card); document.body.appendChild(ov);
+      document.body.className += ' t9-popup-open';
+      function onKey(e) { if (e.key === 'Escape' || e.keyCode === 27) close(); }
+      function close() {
+        if (ov.parentNode) ov.parentNode.removeChild(ov);
+        document.body.className = document.body.className.replace(/\s*t9-popup-open/g, '');
+        document.removeEventListener('keydown', onKey);
+      }
+      x.onclick = close;
+      ov.onclick = function (e) { if (e.target === ov) close(); };
+      a.onclick = function () { setTimeout(close, 300); };
+      document.addEventListener('keydown', onKey);
+      try { x.focus(); } catch (e) { /* ignore */ }
+      try { localStorage.setItem(key, String(now)); } catch (e) { /* ignore */ }
+    }
+    setTimeout(open, (P.delaySeconds || 8) * 1000);
+  })();
+  // ---- end Popup ad ----
   // ---- cookie notice ----
   var bar = document.getElementById('cookieBar'), K = 'cookieOk', done = false;
   try { done = localStorage.getItem(K) === '1'; } catch (e) {}
