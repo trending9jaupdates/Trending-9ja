@@ -431,7 +431,16 @@
   "https://punchng.com/yuletide-be-calm-security-conscious-aig-tells-osun-oyo-residents/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
   "https://www.vanguardngr.com/2026/12/i-know-pochettino-well-arteta-confident-man-utd-wont-be-relegated/": "2026-12-18",
   "https://www.vanguardngr.com/2026/12/pochettino-seeks-whole-package-in-january-to-save-man-utd/": "2026-12-18",
-  "https://punchng.com/delta-lg-orders-crackdown-on-cultists-sponsors/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18"
+  "https://punchng.com/delta-lg-orders-crackdown-on-cultists-sponsors/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
+  "https://www.vanguardngr.com/2026/12/diaz-helps-bayern-down-bremen-and-return-to-winning-ways/": "2026-12-18",
+  "https://punchng.com/epstein-veto-override-signals-end-of-trumps-iron-grip-on-republicans/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
+  "https://www.vanguardngr.com/2026/12/trumps-grip-on-republicans-weakened-by-epstein-veto/": "2026-12-18",
+  "https://www.vanguardngr.com/2026/12/roberto-martinez-set-to-take-over-as-usa-coach-reports/": "2026-12-18",
+  "https://punchng.com/roberto-martinez-set-to-take-over-as-usa-coach-report/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
+  "https://punchng.com/lg-autonomy-boosting-development-in-lagos-council-chair/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
+  "https://punchng.com/soldiers-rescue-apc-chairmans-son-in-kaduna-recover-arms/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
+  "https://punchng.com/supreme-court-will-decide-my-fate-says-aiyedatiwa-after-disqualification/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18",
+  "https://punchng.com/nurtw-faction-gives-inec-seven-day-ultimatum-over-2027-election-logistics-deal/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-18"
  },
  "published": [
   {
@@ -982,6 +991,15 @@
    "ts": "2026-12-18T10:52:07.523456+01:00",
    "ng": true,
    "src_title": "Imo West: 'Uzodimma will resign as governor,' - Agbakahi"
+  },
+  {
+   "id": "us-congress-overrides-trump-veto-epstein",
+   "date": "2026-12-18",
+   "title": "US Congress Overrides Trump Veto on Epstein Files Legislation",
+   "category": "Politics",
+   "ts": "2026-12-18T23:12:26.775158+01:00",
+   "ng": true,
+   "src_title": "Epstein veto override signals end of Trump’s ‘iron grip’ on Republicans"
   }
  ],
  "retries": {
@@ -1258,6 +1276,7 @@
   "ab60b851959dbcec36755f89597d09e3",
   "b1d3e3448666af4733db8b8cdbf305a2",
   "ba3d58e9920e28d46e1c3bc83abb53c1",
+  "bb8f775b915b33b6a75b758db976c2cd",
   "bc8901e6c07b3b91e191d8775d7a2a2a",
   "c2b1523501e306bcc02c36c9a8e49da3",
   "c6bb89482140c48e465596a6f4aa2bb9",
@@ -2002,7 +2021,13 @@
    "telegram": "2026-12-18T09:53:28.607413+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "us-congress-overrides-trump-veto-epstein": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2140,7 +2165,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-18": 5
+  "2026-12-18": 6
  },
  "newsletter_sent_on": "2026-12-17"
 }
