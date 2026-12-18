@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "bundesliga-diaz-upamecano-score-bayern-munich": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-makinde-denies-withdrawing-from-presidential": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "soludo-urges-massive-votes-tinubu-2027": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "trump-defends-backing-nvidia-boss-jensen",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "ogun-assembly-sets-date-screen-five",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "fintech-platform-bokra-secures-74m-funding",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "tinubu-approves-up-2bn-plan-revive",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "bundesliga-diaz-upamecano-score-bayern-munich",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "2027-makinde-denies-withdrawing-from-presidential",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "soludo-urges-massive-votes-tinubu-2027",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-18T23:51:46.214597+01:00"
+ "updated": "2026-12-18T22:53:03.177710+00:00"
 }

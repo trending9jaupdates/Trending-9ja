@@ -1,68 +1,5 @@
 [
  {
-  "id": "nigerian-assets-becoming-more-attractive-investors",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T05:31:36.722157+00:00"
- },
- {
-  "id": "nigerian-assets-becoming-more-attractive-investors",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T05:31:36.722228+00:00"
- },
- {
-  "id": "petrol-prices-drop-n1130-per-litre",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-14T05:31:38.514590+00:00"
- },
- {
-  "id": "petrol-prices-drop-n1130-per-litre",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T05:31:41.514747+00:00"
- },
- {
-  "id": "petrol-prices-drop-n1130-per-litre",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T05:31:41.514815+00:00"
- },
- {
-  "id": "actress-linda-osifo-weds-partner-ose",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-14T05:31:43.333210+00:00"
- },
- {
-  "id": "actress-linda-osifo-weds-partner-ose",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T05:31:46.333342+00:00"
- },
- {
-  "id": "actress-linda-osifo-weds-partner-ose",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T05:31:46.333412+00:00"
- },
- {
-  "id": "tinubu-celebrates-uzodimma-68-applauds-his",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-14T08:45:09.393510+00:00"
- },
- {
   "id": "tinubu-celebrates-uzodimma-68-applauds-his",
   "target": "facebook",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": true,
   "message": "in today's email (sends 23:24)",
   "at": "2026-12-18T22:18:49.307222+00:00"
+ },
+ {
+  "id": "bundesliga-diaz-upamecano-score-bayern-munich",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-18T22:52:51.679841+00:00"
+ },
+ {
+  "id": "bundesliga-diaz-upamecano-score-bayern-munich",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:52:54.680011+00:00"
+ },
+ {
+  "id": "bundesliga-diaz-upamecano-score-bayern-munich",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:52:54.680080+00:00"
+ },
+ {
+  "id": "2027-makinde-denies-withdrawing-from-presidential",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-18T22:52:55.910669+00:00"
+ },
+ {
+  "id": "2027-makinde-denies-withdrawing-from-presidential",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:52:58.910809+00:00"
+ },
+ {
+  "id": "2027-makinde-denies-withdrawing-from-presidential",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:52:58.910877+00:00"
+ },
+ {
+  "id": "soludo-urges-massive-votes-tinubu-2027",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-18T22:53:00.175151+00:00"
+ },
+ {
+  "id": "soludo-urges-massive-votes-tinubu-2027",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:53:03.175292+00:00"
+ },
+ {
+  "id": "soludo-urges-massive-votes-tinubu-2027",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-18T22:53:03.175360+00:00"
  }
 ]
