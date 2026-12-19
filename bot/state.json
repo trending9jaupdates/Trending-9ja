@@ -444,7 +444,16 @@
   "https://punchng.com/kebbi-renames-hospital-after-late-emir/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
   "https://www.premiumtimesng.com/news/top-news/933635-dataphyte-launches-kolabit-to-help-african-publishers-track-monetise-claim-compensation-for-web-crawlers.html": "2026-12-19",
   "https://punchng.com/hausa-leaders-condemn-plateau-killings-pledge-support-for-peace/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
-  "https://punchng.com/adc-alleges-tinubu-cancelled-kano-visit-to-avoid-hostile-reception/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19"
+  "https://punchng.com/adc-alleges-tinubu-cancelled-kano-visit-to-avoid-hostile-reception/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/set-boundaries-on-social-media-soludos-wife-tells-students/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss": "2026-12-19",
+  "https://punchng.com/suspected-cattle-rustlers-steal-43-cows-in-osun-police-recover-28/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/lagos-warns-petrol-stations-against-overcharging-under-dispensing-fuel/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/yuletide-army-extends-humanitarian-support-to-100-vulnerable-persons-in-kaduna/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/nigerian-taxi-driver-jailed-nine-years-for-cocaine-dealing-in-uk/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/2027-kogi-eastapc-leaders-rally-support-for-tinubu/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://www.vanguardngr.com/2026/12/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-thrreat/": "2026-12-19",
+  "https://dailypost.ng/2026/12/19/wprf-2026-how-nigeria-defied-ebola-scare-security-concerns-to-host-3280-delegates-neliaku/": "2026-12-19"
  },
  "published": [
   {
@@ -1022,6 +1031,33 @@
    "ts": "2026-12-19T13:34:49.871928+01:00",
    "ng": true,
    "src_title": "US changes citizenship application rules, demands more identity details from applicants"
+  },
+  {
+   "id": "set-boundaries-social-media-anambra-first",
+   "date": "2026-12-19",
+   "title": "Set Boundaries on Social Media, Anambra First Lady Tells Students",
+   "category": "Tech/AI",
+   "ts": "2026-12-19T23:08:30.168169+01:00",
+   "ng": true,
+   "src_title": "Set boundaries on social media, Soludo’s wife tells students"
+  },
+  {
+   "id": "cuba-warns-invaders-hell-earth-donald",
+   "date": "2026-12-19",
+   "title": "Cuba Warns Invaders of Hell on Earth After Donald Trump Threats",
+   "category": "Politics",
+   "ts": "2026-12-19T23:09:37.303228+01:00",
+   "ng": true,
+   "src_title": "Cuba leader vows ‘hell on Earth’ if attacked, after Trump thrreat"
+  },
+  {
+   "id": "nigeria-defied-global-doubts-host-public",
+   "date": "2026-12-19",
+   "title": "Nigeria Defied Global Doubts to Host Public Relations Forum, Says NIPR",
+   "category": "Business",
+   "ts": "2026-12-19T23:10:58.073465+01:00",
+   "ng": true,
+   "src_title": "WPRF 2026: How Nigeria defied Ebola scare, security concerns to host 3,280 delegates – Neliaku"
   }
  ],
  "retries": {
@@ -1299,6 +1335,7 @@
   "a77c8bf197f8db7f98dc2fbc65332c2e",
   "a9258655b9e796127695709ffcba132f",
   "ab60b851959dbcec36755f89597d09e3",
+  "ae5d2cb6e7fd945f48aaf9db53d4bf72",
   "b13b0617232db9c50fa7d7cb38e75046",
   "b1d3e3448666af4733db8b8cdbf305a2",
   "b8c1e452f77e352e680a15617374d0f8",
@@ -1317,6 +1354,7 @@
   "d14c033dd1de103dd93db2ee84630663",
   "d4df0b93bf1b361c23485b06685c7813",
   "d4f8e1510c7a77c1c190b2f63b881837",
+  "d598b39fe0fd97d090c339eb0788c40d",
   "d6b86f9475502b9196ae9ff5b06a1a03",
   "d76d28d75cd4c2d0468251fef2d9b5b8",
   "d7ae2b51a0d2146a335f1639e702bac9",
@@ -2046,7 +2084,23 @@
    "telegram": "2026-12-19T12:38:05.048792+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "set-boundaries-social-media-anambra-first": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "cuba-warns-invaders-hell-earth-donald": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigeria-defied-global-doubts-host-public": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2184,7 +2238,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-19": 4
+  "2026-12-19": 7
  },
  "newsletter_sent_on": "2026-12-19"
 }

@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "set-boundaries-social-media-anambra-first": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "cuba-warns-invaders-hell-earth-donald": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigeria-defied-global-doubts-host-public": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T19:13:52.710490+00:00"
+ "updated": "2026-12-19T23:10:58.073568+01:00"
 }
