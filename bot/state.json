@@ -425,7 +425,19 @@
   "https://dailypost.ng/2026/12/18/2027-only-god-can-stop-peter-obi-from-unseating-tinubu-galadima/": "2026-12-19",
   "https://www.premiumtimesng.com/news/headlines/933487-2027-women-make-up-less-than-20-of-major-parties-presidential-campaign-councils.html": "2026-12-19",
   "https://www.channelstv.com/2026/12/18/roberto-martinez-set-to-emerge-as-usa-coach-reports/": "2026-12-19",
-  "https://www.bellanaija.com/2026/12/firstbank-sme-discovery-lagos-this-weekend/": "2026-12-19"
+  "https://www.bellanaija.com/2026/12/firstbank-sme-discovery-lagos-this-weekend/": "2026-12-19",
+  "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss": "2026-12-19",
+  "https://businessday.ng/news-2/article/news-bad-weather-grounds-tinubus-kano-visit-shettima-to-represent-president/": "2026-12-19",
+  "https://punchng.com/nigerians-turn-2026-events-struggles-into-viral-internet-memes/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/kwara-fire-service-quells-shop-apartment-blazes/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/pdp-gov-candidate-vows-to-end-10-year-blackout-in-ebonyi-community/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://www.vanguardngr.com/2026/12/i-wont-let-endrick-leave-madrid-says-mourinho/": "2026-12-19",
+  "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss": "2026-12-19",
+  "https://punchng.com/bad-weather-forces-tinubu-to-cancel-kano-trip/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://punchng.com/photos-saraki-hosts-kwara-pdp-gov-candidate-party-leaders-at-64th-birthday-prayers/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-19",
+  "https://www.premiumtimesng.com/news/top-news/933567-peter-obi-concocted-declared-10-digit-account-to-ccb-years-before-banks-adopted-nuban.html": "2026-12-19",
+  "https://www.legit.ng/world/1747612-us-introduces-identity-disclosure-requirements-foreigners-seeking-citizenship/": "2026-12-19",
+  "https://www.bellanaija.com/2026/12/5-new-nigerian-music-videos/": "2026-12-19"
  },
  "published": [
   {
@@ -994,13 +1006,18 @@
    "ts": "2026-12-19T06:31:20.383065+01:00",
    "ng": true,
    "src_title": "FirstBank SME Discovery Set to Bring Shopping, Business and Entertainment to Lagos This Weekend"
+  },
+  {
+   "id": "us-demands-5year-social-media-history",
+   "date": "2026-12-19",
+   "title": "US Demands 5-Year Social Media History from Citizenship Applicants",
+   "category": "Politics",
+   "ts": "2026-12-19T13:34:49.871928+01:00",
+   "ng": true,
+   "src_title": "US changes citizenship application rules, demands more identity details from applicants"
   }
  ],
  "retries": {
-  "https://punchng.com/police-arrest-man-for-pushing-girl-off-imo-two-storey-building/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://www.vanguardngr.com/2026/11/gambia-central-banks-planned-sack-affects-57-nigerians-nidcom-kicks/": 1,
-  "https://punchng.com/photos-police-uncover-lagos-indoor-cannabis-farm-arrest-two/?utm_source=rss.punchng.com&utm_medium=web": 2,
-  "https://punchng.com/apc-primary-caution-your-aides-okorocha-tells-uzodimma/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/55000-inmates-awaiting-trial-in-nigeria-ppdc/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/police-raid-fake-dollar-factory-recover-three-bags-of-counterfeit-notes/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/democrat-abdul-el-sayed-becomes-first-muslim-elected-us-senator/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -1196,7 +1213,11 @@
   "https://punchng.com/seven-missing-after-fire-breaks-out-on-tanker-off-djiboutis-coast/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/newborn-nearly-dies-after-parents-reject-vitamin-k-injection-over-influencers-claims/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/12/un-faces-leadership-crisis-as-no-successor-emerges-after-guterres/": 1,
-  "https://www.legit.ng/nigeria/1747568-gunmen-kill-farmers-fresh-attacks-rural-communities/": 1
+  "https://www.legit.ng/nigeria/1747568-gunmen-kill-farmers-fresh-attacks-rural-communities/": 1,
+  "https://punchng.com/42-cars-damaged-three-firefighters-injured-in-lagos-gas-station-explosion/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://www.vanguardngr.com/2026/12/2027-n500000-minimum-wage-restored-petrol-subsidy-10-things-sowore-promises-nigerians/": 1,
+  "https://dailypost.ng/2026/12/19/afenifere-rejects-igbohos-private-security-outfit/": 1,
+  "https://www.channelstv.com/2026/12/19/apc-pcc-alleges-asset-declaration-breach-against-peter-obi/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1230,6 +1251,7 @@
   "4afa2d41c84fae24ffe5ce9a71891c5d",
   "4b1d079e231ce8485146b05ec1833cf1",
   "4d22dbb5444e70421f01335058626631",
+  "4f2881d6681414d066ac7a3c4e1e6fdb",
   "579a2bc51f56197b779e3fc28d87a7d2",
   "59ebfbe4c95e6f83ff6b33fc601defcf",
   "5f1537956f2648d675fa9444bf26725e",
@@ -2017,7 +2039,13 @@
    "telegram": "2026-12-19T05:32:40.659717+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "us-demands-5year-social-media-history": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2155,7 +2183,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-19": 3
+  "2026-12-19": 4
  },
  "newsletter_sent_on": "2026-12-18"
 }
