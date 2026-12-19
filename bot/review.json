@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "us-demands-5year-social-media-history": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-kebbi-teachers-union-endorses-tinubu",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "ogun-2027-adeola-adebutu-lawal-lead",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "us-demands-5year-social-media-history",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-19T13:36:56.527513+01:00"
+ "updated": "2026-12-19T12:38:08.052347+00:00"
 }
