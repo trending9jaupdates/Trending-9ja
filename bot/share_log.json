@@ -1,33 +1,5 @@
 [
  {
-  "id": "strict-collateral-rules-limiting-african-climate",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-15T04:54:21.528763+00:00"
- },
- {
-  "id": "strict-collateral-rules-limiting-african-climate",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-15T04:54:21.528823+00:00"
- },
- {
-  "id": "2027-kano-votes-obi-will-neutralise",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-15T12:13:20.525190+00:00"
- },
- {
-  "id": "2027-kano-votes-obi-will-neutralise",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-15T12:13:23.525329+00:00"
- },
- {
   "id": "2027-kano-votes-obi-will-neutralise",
   "target": "instagram",
   "ok": false,
@@ -558,5 +530,33 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-19T12:38:08.049028+00:00"
+ },
+ {
+  "id": "us-demands-5year-social-media-history",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-19T19:13:52.708254+00:00"
+ },
+ {
+  "id": "firstbank-sme-discovery-fair-hold-lagos",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-19T19:13:52.708296+00:00"
+ },
+ {
+  "id": "roberto-martinez-poised-become-usa-head",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-19T19:13:52.708304+00:00"
+ },
+ {
+  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-19T19:13:52.708309+00:00"
  }
 ]
