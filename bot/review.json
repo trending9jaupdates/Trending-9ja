@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "galadima-predicts-obikwankwaso-victory-2027-presidential": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "roberto-martinez-poised-become-usa-head": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "firstbank-sme-discovery-fair-hold-lagos": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "tinubu-approves-up-2bn-plan-revive",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "2027-polls-group-partners-civil-society",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "mr-p-drops-official-video-no",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-kebbi-teachers-union-endorses-tinubu",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "roberto-martinez-poised-become-usa-head",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "firstbank-sme-discovery-fair-hold-lagos",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-19T06:31:20.383152+01:00"
+ "updated": "2026-12-19T05:32:43.663341+00:00"
 }

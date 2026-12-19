@@ -1,68 +1,5 @@
 [
  {
-  "id": "tinubu-celebrates-uzodimma-68-applauds-his",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T08:45:12.393652+00:00"
- },
- {
-  "id": "tinubu-celebrates-uzodimma-68-applauds-his",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T08:45:12.393706+00:00"
- },
- {
-  "id": "nuc-claims-nigerian-university-degrees-are",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-14T08:45:13.708378+00:00"
- },
- {
-  "id": "nuc-claims-nigerian-university-degrees-are",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T08:45:16.708541+00:00"
- },
- {
-  "id": "nuc-claims-nigerian-university-degrees-are",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-14T08:45:16.708606+00:00"
- },
- {
-  "id": "immigration-profiles-3300-nigerien-nomads-yobe",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-15T04:54:07.560252+00:00"
- },
- {
-  "id": "immigration-profiles-3300-nigerien-nomads-yobe",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-15T04:54:10.560385+00:00"
- },
- {
-  "id": "immigration-profiles-3300-nigerien-nomads-yobe",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-15T04:54:10.560444+00:00"
- },
- {
-  "id": "veekee-james-crafts-folktaleinspired-couture-gown",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-15T04:54:13.054973+00:00"
- },
- {
   "id": "veekee-james-crafts-folktaleinspired-couture-gown",
   "target": "facebook",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-18T22:53:03.175360+00:00"
+ },
+ {
+  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-19T05:32:29.618635+00:00"
+ },
+ {
+  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-19T05:32:32.618815+00:00"
+ },
+ {
+  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-19T05:32:32.618883+00:00"
+ },
+ {
+  "id": "roberto-martinez-poised-become-usa-head",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-19T05:32:35.066701+00:00"
+ },
+ {
+  "id": "roberto-martinez-poised-become-usa-head",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-19T05:32:38.066859+00:00"
+ },
+ {
+  "id": "roberto-martinez-poised-become-usa-head",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-19T05:32:38.066920+00:00"
+ },
+ {
+  "id": "firstbank-sme-discovery-fair-hold-lagos",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-19T05:32:40.659734+00:00"
+ },
+ {
+  "id": "firstbank-sme-discovery-fair-hold-lagos",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-19T05:32:43.659870+00:00"
+ },
+ {
+  "id": "firstbank-sme-discovery-fair-hold-lagos",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-19T05:32:43.659938+00:00"
  }
 ]
