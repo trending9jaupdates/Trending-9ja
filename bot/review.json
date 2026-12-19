@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "galadima-predicts-obikwankwaso-victory-2027-presidential": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "roberto-martinez-poised-become-usa-head": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "firstbank-sme-discovery-fair-hold-lagos": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T22:53:03.177710+00:00"
+ "updated": "2026-12-19T06:31:20.383152+01:00"
 }
