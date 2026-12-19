@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "set-boundaries-social-media-anambra-first": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "cuba-warns-invaders-hell-earth-donald": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigeria-defied-global-doubts-host-public": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "ogun-2027-adeola-adebutu-lawal-lead",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nnewi-south-wins-anambra-female-volleyball",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "endrick-seeks-real-madrid-exit-lack",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "uzodimma-will-step-down-if-elected",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "set-boundaries-social-media-anambra-first",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "cuba-warns-invaders-hell-earth-donald",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nigeria-defied-global-doubts-host-public",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-19T23:10:58.073568+01:00"
+ "updated": "2026-12-19T22:12:18.159855+00:00"
 }

@@ -1475,15 +1475,6 @@
   "telegram"
  ],
  "shared": {
-  "oyo-state-plans-economic-shift-arts": {
-   "telegram": "2026-11-09T00:37:53.655411+00:00"
-  },
-  "okafor-scores-winner-leeds-defeat-tottenham": {
-   "telegram": "2026-11-09T00:37:57.679174+00:00"
-  },
-  "tinubu-embraces-governor-fubara-apc-campaign": {
-   "telegram": "2026-11-09T00:38:01.525589+00:00"
-  },
   "samson-adamu-confirmed-first-nigerian-substantive": {
    "telegram": "2026-11-09T00:38:05.417785+00:00"
   },
@@ -2082,25 +2073,18 @@
   },
   "us-demands-5year-social-media-history": {
    "telegram": "2026-12-19T12:38:05.048792+00:00"
+  },
+  "set-boundaries-social-media-anambra-first": {
+   "telegram": "2026-12-19T22:12:05.844923+00:00"
+  },
+  "cuba-warns-invaders-hell-earth-donald": {
+   "telegram": "2026-12-19T22:12:10.089967+00:00"
+  },
+  "nigeria-defied-global-doubts-host-public": {
+   "telegram": "2026-12-19T22:12:15.156672+00:00"
   }
  },
- "approved_share": {
-  "set-boundaries-social-media-anambra-first": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "cuba-warns-invaders-hell-earth-donald": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigeria-defied-global-doubts-host-public": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
