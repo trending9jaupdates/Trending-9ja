@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "gakpo-scores-brace-liverpool-edge-tottenham": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T00:04:34.348743+00:00"
+ "updated": "2026-12-20T06:23:50.000350+01:00"
 }

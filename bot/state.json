@@ -425,7 +425,17 @@
   "https://punchng.com/ogun-vows-fresh-crackdown-on-land-grabbers/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
   "https://punchng.com/customs-rescue-nine-trafficked-pangolins/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
   "https://www.premiumtimesng.com/promoted/933684-uba-locale-opens-in-lagos-to-massive-crowd-as-2baba-headlines-opening-night.html": "2026-12-20",
-  "https://www.channelstv.com/2026/12/19/como-snatch-point-at-milan/": "2026-12-20"
+  "https://www.channelstv.com/2026/12/19/como-snatch-point-at-milan/": "2026-12-20",
+  "https://punchng.com/south-east-apc-notifies-nwc-of-okorochas-expulsion/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://punchng.com/bandits-cut-off-my-sons-hand-before-killing-17-villagers-plateau-farmer/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://punchng.com/dont-buy-insurance-from-vios-naicom-warns-motorists/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://punchng.com/group-rejects-arab-migrants-settlement-in-yobe/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://punchng.com/tinubu-wife-share-moments-with-trump-at-mar-a-lago-dinner/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://dailypost.ng/2026/12/20/laliga-i-wouldnt-go-casado-on-verdict-on-mbappe-vinicius-bellingham-dinner-question/": "2026-12-20",
+  "https://www.premiumtimesng.com/regional/nwest/933681-tinubu-thanks-kano-residents-after-cancelled-visit-promises-return.html": "2026-12-20",
+  "https://www.channelstv.com/2026/12/19/gakpo-fires-liverpool-up-to-third-as-tottenham-lose-2-1/": "2026-12-20",
+  "https://www.bellanaija.com/2026/12/nollywood-films-youtube-this-weekend/": "2026-12-20",
+  "https://techcabal.com/2026/12/19/global-mobility-trends-africans-2027/": "2026-12-20"
  },
  "published": [
   {
@@ -976,12 +986,18 @@
    "ts": "2026-12-20T01:00:47.478126+01:00",
    "ng": true,
    "src_title": "UBA Locale opens in Lagos to massive crowd as 2Baba headlines opening night"
+  },
+  {
+   "id": "gakpo-scores-brace-liverpool-edge-tottenham",
+   "date": "2026-12-20",
+   "title": "Gakpo Scores Brace As Liverpool Edge Tottenham 2-1",
+   "category": "Sports",
+   "ts": "2026-12-20T06:20:50.402381+01:00",
+   "ng": false,
+   "src_title": "Gakpo Fires Liverpool Up To Third As Tottenham Lose 2-1"
   }
  ],
  "retries": {
-  "https://punchng.com/democrat-abdul-el-sayed-becomes-first-muslim-elected-us-senator/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://dailypost.ng/2026/11/04/shawa-fish-is-one-of-the-most-toxic-fishes-we-eat-tjay-raises-alarm/": 1,
-  "https://punchng.com/video-late-wigwes-daughter-holds-traditional-wedding-in-lagos/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/breaking-court-sacks-mark-led-adc-exco-voids-atikus-candidacy/": 1,
   "https://www.vanguardngr.com/2026/11/justice-well-served-keyamo-lauds-court-ruling-against-atiku-adc/": 1,
   "https://www.vanguardngr.com/2026/11/hotel-accommodation-this-is-not-democracy-apc-should-allow-parties-to-campaign-without-hindrance-ndc/": 1,
@@ -1178,7 +1194,10 @@
   "https://dailypost.ng/2026/12/19/afenifere-rejects-igbohos-private-security-outfit/": 1,
   "https://www.channelstv.com/2026/12/19/apc-pcc-alleges-asset-declaration-breach-against-peter-obi/": 1,
   "https://punchng.com/south-east-apc-notifies-nwc-of-okorochas-expulsion/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://dailypost.ng/2026/12/19/benue-groom-to-be-dies-in-hotel-room-hours-before-traditional-wedding/": 1
+  "https://dailypost.ng/2026/12/19/benue-groom-to-be-dies-in-hotel-room-hours-before-traditional-wedding/": 1,
+  "https://punchng.com/lagos-gas-explosion-destroys-42-cars/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://www.vanguardngr.com/2026/12/2027-elections-25-political-attacks-156-security-breaches-470-deaths-in-november-cdd/": 1,
+  "https://www.legit.ng/nigeria/1747657-bereave-senator-sani-dies-allah-grant-aljanna-firdaus/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1222,6 +1241,7 @@
   "67dff9c75e10a843fdaba6d88eb613e5",
   "6c1d984cd556fda6882ca07fe2d8e369",
   "6e3bda91f53a5d83e372dec410bb367a",
+  "6f1261dd62b9f32a2af0d1bd192edfe8",
   "72affdac6045a88c31208d15b86a8216",
   "73b544f04076007f959a2736ad8f8301",
   "73d6229db1c16203dfdc946179e8a3e8",
@@ -2004,7 +2024,13 @@
    "telegram": "2026-12-20T00:04:31.345961+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "gakpo-scores-brace-liverpool-edge-tottenham": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2142,7 +2168,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-20": 2
+  "2026-12-20": 3
  },
  "newsletter_sent_on": "2026-12-19"
 }
