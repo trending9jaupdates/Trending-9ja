@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "raphinha-scores-twice-10man-barcelona-cruise": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "uba-launches-inaugural-uba-locale-lifestyle": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "uzodimma-will-step-down-if-elected",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "us-congress-overrides-trump-veto-epstein",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "bundesliga-diaz-upamecano-score-bayern-munich",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "raphinha-scores-twice-10man-barcelona-cruise",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "uba-launches-inaugural-uba-locale-lifestyle",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-20T01:03:18.756488+01:00"
+ "updated": "2026-12-20T00:04:34.348743+00:00"
 }

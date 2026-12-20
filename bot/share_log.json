@@ -1,47 +1,5 @@
 [
  {
-  "id": "oauthc-defends-using-repurposed-fan-bases",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-16T06:08:25.083914+00:00"
- },
- {
-  "id": "trump-defends-backing-nvidia-boss-jensen",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-16T09:05:19.583012+00:00"
- },
- {
-  "id": "trump-defends-backing-nvidia-boss-jensen",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-16T09:05:22.583159+00:00"
- },
- {
-  "id": "trump-defends-backing-nvidia-boss-jensen",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-16T09:05:22.583227+00:00"
- },
- {
-  "id": "ogun-assembly-sets-date-screen-five",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-16T17:33:28.083923+00:00"
- },
- {
-  "id": "ogun-assembly-sets-date-screen-five",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-16T17:33:31.084102+00:00"
- },
- {
   "id": "ogun-assembly-sets-date-screen-five",
   "target": "instagram",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-19T22:12:18.156914+00:00"
+ },
+ {
+  "id": "raphinha-scores-twice-10man-barcelona-cruise",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-20T00:04:26.743678+00:00"
+ },
+ {
+  "id": "raphinha-scores-twice-10man-barcelona-cruise",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T00:04:29.743937+00:00"
+ },
+ {
+  "id": "raphinha-scores-twice-10man-barcelona-cruise",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T00:04:29.744084+00:00"
+ },
+ {
+  "id": "uba-launches-inaugural-uba-locale-lifestyle",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-20T00:04:31.345980+00:00"
+ },
+ {
+  "id": "uba-launches-inaugural-uba-locale-lifestyle",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T00:04:34.346104+00:00"
+ },
+ {
+  "id": "uba-launches-inaugural-uba-locale-lifestyle",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T00:04:34.346174+00:00"
  }
 ]

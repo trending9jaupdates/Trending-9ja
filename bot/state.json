@@ -1395,12 +1395,6 @@
   "telegram"
  ],
  "shared": {
-  "samson-adamu-confirmed-first-nigerian-substantive": {
-   "telegram": "2026-11-09T00:38:05.417785+00:00"
-  },
-  "epl-jamie-redknapp-names-brighton-arsenals": {
-   "telegram": "2026-11-09T00:38:10.002235+00:00"
-  },
   "hilda-baci-rejects-claims-that-partner": {
    "telegram": "2026-11-09T00:38:14.017237+00:00"
   },
@@ -2002,20 +1996,15 @@
   },
   "nigeria-defied-global-doubts-host-public": {
    "telegram": "2026-12-19T22:12:15.156672+00:00"
+  },
+  "raphinha-scores-twice-10man-barcelona-cruise": {
+   "telegram": "2026-12-20T00:04:26.743653+00:00"
+  },
+  "uba-launches-inaugural-uba-locale-lifestyle": {
+   "telegram": "2026-12-20T00:04:31.345961+00:00"
   }
  },
- "approved_share": {
-  "raphinha-scores-twice-10man-barcelona-cruise": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "uba-launches-inaugural-uba-locale-lifestyle": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
