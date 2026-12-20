@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "raphinha-scores-twice-10man-barcelona-cruise": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "uba-launches-inaugural-uba-locale-lifestyle": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T22:12:18.159855+00:00"
+ "updated": "2026-12-20T01:03:18.756488+01:00"
 }
