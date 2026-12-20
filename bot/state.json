@@ -1415,9 +1415,6 @@
   "telegram"
  ],
  "shared": {
-  "hilda-baci-rejects-claims-that-partner": {
-   "telegram": "2026-11-09T00:38:14.017237+00:00"
-  },
   "2027-oyo-community-leaders-vow-vote": {
    "telegram": "2026-11-09T00:38:17.885695+00:00"
   },
@@ -2022,15 +2019,12 @@
   },
   "uba-launches-inaugural-uba-locale-lifestyle": {
    "telegram": "2026-12-20T00:04:31.345961+00:00"
+  },
+  "gakpo-scores-brace-liverpool-edge-tottenham": {
+   "telegram": "2026-12-20T05:24:56.405963+00:00"
   }
  },
- "approved_share": {
-  "gakpo-scores-brace-liverpool-edge-tottenham": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

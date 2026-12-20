@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "gakpo-scores-brace-liverpool-edge-tottenham": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "bundesliga-diaz-upamecano-score-bayern-munich",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-makinde-denies-withdrawing-from-presidential",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "gakpo-scores-brace-liverpool-edge-tottenham",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-20T06:23:50.000350+01:00"
+ "updated": "2026-12-20T05:24:59.409417+00:00"
 }
