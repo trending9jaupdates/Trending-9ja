@@ -1,68 +1,5 @@
 [
  {
-  "id": "2027-polls-group-partners-civil-society",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:01)",
-  "at": "2026-12-17T19:55:43.892531+00:00"
- },
- {
-  "id": "tinubu-approves-up-2bn-plan-revive",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:01)",
-  "at": "2026-12-17T19:55:43.892585+00:00"
- },
- {
-  "id": "fintech-platform-bokra-secures-74m-funding",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:01)",
-  "at": "2026-12-17T19:55:43.892596+00:00"
- },
- {
-  "id": "mr-p-drops-official-video-no",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-17T20:17:29.026294+00:00"
- },
- {
-  "id": "mr-p-drops-official-video-no",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T20:17:32.026446+00:00"
- },
- {
-  "id": "mr-p-drops-official-video-no",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T20:17:32.026512+00:00"
- },
- {
-  "id": "2027-kebbi-teachers-union-endorses-tinubu",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-18T00:55:33.957287+00:00"
- },
- {
-  "id": "2027-kebbi-teachers-union-endorses-tinubu",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T00:55:36.957401+00:00"
- },
- {
-  "id": "2027-kebbi-teachers-union-endorses-tinubu",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T00:55:36.957477+00:00"
- },
- {
   "id": "ogun-2027-adeola-adebutu-lawal-lead",
   "target": "telegram",
   "ok": true,
@@ -558,5 +495,68 @@
   "ok": true,
   "message": "in today's email (sends 21:00)",
   "at": "2026-12-20T19:24:49.075986+00:00"
+ },
+ {
+  "id": "arsenal-eye-january-move-rb-leipzig",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-20T22:25:16.032284+00:00"
+ },
+ {
+  "id": "arsenal-eye-january-move-rb-leipzig",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T22:25:19.032412+00:00"
+ },
+ {
+  "id": "arsenal-eye-january-move-rb-leipzig",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T22:25:19.032478+00:00"
+ },
+ {
+  "id": "ngx-investors-suffer-n683bn-weekly-loss",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-20T22:25:20.821272+00:00"
+ },
+ {
+  "id": "ngx-investors-suffer-n683bn-weekly-loss",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T22:25:23.821435+00:00"
+ },
+ {
+  "id": "ngx-investors-suffer-n683bn-weekly-loss",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T22:25:23.821515+00:00"
+ },
+ {
+  "id": "osas-ighodaro-announced-host-love-island",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-20T22:25:25.034671+00:00"
+ },
+ {
+  "id": "osas-ighodaro-announced-host-love-island",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T22:25:28.034839+00:00"
+ },
+ {
+  "id": "osas-ighodaro-announced-host-love-island",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T22:25:28.034915+00:00"
  }
 ]

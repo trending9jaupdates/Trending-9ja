@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "arsenal-eye-january-move-rb-leipzig": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ngx-investors-suffer-n683bn-weekly-loss": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "osas-ighodaro-announced-host-love-island": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "soludo-urges-massive-votes-tinubu-2027",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "roberto-martinez-poised-become-usa-head",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "firstbank-sme-discovery-fair-hold-lagos",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "arsenal-eye-january-move-rb-leipzig",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "ngx-investors-suffer-n683bn-weekly-loss",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "osas-ighodaro-announced-host-love-island",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-20T23:23:47.808450+01:00"
+ "updated": "2026-12-20T22:25:28.038005+00:00"
 }
