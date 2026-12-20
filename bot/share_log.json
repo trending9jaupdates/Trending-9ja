@@ -1,26 +1,5 @@
 [
  {
-  "id": "fintech-platform-bokra-secures-74m-funding",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T00:28:01.517571+00:00"
- },
- {
-  "id": "tinubu-approves-up-2bn-plan-revive",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-17T01:04:16.839967+00:00"
- },
- {
-  "id": "tinubu-approves-up-2bn-plan-revive",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T01:04:19.840117+00:00"
- },
- {
   "id": "tinubu-approves-up-2bn-plan-revive",
   "target": "instagram",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-20T05:24:59.406162+00:00"
+ },
+ {
+  "id": "lagos-warns-petrol-stations-pump-manipulation",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-20T12:43:58.006383+00:00"
+ },
+ {
+  "id": "lagos-warns-petrol-stations-pump-manipulation",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T12:44:01.006506+00:00"
+ },
+ {
+  "id": "lagos-warns-petrol-stations-pump-manipulation",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-20T12:44:01.006577+00:00"
  }
 ]

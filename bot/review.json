@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "lagos-warns-petrol-stations-pump-manipulation": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-makinde-denies-withdrawing-from-presidential",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "soludo-urges-massive-votes-tinubu-2027",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "lagos-warns-petrol-stations-pump-manipulation",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-20T13:42:52.178492+01:00"
+ "updated": "2026-12-20T12:44:01.010133+00:00"
 }
