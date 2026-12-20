@@ -1,33 +1,5 @@
 [
  {
-  "id": "tinubu-approves-up-2bn-plan-revive",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T01:04:19.840188+00:00"
- },
- {
-  "id": "2027-polls-group-partners-civil-society",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-17T01:04:21.039251+00:00"
- },
- {
-  "id": "2027-polls-group-partners-civil-society",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T01:04:24.039474+00:00"
- },
- {
-  "id": "2027-polls-group-partners-civil-society",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-17T01:04:24.039541+00:00"
- },
- {
   "id": "2027-polls-group-partners-civil-society",
   "target": "newsletter",
   "ok": true,
@@ -558,5 +530,33 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-20T12:44:01.006577+00:00"
+ },
+ {
+  "id": "lagos-warns-petrol-stations-pump-manipulation",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-20T19:24:49.075919+00:00"
+ },
+ {
+  "id": "gakpo-scores-brace-liverpool-edge-tottenham",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-20T19:24:49.075968+00:00"
+ },
+ {
+  "id": "uba-launches-inaugural-uba-locale-lifestyle",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-20T19:24:49.075979+00:00"
+ },
+ {
+  "id": "raphinha-scores-twice-10man-barcelona-cruise",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-20T19:24:49.075986+00:00"
  }
 ]
