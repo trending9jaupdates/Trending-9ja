@@ -451,7 +451,23 @@
   "https://punchng.com/2027-oyo-apc-candidate-alli-pulls-out-of-gov-debate/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
   "https://punchng.com/2027-apc-campaign-council-dismisses-bloomberg-prediction-says-atiku-obi-cannot-win/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
   "https://www.vanguardngr.com/2026/12/epl-man-utd-hit-rock-bottom-as-arsenal-maintain-lead/": "2026-12-20",
-  "https://punchng.com/nimet-unions-oppose-planned-picketing-over-christmas-travel-fears/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20"
+  "https://punchng.com/nimet-unions-oppose-planned-picketing-over-christmas-travel-fears/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://www.vanguardngr.com/2026/12/mbappe-double-secures-real-madrid-3-0-win-at-deportivo/": "2026-12-20",
+  "https://punchng.com/epl-arteta-eyes-leipzig-winger-antonio-nusa-in-january-transfer-window/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss": "2026-12-20",
+  "https://punchng.com/2027-oyo-ndp-candidate-plans-robotic-cameras-security-centres-to-tackle-crime/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://www.vanguardngr.com/2026/12/pochettino-confident-of-saving-man-utd-from-relegation-disaster/": "2026-12-20",
+  "https://www.vanguardngr.com/2026/12/just-in-ipswich-sack-manager-gary-oneil/": "2026-12-20",
+  "https://punchng.com/father-son-surrender-over-british-grooms-murder-at-pakistan-wedding/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://punchng.com/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://www.completesports.com/man-united-drop-to-bottom-after-dramatic-3-2-defeat-at-arsenal/": "2026-12-20",
+  "https://punchng.com/ipswich-town-sack-gary-oneil-after-six-months-in-charge/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss": "2026-12-20",
+  "https://punchng.com/babcock-vc-calls-for-urgent-action-against-drug-abuse/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-20",
+  "https://dailypost.ng/2026/12/20/ngx-investors-lose-up-to-n683bn-as-stock-market-records-weekly-decline/": "2026-12-20",
+  "https://www.premiumtimesng.com/promoted/933809-ogun-east-abiodun-rolls-out-cash-grants-vehicles-equipment-for-constituents.html": "2026-12-20",
+  "https://www.channelstv.com/2026/12/20/ipswich-sack-manager-gary-oneil/": "2026-12-20",
+  "https://www.bellanaija.com/2026/12/osas-ighodaro-host-love-island-nigeria/": "2026-12-20"
  },
  "published": [
   {
@@ -1020,10 +1036,36 @@
    "ts": "2026-12-20T13:38:39.419675+01:00",
    "ng": true,
    "src_title": "Lagos cracks down on fuel stations over pump manipulation"
+  },
+  {
+   "id": "arsenal-eye-january-move-rb-leipzig",
+   "date": "2026-12-20",
+   "title": "Arsenal Eye January Move for RB Leipzig Winger Antonio Nusa",
+   "category": "Sports",
+   "ts": "2026-12-20T23:21:36.555146+01:00",
+   "ng": false,
+   "src_title": "EPL: Arteta eyes Leipzig winger Antonio Nusa in January transfer window"
+  },
+  {
+   "id": "ngx-investors-suffer-n683bn-weekly-loss",
+   "date": "2026-12-20",
+   "title": "NGX Investors Suffer N683bn Weekly Loss as Market Drops 0.31%",
+   "category": "Business",
+   "ts": "2026-12-20T23:22:16.503599+01:00",
+   "ng": true,
+   "src_title": "NGX investors lose up to N683bn as stock market records weekly decline"
+  },
+  {
+   "id": "osas-ighodaro-announced-host-love-island",
+   "date": "2026-12-20",
+   "title": "Osas Ighodaro Announced as Host of Love Island Nigeria",
+   "category": "Entertainment",
+   "ts": "2026-12-20T23:23:47.808360+01:00",
+   "ng": true,
+   "src_title": "Osas Ighodaro Is Taking Us to the Villa as Host of Love Island Nigeria"
   }
  ],
  "retries": {
-  "https://www.vanguardngr.com/2026/11/justice-well-served-keyamo-lauds-court-ruling-against-atiku-adc/": 1,
   "https://www.vanguardngr.com/2026/11/hotel-accommodation-this-is-not-democracy-apc-should-allow-parties-to-campaign-without-hindrance-ndc/": 1,
   "https://dailypost.ng/2026/11/05/adc-crisis-bala-gombe-reacts-as-court-sacks-david-mark-nullifies-atikus-emergence/": 1,
   "https://punchng.com/toyin-abraham-threatens-legal-action-over-defamatory-posts/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -1222,7 +1264,8 @@
   "https://punchng.com/lagos-gas-explosion-destroys-42-cars/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/12/2027-elections-25-political-attacks-156-security-breaches-470-deaths-in-november-cdd/": 1,
   "https://www.legit.ng/nigeria/1747657-bereave-senator-sani-dies-allah-grant-aljanna-firdaus/": 1,
-  "https://punchng.com/south-african-mayor-shuts-nigerian-owned-restaurant-over-alleged-poor-hygiene/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/south-african-mayor-shuts-nigerian-owned-restaurant-over-alleged-poor-hygiene/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://www.legit.ng/politics/1747768-oyeyemi-ayoola-governor-sanwo-olu-appoints-lagos-ssg-names-officials/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1236,6 +1279,7 @@
   "121de1c8485f5ceb6cd8ee1e7d3d84e8",
   "174c28bade3726833928ffdc79b66718",
   "1f448382222245d8d29bd8c06fc9080b",
+  "20284be241a5326b12cadd7e1be12d42",
   "26ce0dbf11036ea76648fe7eb413500c",
   "2748fb2e9aff4432091b0d35c02cdb14",
   "28b428edf4323d00378fc814a8a08fb9",
@@ -1267,6 +1311,7 @@
   "6c1d984cd556fda6882ca07fe2d8e369",
   "6e3bda91f53a5d83e372dec410bb367a",
   "6f1261dd62b9f32a2af0d1bd192edfe8",
+  "6f4f016993d270d09c1e649c3727a6da",
   "72affdac6045a88c31208d15b86a8216",
   "73b544f04076007f959a2736ad8f8301",
   "73d6229db1c16203dfdc946179e8a3e8",
@@ -1274,6 +1319,7 @@
   "79378b5ce277ab07091297468cf75c67",
   "7ac0ea42ff8bde971cae90e667d0bff8",
   "7adc05647185e7dccae74b051690f03c",
+  "7f4be87ba0bfe9bee96d1b91482c85ed",
   "826fda26a69a984a34049bf68dc5c0ea",
   "82b68562243e7a5ec5d7092fae7edf71",
   "86ce833e4d6ec8e8496680e805189e7b",
@@ -2049,7 +2095,23 @@
    "telegram": "2026-12-20T12:43:58.006357+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "arsenal-eye-january-move-rb-leipzig": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ngx-investors-suffer-n683bn-weekly-loss": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "osas-ighodaro-announced-host-love-island": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2187,7 +2249,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-20": 4
+  "2026-12-20": 7
  },
  "newsletter_sent_on": "2026-12-20"
 }
