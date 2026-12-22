@@ -451,7 +451,18 @@
   "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss": "2026-12-22",
   "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss": "2026-12-22",
   "https://punchng.com/cbn-seeks-dismissal-of-dangote-bua-mans-n700bn-fx-forward-suit/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
-  "https://www.vanguardngr.com/2026/12/ndc-demands-prosecution-of-alleged-apc-thugs-over-campaign-attacks/": "2026-12-22"
+  "https://www.vanguardngr.com/2026/12/ndc-demands-prosecution-of-alleged-apc-thugs-over-campaign-attacks/": "2026-12-22",
+  "https://punchng.com/neiti-threatens-to-name-agencies-frustrating-transparency-reforms/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
+  "https://www.vanguardngr.com/2026/12/maradona-can-rest-in-peace-after-medical-teams-convictions-says-daughter/": "2026-12-22",
+  "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss": "2026-12-22",
+  "https://punchng.com/vigilantes-kill-two-suspected-thugs-at-niger-political-rally/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
+  "https://punchng.com/expelled-arabs-nis-deploys-specialised-officers-to-yobe-profiles-20933-migrants/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
+  "https://punchng.com/el-nino-may-affect-nigerias-weather-in-2027-nimet-warns/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
+  "https://punchng.com/el-nino-to-peak-in-january-un/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
+  "https://www.vanguardngr.com/2026/12/kerr-rejoins-chelsea-six-months-after-leaving-club/": "2026-12-22",
+  "https://punchng.com/2027-inec-approves-downloadable-pvcs-for-voters-who-transferred-registration/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-22",
+  "https://www.vanguardngr.com/2026/12/uzodimma-presents-%e2%82%a61-32trn-2027-budget-allocates-82-7-to-capital-projects/": "2026-12-22",
+  "https://dailypost.ng/2026/12/22/kano-christian-apc-groups-threaten-to-withdraw-support-over-gov-yusufs-religious-remarks/": "2026-12-22"
  },
  "published": [
   {
@@ -957,6 +968,24 @@
    "ts": "2026-12-22T02:26:00.866925+01:00",
    "ng": true,
    "src_title": "Army Redeploys Senior Officers To Strengthen Security Operations"
+  },
+  {
+   "id": "neiti-threatens-expose-agencies-blocking-transparency",
+   "date": "2026-12-22",
+   "title": "NEITI Threatens to Expose Agencies Blocking Transparency Reforms",
+   "category": "Business",
+   "ts": "2026-12-22T20:27:42.089566+01:00",
+   "ng": true,
+   "src_title": "NEITI threatens to name agencies frustrating transparency reforms"
+  },
+  {
+   "id": "uzodimma-proposes-132-trillion-imo-2027",
+   "date": "2026-12-22",
+   "title": "Uzodimma Proposes ₦1.32 Trillion Imo 2027 Budget for Assembly Approval",
+   "category": "Politics",
+   "ts": "2026-12-22T20:28:19.918801+01:00",
+   "ng": true,
+   "src_title": "Uzodimma presents ₦1.32trn 2027 budget, allocates 82.7% to capital projects"
   }
  ],
  "retries": {
@@ -1272,6 +1301,7 @@
   "dfd6d3221aa49fa8a41bd0bd85e2ea0c",
   "e2bfa194fe57fa4c52d934e5b725b935",
   "e5311a8cf4c539f74a88a839f426306a",
+  "ecf6a987c1159c4065610cb3c4b10c6a",
   "edc0de9c9005712e600c249577d57a5c",
   "f0d03cb4c4089202a81a7df7b469c1e7",
   "f2e809e43971e7cf8212a2b6677137ce",
@@ -1991,7 +2021,18 @@
    "telegram": "2026-12-22T01:27:17.044566+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "neiti-threatens-expose-agencies-blocking-transparency": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "uzodimma-proposes-132-trillion-imo-2027": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2129,7 +2170,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-22": 3
+  "2026-12-22": 5
  },
  "newsletter_sent_on": "2026-12-20"
 }
