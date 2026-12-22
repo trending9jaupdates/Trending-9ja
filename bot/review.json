@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "transcorp-power-wins-2026-international-safety": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "anambra-assembly-passes-n9103bn-2027-budget": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "uba-launches-inaugural-uba-locale-lifestyle",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "gakpo-scores-brace-liverpool-edge-tottenham",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "lagos-warns-petrol-stations-pump-manipulation",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "transcorp-power-wins-2026-international-safety",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "anambra-assembly-passes-n9103bn-2027-budget",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-23T00:56:44.062499+01:00"
+ "updated": "2026-12-22T23:57:56.176859+00:00"
 }

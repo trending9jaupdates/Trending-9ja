@@ -1,47 +1,5 @@
 [
  {
-  "id": "bundesliga-diaz-upamecano-score-bayern-munich",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:52:54.680080+00:00"
- },
- {
-  "id": "2027-makinde-denies-withdrawing-from-presidential",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-18T22:52:55.910669+00:00"
- },
- {
-  "id": "2027-makinde-denies-withdrawing-from-presidential",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:52:58.910809+00:00"
- },
- {
-  "id": "2027-makinde-denies-withdrawing-from-presidential",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:52:58.910877+00:00"
- },
- {
-  "id": "soludo-urges-massive-votes-tinubu-2027",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-18T22:53:00.175151+00:00"
- },
- {
-  "id": "soludo-urges-massive-votes-tinubu-2027",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:53:03.175292+00:00"
- },
- {
   "id": "soludo-urges-massive-votes-tinubu-2027",
   "target": "instagram",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-22T19:59:08.511383+00:00"
+ },
+ {
+  "id": "transcorp-power-wins-2026-international-safety",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-22T23:57:48.988879+00:00"
+ },
+ {
+  "id": "transcorp-power-wins-2026-international-safety",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T23:57:51.989086+00:00"
+ },
+ {
+  "id": "transcorp-power-wins-2026-international-safety",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T23:57:51.989147+00:00"
+ },
+ {
+  "id": "anambra-assembly-passes-n9103bn-2027-budget",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-22T23:57:53.174185+00:00"
+ },
+ {
+  "id": "anambra-assembly-passes-n9103bn-2027-budget",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T23:57:56.174369+00:00"
+ },
+ {
+  "id": "anambra-assembly-passes-n9103bn-2027-budget",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T23:57:56.174438+00:00"
  }
 ]
