@@ -986,6 +986,13 @@
    "ts": "2026-12-22T20:28:19.918801+01:00",
    "ng": true,
    "src_title": "Uzodimma presents ₦1.32trn 2027 budget, allocates 82.7% to capital projects"
+  },
+  {
+   "id": "hon-anu-yussuf-engages-all-21",
+   "date": "2026-12-22",
+   "title": "Hon. Anu Yussuf Engages All 21 CityBoy LGA Women Coordinators in Kogi State on Voter Education and Sensitisation",
+   "category": "Politics",
+   "ts": "2026-12-22T20:57:51.120576+01:00"
   }
  ],
  "retries": {
@@ -2019,7 +2026,13 @@
    "telegram": "2026-12-22T19:31:38.341205+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "hon-anu-yussuf-engages-all-21": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2157,7 +2170,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-22": 5
+  "2026-12-22": 6
  },
  "newsletter_sent_on": "2026-12-22"
 }
