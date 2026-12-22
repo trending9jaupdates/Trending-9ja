@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "transcorp-power-wins-2026-international-safety": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "anambra-assembly-passes-n9103bn-2027-budget": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T19:59:08.515676+00:00"
+ "updated": "2026-12-23T00:56:44.062499+01:00"
 }
