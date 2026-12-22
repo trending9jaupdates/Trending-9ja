@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "neiti-threatens-expose-agencies-blocking-transparency": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "uzodimma-proposes-132-trillion-imo-2027": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "cuba-warns-invaders-hell-earth-donald",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigeria-defied-global-doubts-host-public",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "raphinha-scores-twice-10man-barcelona-cruise",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "neiti-threatens-expose-agencies-blocking-transparency",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "uzodimma-proposes-132-trillion-imo-2027",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-22T20:30:27.561177+01:00"
+ "updated": "2026-12-22T19:31:41.882227+00:00"
 }

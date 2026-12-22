@@ -1,82 +1,5 @@
 [
  {
-  "id": "uzodimma-will-step-down-if-elected",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-18T09:53:28.607430+00:00"
- },
- {
-  "id": "uzodimma-will-step-down-if-elected",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T09:53:31.607590+00:00"
- },
- {
-  "id": "uzodimma-will-step-down-if-elected",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T09:53:31.607655+00:00"
- },
- {
-  "id": "us-congress-overrides-trump-veto-epstein",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-18T22:18:45.865429+00:00"
- },
- {
-  "id": "us-congress-overrides-trump-veto-epstein",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:18:48.865570+00:00"
- },
- {
-  "id": "us-congress-overrides-trump-veto-epstein",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:18:48.865638+00:00"
- },
- {
-  "id": "us-congress-overrides-trump-veto-epstein",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:24)",
-  "at": "2026-12-18T22:18:49.307165+00:00"
- },
- {
-  "id": "uzodimma-will-step-down-if-elected",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:24)",
-  "at": "2026-12-18T22:18:49.307198+00:00"
- },
- {
-  "id": "endrick-seeks-real-madrid-exit-lack",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:24)",
-  "at": "2026-12-18T22:18:49.307205+00:00"
- },
- {
-  "id": "nnewi-south-wins-anambra-female-volleyball",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:24)",
-  "at": "2026-12-18T22:18:49.307211+00:00"
- },
- {
-  "id": "ogun-2027-adeola-adebutu-lawal-lead",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:24)",
-  "at": "2026-12-18T22:18:49.307216+00:00"
- },
- {
   "id": "2027-kebbi-teachers-union-endorses-tinubu",
   "target": "newsletter",
   "ok": true,
@@ -558,5 +481,82 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-22T01:27:20.044819+00:00"
+ },
+ {
+  "id": "neiti-threatens-expose-agencies-blocking-transparency",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-22T19:31:33.917069+00:00"
+ },
+ {
+  "id": "neiti-threatens-expose-agencies-blocking-transparency",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T19:31:36.917202+00:00"
+ },
+ {
+  "id": "neiti-threatens-expose-agencies-blocking-transparency",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T19:31:36.917283+00:00"
+ },
+ {
+  "id": "uzodimma-proposes-132-trillion-imo-2027",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-22T19:31:38.341223+00:00"
+ },
+ {
+  "id": "uzodimma-proposes-132-trillion-imo-2027",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T19:31:41.341355+00:00"
+ },
+ {
+  "id": "uzodimma-proposes-132-trillion-imo-2027",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-22T19:31:41.341423+00:00"
+ },
+ {
+  "id": "uzodimma-proposes-132-trillion-imo-2027",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-22T19:31:41.879842+00:00"
+ },
+ {
+  "id": "neiti-threatens-expose-agencies-blocking-transparency",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-22T19:31:41.879877+00:00"
+ },
+ {
+  "id": "nigerian-army-reshuffles-senior-officers-boost",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-22T19:31:41.879884+00:00"
+ },
+ {
+  "id": "nuc-denies-directing-universities-observe-sevenweek",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-22T19:31:41.879891+00:00"
+ },
+ {
+  "id": "victor-osimhen-still-leads-galatasaray-goals",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-22T19:31:41.879901+00:00"
  }
 ]

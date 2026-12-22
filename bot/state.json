@@ -1412,14 +1412,6 @@
   "telegram"
  ],
  "shared": {
-  "2027-opposition-consensus-candidate-plan-dead": {
-   "telegram": "2026-11-09T09:20:07.988225+00:00",
-   "newsletter": "2026-11-09T09:20:20.792707+00:00"
-  },
-  "apc-chieftain-raises-concern-73-voter": {
-   "telegram": "2026-11-09T09:20:12.734770+00:00",
-   "newsletter": "2026-11-09T09:20:20.792757+00:00"
-  },
   "tony-elumelu-credits-mother-early-business": {
    "telegram": "2026-11-09T09:20:17.200533+00:00",
    "newsletter": "2026-11-09T09:20:20.792771+00:00"
@@ -2019,20 +2011,15 @@
   },
   "nigerian-army-reshuffles-senior-officers-boost": {
    "telegram": "2026-12-22T01:27:17.044566+00:00"
+  },
+  "neiti-threatens-expose-agencies-blocking-transparency": {
+   "telegram": "2026-12-22T19:31:33.917047+00:00"
+  },
+  "uzodimma-proposes-132-trillion-imo-2027": {
+   "telegram": "2026-12-22T19:31:38.341205+00:00"
   }
  },
- "approved_share": {
-  "neiti-threatens-expose-agencies-blocking-transparency": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "uzodimma-proposes-132-trillion-imo-2027": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2172,5 +2159,5 @@
  "auto_count": {
   "2026-12-22": 5
  },
- "newsletter_sent_on": "2026-12-20"
+ "newsletter_sent_on": "2026-12-22"
 }
