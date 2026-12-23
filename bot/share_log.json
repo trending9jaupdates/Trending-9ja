@@ -1,47 +1,5 @@
 [
  {
-  "id": "us-demands-5year-social-media-history",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T12:38:05.048812+00:00"
- },
- {
-  "id": "us-demands-5year-social-media-history",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T12:38:08.048967+00:00"
- },
- {
-  "id": "us-demands-5year-social-media-history",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T12:38:08.049028+00:00"
- },
- {
-  "id": "us-demands-5year-social-media-history",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-19T19:13:52.708254+00:00"
- },
- {
-  "id": "firstbank-sme-discovery-fair-hold-lagos",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-19T19:13:52.708296+00:00"
- },
- {
-  "id": "roberto-martinez-poised-become-usa-head",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-19T19:13:52.708304+00:00"
- },
- {
   "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
   "target": "newsletter",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": true,
   "message": "in today's email (sends 21:00)",
   "at": "2026-12-23T19:10:09.083115+00:00"
+ },
+ {
+  "id": "enugu-air-generates-n57bn-revenue-nine",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-23T23:51:57.196966+00:00"
+ },
+ {
+  "id": "enugu-air-generates-n57bn-revenue-nine",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T23:52:00.197110+00:00"
+ },
+ {
+  "id": "enugu-air-generates-n57bn-revenue-nine",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T23:52:00.197177+00:00"
+ },
+ {
+  "id": "nigerian-cinema-awards-set-2027-debut",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-23T23:52:02.683260+00:00"
+ },
+ {
+  "id": "nigerian-cinema-awards-set-2027-debut",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T23:52:05.683415+00:00"
+ },
+ {
+  "id": "nigerian-cinema-awards-set-2027-debut",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T23:52:05.683468+00:00"
  }
 ]

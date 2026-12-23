@@ -1348,14 +1348,6 @@
   "telegram"
  ],
  "shared": {
-  "man-utd-consider-sacking-michael-carrick": {
-   "telegram": "2026-11-10T08:10:01.893244+00:00",
-   "newsletter": "2026-11-10T08:10:15.176059+00:00"
-  },
-  "jigawa-declares-public-holiday-president-tinubus": {
-   "telegram": "2026-11-10T08:10:06.990957+00:00",
-   "newsletter": "2026-11-10T08:10:15.176066+00:00"
-  },
   "i-am-godfather-but-dont-meddle": {
    "telegram": "2026-11-10T08:10:11.633448+00:00",
    "newsletter": "2026-11-10T08:10:15.176072+00:00"
@@ -1950,20 +1942,15 @@
   },
   "catherine-pollard-named-first-un-caretaker": {
    "telegram": "2026-12-23T01:37:17.743020+00:00"
+  },
+  "enugu-air-generates-n57bn-revenue-nine": {
+   "telegram": "2026-12-23T23:51:57.196947+00:00"
+  },
+  "nigerian-cinema-awards-set-2027-debut": {
+   "telegram": "2026-12-23T23:52:02.683244+00:00"
   }
  },
- "approved_share": {
-  "enugu-air-generates-n57bn-revenue-nine": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerian-cinema-awards-set-2027-debut": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "enugu-air-generates-n57bn-revenue-nine": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerian-cinema-awards-set-2027-debut": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "ngx-investors-suffer-n683bn-weekly-loss",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "osas-ighodaro-announced-host-love-island",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "victor-osimhen-still-leads-galatasaray-goals",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "enugu-air-generates-n57bn-revenue-nine",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nigerian-cinema-awards-set-2027-debut",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-24T00:50:50.064133+01:00"
+ "updated": "2026-12-23T23:52:05.686447+00:00"
 }
