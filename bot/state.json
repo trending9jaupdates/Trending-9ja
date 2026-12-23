@@ -1376,14 +1376,6 @@
   "telegram"
  ],
  "shared": {
-  "wimafrica-advocates-financial-access-women-leaders": {
-   "telegram": "2026-11-10T08:09:51.624082+00:00",
-   "newsletter": "2026-11-10T08:10:15.176006+00:00"
-  },
-  "canada-makes-rural-immigration-pathway-permanent": {
-   "telegram": "2026-11-10T08:09:56.221493+00:00",
-   "newsletter": "2026-11-10T08:10:15.176049+00:00"
-  },
   "man-utd-consider-sacking-michael-carrick": {
    "telegram": "2026-11-10T08:10:01.893244+00:00",
    "newsletter": "2026-11-10T08:10:15.176059+00:00"
@@ -1980,20 +1972,15 @@
   },
   "anambra-assembly-passes-n9103bn-2027-budget": {
    "telegram": "2026-12-22T23:57:53.174167+00:00"
+  },
+  "police-deploy-officers-across-14-zamfara": {
+   "telegram": "2026-12-23T01:37:13.351820+00:00"
+  },
+  "catherine-pollard-named-first-un-caretaker": {
+   "telegram": "2026-12-23T01:37:17.743020+00:00"
   }
  },
- "approved_share": {
-  "police-deploy-officers-across-14-zamfara": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "catherine-pollard-named-first-un-caretaker": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

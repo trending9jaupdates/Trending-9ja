@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "police-deploy-officers-across-14-zamfara": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "catherine-pollard-named-first-un-caretaker": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "lagos-warns-petrol-stations-pump-manipulation",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "arsenal-eye-january-move-rb-leipzig",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "ngx-investors-suffer-n683bn-weekly-loss",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "police-deploy-officers-across-14-zamfara",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "catherine-pollard-named-first-un-caretaker",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-23T02:36:05.943768+01:00"
+ "updated": "2026-12-23T01:37:20.746444+00:00"
 }

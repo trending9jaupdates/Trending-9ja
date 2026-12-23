@@ -1,47 +1,5 @@
 [
  {
-  "id": "soludo-urges-massive-votes-tinubu-2027",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-18T22:53:03.175360+00:00"
- },
- {
-  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T05:32:29.618635+00:00"
- },
- {
-  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T05:32:32.618815+00:00"
- },
- {
-  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T05:32:32.618883+00:00"
- },
- {
-  "id": "roberto-martinez-poised-become-usa-head",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T05:32:35.066701+00:00"
- },
- {
-  "id": "roberto-martinez-poised-become-usa-head",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T05:32:38.066859+00:00"
- },
- {
   "id": "roberto-martinez-poised-become-usa-head",
   "target": "instagram",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-22T23:57:56.174438+00:00"
+ },
+ {
+  "id": "police-deploy-officers-across-14-zamfara",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-23T01:37:13.351839+00:00"
+ },
+ {
+  "id": "police-deploy-officers-across-14-zamfara",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T01:37:16.351991+00:00"
+ },
+ {
+  "id": "police-deploy-officers-across-14-zamfara",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T01:37:16.352048+00:00"
+ },
+ {
+  "id": "catherine-pollard-named-first-un-caretaker",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-23T01:37:17.743035+00:00"
+ },
+ {
+  "id": "catherine-pollard-named-first-un-caretaker",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T01:37:20.743181+00:00"
+ },
+ {
+  "id": "catherine-pollard-named-first-un-caretaker",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-23T01:37:20.743243+00:00"
  }
 ]
