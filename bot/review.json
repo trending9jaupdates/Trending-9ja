@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "police-deploy-officers-across-14-zamfara": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "catherine-pollard-named-first-un-caretaker": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T23:57:56.176859+00:00"
+ "updated": "2026-12-23T02:36:05.943768+01:00"
 }

@@ -436,7 +436,15 @@
   "https://punchng.com/one-killed-as-suspected-cultists-clash-during-lagos-carnival/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
   "https://punchng.com/nigeria-safrica-trade-grows-by-nearly-n1tn-despite-diplomatic-rows/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
   "https://punchng.com/nigerias-money-supply-rises-to-n152-17tn/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
-  "https://www.vanguardngr.com/2026/12/anambra-assembly-passes-n910-3bn-2027-budget-approves-n200bn-loan/": "2026-12-23"
+  "https://www.vanguardngr.com/2026/12/anambra-assembly-passes-n910-3bn-2027-budget-approves-n200bn-loan/": "2026-12-23",
+  "https://punchng.com/police-arrest-two-over-sale-of-banned-fireworks-in-bauchi-2/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
+  "https://punchng.com/borno-can-laments-black-christmas-over-abducted-residents/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
+  "https://punchng.com/fg-unveils-new-growth-plan/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
+  "https://punchng.com/yuletide-lagos-lawmaker-offers-food-discount-relief/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
+  "https://punchng.com/plwds-make-case-for-full-participation-in-elections/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-23",
+  "https://www.vanguardngr.com/2026/12/christmas-police-intensify-patrol-across-14-zamfara-lgs/": "2026-12-23",
+  "https://dailypost.ng/2026/12/22/catherine-pollard-named-first-un-caretaker-secretary-general-in-65-years/": "2026-12-23",
+  "https://www.premiumtimesng.com/promoted/934293-first-lady-commends-uba-sani-for-sustaining-christmas-carol.html": "2026-12-23"
  },
  "published": [
   {
@@ -922,10 +930,27 @@
    "ts": "2026-12-23T00:56:44.062364+01:00",
    "ng": true,
    "src_title": "Anambra Assembly passes N910.3bn 2027 Budget, approves N200bn loan"
+  },
+  {
+   "id": "police-deploy-officers-across-14-zamfara",
+   "date": "2026-12-23",
+   "title": "Police Deploy Officers Across 14 Zamfara LGAs For Festive Security",
+   "category": "Politics",
+   "ts": "2026-12-23T02:32:45.672444+01:00",
+   "ng": true,
+   "src_title": "Christmas: Police intensify patrol across 14 Zamfara LGs"
+  },
+  {
+   "id": "catherine-pollard-named-first-un-caretaker",
+   "date": "2026-12-23",
+   "title": "Catherine Pollard Named First UN Caretaker Secretary-General in 65 Years",
+   "category": "Politics",
+   "ts": "2026-12-23T02:35:14.464758+01:00",
+   "ng": true,
+   "src_title": "Catherine Pollard named first UN caretaker secretary-general in 65 years"
   }
  ],
  "retries": {
-  "https://www.vanguardngr.com/2026/11/traders-attack-edo-consumer-protection-committee-members-over-fake-products/": 1,
   "https://punchng.com/njc-suspends-three-judges-disciplines-six-others/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/davido-had-no-role-in-naira-marley-vdm-mohbad-saga-aide/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/emergency-delays-doctors-reject-bill-proposing-6-month-jail-term/": 1,
@@ -1124,7 +1149,8 @@
   "https://www.legit.ng/politics/1747768-oyeyemi-ayoola-governor-sanwo-olu-appoints-lagos-ssg-names-officials/": 1,
   "https://punchng.com/ok-movement-founder-ndc-camp-clash-over-leadership/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/12/21/us-bars-several-china-linked-individuals-in-four-countries/": 1,
-  "https://punchng.com/i-still-have-22-bullet-pellets-in-my-leg-2baba/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/i-still-have-22-bullet-pellets-in-my-leg-2baba/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://punchng.com/plateau-attacks-ncentral-commission-plans-reconstruction-idps-return/?utm_source=rss.punchng.com&utm_medium=web": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1210,6 +1236,7 @@
   "ae5d2cb6e7fd945f48aaf9db53d4bf72",
   "b13b0617232db9c50fa7d7cb38e75046",
   "b1d3e3448666af4733db8b8cdbf305a2",
+  "b4fcc27a8bc563faefdf0049466cdff5",
   "b8c1e452f77e352e680a15617374d0f8",
   "ba3d58e9920e28d46e1c3bc83abb53c1",
   "bb8f775b915b33b6a75b758db976c2cd",
@@ -1955,7 +1982,18 @@
    "telegram": "2026-12-22T23:57:53.174167+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "police-deploy-officers-across-14-zamfara": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "catherine-pollard-named-first-un-caretaker": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2093,7 +2131,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-23": 2
+  "2026-12-23": 4
  },
  "newsletter_sent_on": "2026-12-22"
 }
