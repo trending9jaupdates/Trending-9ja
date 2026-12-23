@@ -1,33 +1,5 @@
 [
  {
-  "id": "roberto-martinez-poised-become-usa-head",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T05:32:38.066920+00:00"
- },
- {
-  "id": "firstbank-sme-discovery-fair-hold-lagos",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T05:32:40.659734+00:00"
- },
- {
-  "id": "firstbank-sme-discovery-fair-hold-lagos",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T05:32:43.659870+00:00"
- },
- {
-  "id": "firstbank-sme-discovery-fair-hold-lagos",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T05:32:43.659938+00:00"
- },
- {
   "id": "us-demands-5year-social-media-history",
   "target": "telegram",
   "ok": true,
@@ -558,5 +530,33 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-23T01:37:20.743243+00:00"
+ },
+ {
+  "id": "catherine-pollard-named-first-un-caretaker",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-23T19:10:09.083052+00:00"
+ },
+ {
+  "id": "police-deploy-officers-across-14-zamfara",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-23T19:10:09.083100+00:00"
+ },
+ {
+  "id": "anambra-assembly-passes-n9103bn-2027-budget",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-23T19:10:09.083108+00:00"
+ },
+ {
+  "id": "transcorp-power-wins-2026-international-safety",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-23T19:10:09.083115+00:00"
  }
 ]
