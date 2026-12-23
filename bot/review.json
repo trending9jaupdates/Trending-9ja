@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "enugu-air-generates-n57bn-revenue-nine": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigerian-cinema-awards-set-2027-debut": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T19:10:09.085297+00:00"
+ "updated": "2026-12-24T00:50:50.064133+01:00"
 }
