@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "yuletide-police-step-up-patrols-across": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-opposition-leaders-will-never-choose": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T19:04:47.277985+00:00"
+ "updated": "2026-12-25T00:35:04.859861+01:00"
 }
