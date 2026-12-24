@@ -1,47 +1,5 @@
 [
  {
-  "id": "galadima-predicts-obikwankwaso-victory-2027-presidential",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-19T19:13:52.708309+00:00"
- },
- {
-  "id": "set-boundaries-social-media-anambra-first",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T22:12:05.844947+00:00"
- },
- {
-  "id": "set-boundaries-social-media-anambra-first",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T22:12:08.845094+00:00"
- },
- {
-  "id": "set-boundaries-social-media-anambra-first",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T22:12:08.845170+00:00"
- },
- {
-  "id": "cuba-warns-invaders-hell-earth-donald",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T22:12:10.089988+00:00"
- },
- {
-  "id": "cuba-warns-invaders-hell-earth-donald",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T22:12:13.090145+00:00"
- },
- {
   "id": "cuba-warns-invaders-hell-earth-donald",
   "target": "instagram",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-23T23:52:05.683468+00:00"
+ },
+ {
+  "id": "2027-yayi-urges-nigerians-pray-peaceful",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-24T10:47:37.359203+00:00"
+ },
+ {
+  "id": "2027-yayi-urges-nigerians-pray-peaceful",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T10:47:40.359391+00:00"
+ },
+ {
+  "id": "2027-yayi-urges-nigerians-pray-peaceful",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T10:47:40.359458+00:00"
+ },
+ {
+  "id": "ebonyi-governor-nwifuru-gives-126-suvs",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-24T10:47:41.772194+00:00"
+ },
+ {
+  "id": "ebonyi-governor-nwifuru-gives-126-suvs",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T10:47:44.772346+00:00"
+ },
+ {
+  "id": "ebonyi-governor-nwifuru-gives-126-suvs",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T10:47:44.772428+00:00"
  }
 ]

@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-yayi-urges-nigerians-pray-peaceful": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "ebonyi-governor-nwifuru-gives-126-suvs": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "victor-osimhen-still-leads-galatasaray-goals",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nuc-denies-directing-universities-observe-sevenweek",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "nigerian-army-reshuffles-senior-officers-boost",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-yayi-urges-nigerians-pray-peaceful",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "ebonyi-governor-nwifuru-gives-126-suvs",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-24T11:46:23.948189+01:00"
+ "updated": "2026-12-24T10:47:44.775582+00:00"
 }
