@@ -442,7 +442,15 @@
   "https://www.premiumtimesng.com/opinion/934485-the-aid-sector-needs-a-different-kind-of-leadership-by-wale-osofisan.html": "2026-12-24",
   "https://www.legit.ng/world/1748398-new-zealand-block-2-routes-foreigners-permanent-residency/": "2026-12-24",
   "https://www.bellanaija.com/2026/12/the-nigerian-cinema-awards/": "2026-12-24",
-  "https://techcabal.com/2026/12/23/detty-december-following-the-money-behind-africas-festive-boom/": "2026-12-24"
+  "https://techcabal.com/2026/12/23/detty-december-following-the-money-behind-africas-festive-boom/": "2026-12-24",
+  "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": "2026-12-24",
+  "https://punchng.com/tinubu-confers-national-honours-on-flamingos-approves-immediate-rewards/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/18-eagles-stars-eye-silverware-across-europe/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/pdp-claims-rising-political-violence-in-kwara/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/campaign-attacks-ndc-plans-january-protest-at-police-inec-hqtrs/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/amaechi-alleges-gunfire-at-rivers-campaign-visit/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://www.premiumtimesng.com/opinion/934478-olukorede-yishau-spotlighting-wedlock-in-the-black-market-by-adeola-akinremi.html": "2026-12-24",
+  "https://www.legit.ng/politics/1748377-adc-takes-fresh-action-appeal-court-ruling-major-statement-atiku/": "2026-12-24"
  },
  "published": [
   {
@@ -922,8 +930,6 @@
   }
  ],
  "retries": {
-  "https://dailypost.ng/2026/11/06/us-offers-50-million-for-info-on-tren-de-aragua-leaders/": 1,
-  "https://www.legit.ng/entertainment/celebrities/1739881-pastor-ibiyeomies-120k-capacity-church-interior-viral-massive/": 1,
   "https://www.vanguardngr.com/2026/11/nine-parties-back-adc-after-david-marks-leadership-sack/": 1,
   "https://dailypost.ng/2026/11/06/2027-amaechi-reveals-tinubus-policies-atikull-inherit-if-elected-president/": 1,
   "https://punchng.com/peter-obi-has-squandered-his-goodwill-shettima/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -1120,8 +1126,10 @@
   "https://punchng.com/i-still-have-22-bullet-pellets-in-my-leg-2baba/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/plateau-attacks-ncentral-commission-plans-reconstruction-idps-return/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/12/2027-benue-pdp-raises-concern-over-inecs-proposed-relocation-of-idp-polling-units/": 1,
-  "https://dailypost.ng/2026/12/23/save-our-homes-enugu-widow-tenants-drag-traditional-ruler-to-gov-mbah-police/": 1,
-  "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/": 1
+  "https://dailypost.ng/2026/12/23/save-our-homes-enugu-widow-tenants-drag-traditional-ruler-to-gov-mbah-police/": 2,
+  "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/": 2,
+  "https://punchng.com/us-alert-states-tighten-christmas-security/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://www.vanguardngr.com/2026/12/cybercrime-law-tales-of-violations-overshadow-2026-human-rights-day/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
