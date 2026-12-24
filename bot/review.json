@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "fubara-urges-new-naf-commander-rivers": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-will-bring-prosperity-harvest-nigerians": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T10:47:44.775582+00:00"
+ "updated": "2026-12-24T20:03:10.760028+01:00"
 }

@@ -461,7 +461,18 @@
   "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss": "2026-12-24",
   "https://punchng.com/yuletide-police-ban-fireworks-intensify-security-in-abia/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
   "https://www.vanguardngr.com/2026/12/ebonyi-nwifuru-gifts-126-suvs-185-transformers-to-traditional-rulers-communities/": "2026-12-24",
-  "https://dailypost.ng/2026/12/24/yuletide-osun-nscdc-deploys-1610-personnel-for-festivities/": "2026-12-24"
+  "https://dailypost.ng/2026/12/24/yuletide-osun-nscdc-deploys-1610-personnel-for-festivities/": "2026-12-24",
+  "https://punchng.com/fubara-urges-new-naf-commander-to-uphold-professionalism/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/tinubu-more-christian-than-some-christians-first-lady/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/ronaldo-van-dijk-nine-other-footballers-who-could-become-free-agents-in-2027/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/christmas-apc-makinde-campaign-differ-over-hardship-tinubus-reforms/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://www.channelstv.com/2026/12/24/manchester-united-need-warriors-in-transfer-window-says-pochettino/": "2026-12-24",
+  "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": "2026-12-24",
+  "https://punchng.com/video-man-refuses-to-give-ex-manager-lift-recalls-alleged-workplace-maltreatment/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/keyamo-slams-atiku-on-airfare-criticism-defends-tinubu/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://www.vanguardngr.com/2026/12/2027-nigerians-to-enjoy-prosperity-reap-tinubus-reforms-first-lady/": "2026-12-24",
+  "https://www.premiumtimesng.com/news/top-news/934600-niger-command-deploys-6000-police-officers-for-christmas-new-year-celebrations.html": "2026-12-24",
+  "https://www.legit.ng/politics/1748577-just-nafiu-bala-major-extension-defeating-david-mark-led-adc-leadership-court/": "2026-12-24"
  },
  "published": [
   {
@@ -956,11 +967,27 @@
    "ts": "2026-12-24T11:44:16.305940+01:00",
    "ng": true,
    "src_title": "Ebonyi: Nwifuru gifts 126 SUVs, 185 transformers to traditional rulers, communities"
+  },
+  {
+   "id": "fubara-urges-new-naf-commander-rivers",
+   "date": "2026-12-24",
+   "title": "Fubara Urges New NAF Commander In Rivers To Maintain Professionalism",
+   "category": "Politics",
+   "ts": "2026-12-24T19:55:24.471516+01:00",
+   "ng": true,
+   "src_title": "Fubara urges new NAF commander to uphold professionalism"
+  },
+  {
+   "id": "2027-will-bring-prosperity-harvest-nigerians",
+   "date": "2026-12-24",
+   "title": "2027 Will Bring Prosperity and Harvest for Nigerians, Oluremi Tinubu Declares",
+   "category": "Politics",
+   "ts": "2026-12-24T19:57:22.638963+01:00",
+   "ng": true,
+   "src_title": "2027: Nigerians to enjoy prosperity, reap Tinubu’s reforms – First lady"
   }
  ],
  "retries": {
-  "https://www.vanguardngr.com/2026/11/nine-parties-back-adc-after-david-marks-leadership-sack/": 1,
-  "https://dailypost.ng/2026/11/06/2027-amaechi-reveals-tinubus-policies-atikull-inherit-if-elected-president/": 1,
   "https://punchng.com/peter-obi-has-squandered-his-goodwill-shettima/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/world-bank-imf-recognise-tinubus-economic-reforms-1tn-economy-target-achievable-yilwatda/": 1,
   "https://www.vanguardngr.com/2026/11/us-reports-highest-number-of-measles-cases-in-35-years-2/": 1,
@@ -1158,7 +1185,9 @@
   "https://dailypost.ng/2026/12/23/save-our-homes-enugu-widow-tenants-drag-traditional-ruler-to-gov-mbah-police/": 2,
   "https://www.channelstv.com/2026/12/23/adc-crisis-apc-campaign-council-blames-atiku-mark-for-partys-predicament/": 2,
   "https://punchng.com/us-alert-states-tighten-christmas-security/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://www.vanguardngr.com/2026/12/cybercrime-law-tales-of-violations-overshadow-2026-human-rights-day/": 1
+  "https://www.vanguardngr.com/2026/12/cybercrime-law-tales-of-violations-overshadow-2026-human-rights-day/": 1,
+  "https://dailypost.ng/2026/12/24/court-adjourns-lawan-triumphs-alleged-blasphemy-case-to-january-28/": 1,
+  "https://www.channelstv.com/2026/12/24/igp-directs-force-cid-to-probe-rivers-political-violence-warns-politicians-ahead-of-2027/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1173,6 +1202,7 @@
   "174c28bade3726833928ffdc79b66718",
   "1f448382222245d8d29bd8c06fc9080b",
   "20284be241a5326b12cadd7e1be12d42",
+  "26a5390174673066bb10204ae1232c4b",
   "26ce0dbf11036ea76648fe7eb413500c",
   "2748fb2e9aff4432091b0d35c02cdb14",
   "28b428edf4323d00378fc814a8a08fb9",
@@ -1986,7 +2016,18 @@
    "telegram": "2026-12-24T10:47:41.772178+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "fubara-urges-new-naf-commander-rivers": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "2027-will-bring-prosperity-harvest-nigerians": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2124,7 +2165,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-24": 4
+  "2026-12-24": 6
  },
  "newsletter_sent_on": "2026-12-23"
 }
