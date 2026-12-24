@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "yuletide-police-step-up-patrols-across": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-opposition-leaders-will-never-choose": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "uzodimma-proposes-132-trillion-imo-2027",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "hon-anu-yussuf-engages-all-21",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "transcorp-power-wins-2026-international-safety",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "yuletide-police-step-up-patrols-across",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "2027-opposition-leaders-will-never-choose",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-25T00:35:04.859861+01:00"
+ "updated": "2026-12-24T23:36:20.927682+00:00"
 }

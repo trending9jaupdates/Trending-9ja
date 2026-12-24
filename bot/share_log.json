@@ -1,47 +1,5 @@
 [
  {
-  "id": "gakpo-scores-brace-liverpool-edge-tottenham",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T05:24:59.406162+00:00"
- },
- {
-  "id": "lagos-warns-petrol-stations-pump-manipulation",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T12:43:58.006383+00:00"
- },
- {
-  "id": "lagos-warns-petrol-stations-pump-manipulation",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T12:44:01.006506+00:00"
- },
- {
-  "id": "lagos-warns-petrol-stations-pump-manipulation",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T12:44:01.006577+00:00"
- },
- {
-  "id": "lagos-warns-petrol-stations-pump-manipulation",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-20T19:24:49.075919+00:00"
- },
- {
-  "id": "gakpo-scores-brace-liverpool-edge-tottenham",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-20T19:24:49.075968+00:00"
- },
- {
   "id": "uba-launches-inaugural-uba-locale-lifestyle",
   "target": "newsletter",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": true,
   "message": "in today's email (sends 21:00)",
   "at": "2026-12-24T19:04:47.274969+00:00"
+ },
+ {
+  "id": "yuletide-police-step-up-patrols-across",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-24T23:36:12.261312+00:00"
+ },
+ {
+  "id": "yuletide-police-step-up-patrols-across",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T23:36:15.261442+00:00"
+ },
+ {
+  "id": "yuletide-police-step-up-patrols-across",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T23:36:15.261503+00:00"
+ },
+ {
+  "id": "2027-opposition-leaders-will-never-choose",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-24T23:36:17.923916+00:00"
+ },
+ {
+  "id": "2027-opposition-leaders-will-never-choose",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T23:36:20.924066+00:00"
+ },
+ {
+  "id": "2027-opposition-leaders-will-never-choose",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T23:36:20.924126+00:00"
  }
 ]
