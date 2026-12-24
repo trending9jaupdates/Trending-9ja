@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-yayi-urges-nigerians-pray-peaceful": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ebonyi-governor-nwifuru-gives-126-suvs": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T01:41:41.848693+00:00"
+ "updated": "2026-12-24T11:46:23.948189+01:00"
 }

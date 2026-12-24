@@ -450,7 +450,18 @@
   "https://punchng.com/campaign-attacks-ndc-plans-january-protest-at-police-inec-hqtrs/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
   "https://punchng.com/amaechi-alleges-gunfire-at-rivers-campaign-visit/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
   "https://www.premiumtimesng.com/opinion/934478-olukorede-yishau-spotlighting-wedlock-in-the-black-market-by-adeola-akinremi.html": "2026-12-24",
-  "https://www.legit.ng/politics/1748377-adc-takes-fresh-action-appeal-court-ruling-major-statement-atiku/": "2026-12-24"
+  "https://www.legit.ng/politics/1748377-adc-takes-fresh-action-appeal-court-ruling-major-statement-atiku/": "2026-12-24",
+  "https://punchng.com/2027-yayi-urges-nigerians-to-pray-for-peaceful-credible-polls/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss": "2026-12-24",
+  "https://dailypost.ng/2026/12/24/nwfl-danjuma-laments-nasarawa-amazons-loss-to-delta-queens/": "2026-12-24",
+  "https://punchng.com/yuletide-imasuagbon-donates-143-rice-bags-other-items-to-edo-idps/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/concert-delays-lawyer-demands-70-refund-from-future-fest/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/nnpc-indorama-sign-1-65bn-methanol-plant-deal-in-rivers/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://punchng.com/sowore-recalls-dss-detention-vows-to-sustain-activism/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss": "2026-12-24",
+  "https://punchng.com/yuletide-police-ban-fireworks-intensify-security-in-abia/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-24",
+  "https://www.vanguardngr.com/2026/12/ebonyi-nwifuru-gifts-126-suvs-185-transformers-to-traditional-rulers-communities/": "2026-12-24",
+  "https://dailypost.ng/2026/12/24/yuletide-osun-nscdc-deploys-1610-personnel-for-festivities/": "2026-12-24"
  },
  "published": [
   {
@@ -927,6 +938,24 @@
    "ts": "2026-12-24T00:50:02.110713+01:00",
    "ng": true,
    "src_title": "Nigerian Cinema Awards Set to Launch in 2027"
+  },
+  {
+   "id": "2027-yayi-urges-nigerians-pray-peaceful",
+   "date": "2026-12-24",
+   "title": "2027: Yayi Urges Nigerians To Pray For Peaceful Polls At Christmas",
+   "category": "Politics",
+   "ts": "2026-12-24T11:42:15.445974+01:00",
+   "ng": true,
+   "src_title": "2027: Yayi urges Nigerians to pray for peaceful, credible polls"
+  },
+  {
+   "id": "ebonyi-governor-nwifuru-gives-126-suvs",
+   "date": "2026-12-24",
+   "title": "Ebonyi Governor Nwifuru Gives 126 SUVs To Traditional Rulers, 185 Transformers To Towns",
+   "category": "Politics",
+   "ts": "2026-12-24T11:44:16.305940+01:00",
+   "ng": true,
+   "src_title": "Ebonyi: Nwifuru gifts 126 SUVs, 185 transformers to traditional rulers, communities"
   }
  ],
  "retries": {
@@ -1958,7 +1987,18 @@
    "telegram": "2026-12-23T23:52:02.683244+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "2027-yayi-urges-nigerians-pray-peaceful": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "ebonyi-governor-nwifuru-gives-126-suvs": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2096,7 +2136,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-24": 2
+  "2026-12-24": 4
  },
  "newsletter_sent_on": "2026-12-23"
 }
