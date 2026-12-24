@@ -1,89 +1,5 @@
 [
  {
-  "id": "cuba-warns-invaders-hell-earth-donald",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T22:12:13.090216+00:00"
- },
- {
-  "id": "nigeria-defied-global-doubts-host-public",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-19T22:12:15.156691+00:00"
- },
- {
-  "id": "nigeria-defied-global-doubts-host-public",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T22:12:18.156838+00:00"
- },
- {
-  "id": "nigeria-defied-global-doubts-host-public",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-19T22:12:18.156914+00:00"
- },
- {
-  "id": "raphinha-scores-twice-10man-barcelona-cruise",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T00:04:26.743678+00:00"
- },
- {
-  "id": "raphinha-scores-twice-10man-barcelona-cruise",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T00:04:29.743937+00:00"
- },
- {
-  "id": "raphinha-scores-twice-10man-barcelona-cruise",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T00:04:29.744084+00:00"
- },
- {
-  "id": "uba-launches-inaugural-uba-locale-lifestyle",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T00:04:31.345980+00:00"
- },
- {
-  "id": "uba-launches-inaugural-uba-locale-lifestyle",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T00:04:34.346104+00:00"
- },
- {
-  "id": "uba-launches-inaugural-uba-locale-lifestyle",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T00:04:34.346174+00:00"
- },
- {
-  "id": "gakpo-scores-brace-liverpool-edge-tottenham",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T05:24:56.405985+00:00"
- },
- {
-  "id": "gakpo-scores-brace-liverpool-edge-tottenham",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T05:24:59.406110+00:00"
- },
- {
   "id": "gakpo-scores-brace-liverpool-edge-tottenham",
   "target": "instagram",
   "ok": false,
@@ -558,5 +474,89 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-24T10:47:44.772428+00:00"
+ },
+ {
+  "id": "fubara-urges-new-naf-commander-rivers",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-24T19:04:39.388642+00:00"
+ },
+ {
+  "id": "fubara-urges-new-naf-commander-rivers",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T19:04:42.388818+00:00"
+ },
+ {
+  "id": "fubara-urges-new-naf-commander-rivers",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T19:04:42.388899+00:00"
+ },
+ {
+  "id": "2027-will-bring-prosperity-harvest-nigerians",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-24T19:04:43.819821+00:00"
+ },
+ {
+  "id": "2027-will-bring-prosperity-harvest-nigerians",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T19:04:46.820013+00:00"
+ },
+ {
+  "id": "2027-will-bring-prosperity-harvest-nigerians",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-24T19:04:46.820120+00:00"
+ },
+ {
+  "id": "2027-will-bring-prosperity-harvest-nigerians",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-24T19:04:47.274886+00:00"
+ },
+ {
+  "id": "fubara-urges-new-naf-commander-rivers",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-24T19:04:47.274939+00:00"
+ },
+ {
+  "id": "ebonyi-governor-nwifuru-gives-126-suvs",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-24T19:04:47.274949+00:00"
+ },
+ {
+  "id": "2027-yayi-urges-nigerians-pray-peaceful",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-24T19:04:47.274956+00:00"
+ },
+ {
+  "id": "nigerian-cinema-awards-set-2027-debut",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-24T19:04:47.274962+00:00"
+ },
+ {
+  "id": "enugu-air-generates-n57bn-revenue-nine",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 21:00)",
+  "at": "2026-12-24T19:04:47.274969+00:00"
  }
 ]

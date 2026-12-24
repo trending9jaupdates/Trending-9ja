@@ -1415,12 +1415,6 @@
   "telegram"
  ],
  "shared": {
-  "cbn-automates-subnational-fiscal-data-collection": {
-   "telegram": "2026-11-10T10:46:18.164078+00:00"
-  },
-  "fg-launches-52500-minimum-monthly-pension": {
-   "telegram": "2026-11-10T22:31:12.428861+00:00"
-  },
   "fg-plans-major-agricultural-reforms-lower": {
    "telegram": "2026-11-12T01:49:29.368383+00:00"
   },
@@ -2014,20 +2008,15 @@
   },
   "ebonyi-governor-nwifuru-gives-126-suvs": {
    "telegram": "2026-12-24T10:47:41.772178+00:00"
+  },
+  "fubara-urges-new-naf-commander-rivers": {
+   "telegram": "2026-12-24T19:04:39.388616+00:00"
+  },
+  "2027-will-bring-prosperity-harvest-nigerians": {
+   "telegram": "2026-12-24T19:04:43.819802+00:00"
   }
  },
- "approved_share": {
-  "fubara-urges-new-naf-commander-rivers": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-will-bring-prosperity-harvest-nigerians": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2167,5 +2156,5 @@
  "auto_count": {
   "2026-12-24": 6
  },
- "newsletter_sent_on": "2026-12-23"
+ "newsletter_sent_on": "2026-12-24"
 }

@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "fubara-urges-new-naf-commander-rivers": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "2027-will-bring-prosperity-harvest-nigerians": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "nigerian-army-reshuffles-senior-officers-boost",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "neiti-threatens-expose-agencies-blocking-transparency",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "uzodimma-proposes-132-trillion-imo-2027",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "fubara-urges-new-naf-commander-rivers",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "2027-will-bring-prosperity-harvest-nigerians",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-24T20:03:10.760028+01:00"
+ "updated": "2026-12-24T19:04:47.277985+00:00"
 }
