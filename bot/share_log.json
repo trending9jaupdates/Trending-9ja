@@ -1,26 +1,5 @@
 [
  {
-  "id": "uba-launches-inaugural-uba-locale-lifestyle",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-20T19:24:49.075979+00:00"
- },
- {
-  "id": "raphinha-scores-twice-10man-barcelona-cruise",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-20T19:24:49.075986+00:00"
- },
- {
-  "id": "arsenal-eye-january-move-rb-leipzig",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T22:25:16.032284+00:00"
- },
- {
   "id": "arsenal-eye-january-move-rb-leipzig",
   "target": "facebook",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-24T23:36:20.924126+00:00"
+ },
+ {
+  "id": "bpsr-urges-nigerian-mdas-improve-online",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-25T01:35:53.741564+00:00"
+ },
+ {
+  "id": "bpsr-urges-nigerian-mdas-improve-online",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-25T01:35:56.741713+00:00"
+ },
+ {
+  "id": "bpsr-urges-nigerian-mdas-improve-online",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-25T01:35:56.741776+00:00"
  }
 ]

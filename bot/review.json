@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "bpsr-urges-nigerian-mdas-improve-online": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "transcorp-power-wins-2026-international-safety",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "anambra-assembly-passes-n9103bn-2027-budget",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "bpsr-urges-nigerian-mdas-improve-online",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-25T02:34:46.484751+01:00"
+ "updated": "2026-12-25T01:35:56.744566+00:00"
 }
