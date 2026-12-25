@@ -1,47 +1,5 @@
 [
  {
-  "id": "arsenal-eye-january-move-rb-leipzig",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T22:25:19.032412+00:00"
- },
- {
-  "id": "arsenal-eye-january-move-rb-leipzig",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T22:25:19.032478+00:00"
- },
- {
-  "id": "ngx-investors-suffer-n683bn-weekly-loss",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T22:25:20.821272+00:00"
- },
- {
-  "id": "ngx-investors-suffer-n683bn-weekly-loss",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T22:25:23.821435+00:00"
- },
- {
-  "id": "ngx-investors-suffer-n683bn-weekly-loss",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T22:25:23.821515+00:00"
- },
- {
-  "id": "osas-ighodaro-announced-host-love-island",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-20T22:25:25.034671+00:00"
- },
- {
   "id": "osas-ighodaro-announced-host-love-island",
   "target": "facebook",
   "ok": false,
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-25T01:35:56.741776+00:00"
+ },
+ {
+  "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-25T10:55:12.294678+00:00"
+ },
+ {
+  "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-25T10:55:15.294842+00:00"
+ },
+ {
+  "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-25T10:55:15.294902+00:00"
+ },
+ {
+  "id": "sowore-decries-christmas-travel-chaos-cites",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-25T10:55:16.912888+00:00"
+ },
+ {
+  "id": "sowore-decries-christmas-travel-chaos-cites",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-25T10:55:19.913039+00:00"
+ },
+ {
+  "id": "sowore-decries-christmas-travel-chaos-cites",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-25T10:55:19.913096+00:00"
  }
 ]

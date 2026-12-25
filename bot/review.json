@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "cleric-akinadewo-urges-nigerian-leaders-prioritise": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "sowore-decries-christmas-travel-chaos-cites": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "anambra-assembly-passes-n9103bn-2027-budget",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "police-deploy-officers-across-14-zamfara",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "catherine-pollard-named-first-un-caretaker",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "sowore-decries-christmas-travel-chaos-cites",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-25T11:54:02.647822+01:00"
+ "updated": "2026-12-25T10:55:19.916500+00:00"
 }
