@@ -459,7 +459,17 @@
   "https://punchng.com/fasoranti-osoba-feature-in-book-on-tinubus-leadership/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
   "https://www.vanguardngr.com/2026/12/christmas-nwifuru-urges-ebonyi-residents-to-promote-unity-tolerance/": "2026-12-25",
   "https://www.premiumtimesng.com/news/more-news/934630-christmas-wike-deploys-security-agencies-across-fct-area-councils.html": "2026-12-25",
-  "https://www.channelstv.com/2026/12/24/nigerian-navy-deploys-nns-kada-to-sierra-leone-for-ecowas-logistics-mission/": "2026-12-25"
+  "https://www.channelstv.com/2026/12/24/nigerian-navy-deploys-nns-kada-to-sierra-leone-for-ecowas-logistics-mission/": "2026-12-25",
+  "https://punchng.com/christmas-cleric-urges-leaders-to-improve-nigerians-welfare/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
+  "https://punchng.com/detty-december-lagos-streets-too-dirty-says-rhodes-vivour/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
+  "https://punchng.com/enugu-gov-bishop-urge-unity-love-compassion-at-christmas/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
+  "https://dailypost.ng/2026/12/25/epl-aluko-set-to-make-history-as-first-nigerian-to-manage-in-english-top-flight/": "2026-12-25",
+  "https://punchng.com/photos-christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
+  "https://www.premiumtimesng.com/regional/nnorth-east/934690-apc-postpones-north-east-town-hall-mobilisation-rally-for-tinubu.html": "2026-12-25",
+  "https://punchng.com/yuletide-mtn-promises-better-connectivity-more-innovation/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
+  "https://punchng.com/photos-train-crushes-brt-bus-in-lagos-on-christmas-morning/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-25",
+  "https://www.vanguardngr.com/2026/12/chaotic-christmas-sowore-decries-bad-roads-overcrowded-airports/": "2026-12-25",
+  "https://dailypost.ng/2026/12/25/tinubu-campaign-vehicle-involved-in-fatal-road-crash-in-akwa-ibom-video/": "2026-12-25"
  },
  "published": [
   {
@@ -954,6 +964,24 @@
    "ts": "2026-12-25T02:28:48.872105+01:00",
    "ng": true,
    "src_title": "BPSR urges govt institutions to improve online service delivery"
+  },
+  {
+   "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
+   "date": "2026-12-25",
+   "title": "Cleric Akinadewo Urges Nigerian Leaders to Prioritise Welfare in Christmas Message",
+   "category": "Politics",
+   "ts": "2026-12-25T11:47:04.922200+01:00",
+   "ng": true,
+   "src_title": "Christmas: Cleric urges leaders to improve Nigerians’ welfare"
+  },
+  {
+   "id": "sowore-decries-christmas-travel-chaos-cites",
+   "date": "2026-12-25",
+   "title": "Sowore Decries Christmas Travel Chaos, Cites Bad Roads And High Airfares",
+   "category": "Politics",
+   "ts": "2026-12-25T11:49:50.044391+01:00",
+   "ng": true,
+   "src_title": "‘Chaotic Christmas’ – Sowore decries bad roads, overcrowded airports"
   }
  ],
  "retries": {
@@ -1199,6 +1227,7 @@
   "59ebfbe4c95e6f83ff6b33fc601defcf",
   "5f1537956f2648d675fa9444bf26725e",
   "5f3ef04b76f5f3f933b603a1e11ba42b",
+  "602526118c2a2b2c5f23a647797289db",
   "631fe6a90bfca4e8886eda08173fd8d7",
   "64c69a7f76615abfc9af19d96bc72f36",
   "6735eb353bd30ea5c0f93d3a3931b2ef",
@@ -1238,6 +1267,7 @@
   "a2063912793bf32113524cfedff12e2e",
   "a2783d1a9376aaa176437155ae57db05",
   "a380246cbe47afc4d0c1fb2350a6782c",
+  "a4a57740810f36474ca36cc4a27f0f39",
   "a77c8bf197f8db7f98dc2fbc65332c2e",
   "a9258655b9e796127695709ffcba132f",
   "ab60b851959dbcec36755f89597d09e3",
@@ -1986,7 +2016,18 @@
    "telegram": "2026-12-25T01:35:53.741542+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "cleric-akinadewo-urges-nigerian-leaders-prioritise": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "sowore-decries-christmas-travel-chaos-cites": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2124,7 +2165,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-25": 3
+  "2026-12-25": 5
  },
  "newsletter_sent_on": "2026-12-24"
 }

@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "cleric-akinadewo-urges-nigerian-leaders-prioritise": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "sowore-decries-christmas-travel-chaos-cites": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T01:35:56.744566+00:00"
+ "updated": "2026-12-25T11:54:02.647822+01:00"
 }
