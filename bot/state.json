@@ -494,7 +494,17 @@
   "https://punchng.com/pastor-bolaji-honours-police-invitation-accuser-arrested/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
   "https://dailypost.ng/2026/12/26/army-police-dss-rescue-four-abducted-girls-from-bandits-in-kogi/": "2026-12-26",
   "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html": "2026-12-26",
-  "https://www.channelstv.com/2026/12/26/2027-elections-wheres-he-running-to-oluremi-tinubu-questions-makindes-presidential-ambition/": "2026-12-26"
+  "https://www.channelstv.com/2026/12/26/2027-elections-wheres-he-running-to-oluremi-tinubu-questions-makindes-presidential-ambition/": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/man-city-defeat-newcastle-despite-another-donnarumma-howler/": "2026-12-26",
+  "https://punchng.com/from-super-eagles-forward-to-premier-league-coach-sone-alukos-historic-journey/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/epl-haaland-doku-score-as-man-city-beat-newcastle-2-1/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/epl-sone-aluko-makes-history-as-ipswich-end-losing-run-against-brentford/": "2026-12-26",
+  "https://punchng.com/south-african-fitness-influencer-sbahle-mpisane-stabbed-to-death-in-johannesburg/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.legit.ng/world/1748799-australia-names-4-occupations-foreigners-permanent-residency-invitations/": "2026-12-26",
+  "https://punchng.com/calabar-stampede-otu-briefs-tinubu-gives-victims-n5m/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/epl-pochettino-sacrifices-christmas-with-family-to-save-man-united-from-relegation/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/epl-iraola-fumes-as-liverpool-held-to-1-1-draw-by-hull/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.premiumtimesng.com/foreign/world-foreign/935026-pakistan-bans-al-jazeera-from-operating-in-its-territory.html": "2026-12-26"
  },
  "published": [
   {
@@ -989,10 +999,27 @@
    "ts": "2026-12-26T23:07:28.087726+01:00",
    "ng": true,
    "src_title": "2027 Elections: NPFL extends mid-season break to 14 February"
+  },
+  {
+   "id": "sone-aluko-becomes-first-nigerian-lead",
+   "date": "2026-12-26",
+   "title": "Sone Aluko Becomes First Nigerian to Lead Premier League Team",
+   "category": "Sports",
+   "ts": "2026-12-26T23:48:44.509240+01:00",
+   "ng": true,
+   "src_title": "From Super Eagles forward to Premier League coach: Sone Aluko’s historic journey"
+  },
+  {
+   "id": "man-city-edge-newcastle-21-close",
+   "date": "2026-12-26",
+   "title": "Man City Edge Newcastle 2-1 to Close Arsenal Gap Despite Donnarumma Error",
+   "category": "Sports",
+   "ts": "2026-12-26T23:49:43.929596+01:00",
+   "ng": false,
+   "src_title": "Man City defeat Newcastle despite another Donnarumma howler"
   }
  ],
  "retries": {
-  "https://www.vanguardngr.com/2026/11/rumbling-in-yoruba-land-theres-only-one-afenifere-despite-alleged-breakup-plan-secretary/": 1,
   "https://dailypost.ng/2026/11/07/yobe-ipac-crisis-deepens-as-sacked-chairman-secretary-reject-impeachment-2/": 1,
   "https://www.channelstv.com/2026/11/07/israel-after-designation-eisenkot-vows-to-do-everything-to-form-government/": 1,
   "https://www.vanguardngr.com/2026/11/woman-arrested-over-poisoning-of-co-wifes-children-in-niger/": 1,
@@ -1191,7 +1218,8 @@
   "https://www.legit.ng/nigeria/1748705-defence-minister-musa-address-move-stop-trumps-support-nigeria/": 1,
   "https://punchng.com/my-ordeal-with-six-miscarriages-dead-foetus-stylist/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/calabar-stampede-pandef-calls-for-thorough-probe-mourns-victims/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://punchng.com/calabar-stampede-otu-briefs-tinubu-gives-victims-n5m/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/calabar-stampede-otu-briefs-tinubu-gives-victims-n5m/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://dailypost.ng/2026/12/26/zelensky-alerts-to-massive-russian-strikes-on-ukraine-before-new-year/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1206,6 +1234,7 @@
   "174c28bade3726833928ffdc79b66718",
   "1f448382222245d8d29bd8c06fc9080b",
   "20284be241a5326b12cadd7e1be12d42",
+  "20d34f5aac0dfe7354707ed384d7af08",
   "26a5390174673066bb10204ae1232c4b",
   "26ce0dbf11036ea76648fe7eb413500c",
   "2748fb2e9aff4432091b0d35c02cdb14",
@@ -1283,6 +1312,7 @@
   "b13b0617232db9c50fa7d7cb38e75046",
   "b1d3e3448666af4733db8b8cdbf305a2",
   "b4fcc27a8bc563faefdf0049466cdff5",
+  "b887b372b3bae2df0149104390598a03",
   "b8c1e452f77e352e680a15617374d0f8",
   "ba3d58e9920e28d46e1c3bc83abb53c1",
   "bb8f775b915b33b6a75b758db976c2cd",
@@ -2025,7 +2055,18 @@
    "telegram": "2026-12-26T22:09:56.291990+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "sone-aluko-becomes-first-nigerian-lead": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "man-city-edge-newcastle-21-close": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2163,7 +2204,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-26": 4
+  "2026-12-26": 6
  },
  "newsletter_sent_on": "2026-12-26"
 }
