@@ -479,7 +479,22 @@
   "https://punchng.com/bauchi-stampede-kills-about-20-women-says-governor/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
   "https://punchng.com/2027-first-lady-rallies-oyo-apc-women-defends-tinubus-administration/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
   "https://punchng.com/oauthc-doctors-begin-indefinite-strike-over-colleagues-alleged-assault/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
-  "https://punchng.com/bimbo-ademoyes-new-film-hits-6-8m-youtube-views-in-a-day/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26"
+  "https://punchng.com/bimbo-ademoyes-new-film-hits-6-8m-youtube-views-in-a-day/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/emery-confirms-garnacho-wants-to-leave-aston-villa/": "2026-12-26",
+  "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://punchng.com/osimhen-leao-step-up-recovery-from-injuries-galatasaray/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.completesports.com/garnacho-wants-to-leave-villa-in-january-emery/": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/liverpool-furious-as-hull-city-rescue-controversial-draw/": "2026-12-26",
+  "https://punchng.com/stampedes-police-order-strict-crowd-control-at-public-gatherings-in-nasarawa/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.completesports.com/npfl-extends-mid-season-break-to-february-14/": "2026-12-26",
+  "https://punchng.com/kebbi-govt-urges-amnesty-international-to-seek-justice-for-slain-apc-supporter/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/boring-christmas-worth-it-for-man-utd-survival-says-pochettino/": "2026-12-26",
+  "https://punchng.com/gombe-pledges-support-for-army-to-sustain-peace-security/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/pastor-bolaji-honours-police-invitation-accuser-arrested/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://dailypost.ng/2026/12/26/army-police-dss-rescue-four-abducted-girls-from-bandits-in-kogi/": "2026-12-26",
+  "https://www.premiumtimesng.com/news/more-news/935028-2027-elections-npfl-extends-mid-season-break-to-14-february.html": "2026-12-26",
+  "https://www.channelstv.com/2026/12/26/2027-elections-wheres-he-running-to-oluremi-tinubu-questions-makindes-presidential-ambition/": "2026-12-26"
  },
  "published": [
   {
@@ -956,10 +971,27 @@
    "ts": "2026-12-26T11:21:54.151404+01:00",
    "ng": true,
    "src_title": "Nigerian striker causes stir after snatching captain’s armband from teammate"
+  },
+  {
+   "id": "unai-emery-confirms-alejandro-garnacho-wants",
+   "date": "2026-12-26",
+   "title": "Unai Emery Confirms Alejandro Garnacho Wants Aston Villa Exit in January",
+   "category": "Sports",
+   "ts": "2026-12-26T23:05:17.079271+01:00",
+   "ng": false,
+   "src_title": "Emery confirms Garnacho wants to leave Aston Villa"
+  },
+  {
+   "id": "npfl-extends-midseason-break-february-14",
+   "date": "2026-12-26",
+   "title": "NPFL Extends Mid-Season Break to February 14 Ahead of Elections",
+   "category": "Sports",
+   "ts": "2026-12-26T23:07:28.087726+01:00",
+   "ng": true,
+   "src_title": "2027 Elections: NPFL extends mid-season break to 14 February"
   }
  ],
  "retries": {
-  "https://punchng.com/23-years-after-gbenga-adeboyes-family-widow-renew-hostilities/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/rumbling-in-yoruba-land-theres-only-one-afenifere-despite-alleged-breakup-plan-secretary/": 1,
   "https://dailypost.ng/2026/11/07/yobe-ipac-crisis-deepens-as-sacked-chairman-secretary-reject-impeachment-2/": 1,
   "https://www.channelstv.com/2026/11/07/israel-after-designation-eisenkot-vows-to-do-everything-to-form-government/": 1,
@@ -1158,7 +1190,8 @@
   "https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/": 1,
   "https://www.legit.ng/nigeria/1748705-defence-minister-musa-address-move-stop-trumps-support-nigeria/": 1,
   "https://punchng.com/my-ordeal-with-six-miscarriages-dead-foetus-stylist/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://punchng.com/calabar-stampede-pandef-calls-for-thorough-probe-mourns-victims/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/calabar-stampede-pandef-calls-for-thorough-probe-mourns-victims/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://punchng.com/calabar-stampede-otu-briefs-tinubu-gives-victims-n5m/?utm_source=rss.punchng.com&utm_medium=web": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1262,6 +1295,7 @@
   "cc53cb4cd2df7ca105a4d068c098e818",
   "ce186dc443c3f666720b54f0a655e3eb",
   "ce8eefdf3f7b843208c48c26c80c79ec",
+  "ced7dc00991789c36dd33e9de585c7d4",
   "d0442285679365dd1da5cf3198dcdfb4",
   "d14c033dd1de103dd93db2ee84630663",
   "d4df0b93bf1b361c23485b06685c7813",
@@ -1991,7 +2025,18 @@
    "telegram": "2026-12-26T10:25:27.784536+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "unai-emery-confirms-alejandro-garnacho-wants": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "npfl-extends-midseason-break-february-14": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2129,7 +2174,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-26": 2
+  "2026-12-26": 4
  },
  "newsletter_sent_on": "2026-12-24"
 }

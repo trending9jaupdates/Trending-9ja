@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "unai-emery-confirms-alejandro-garnacho-wants": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "npfl-extends-midseason-break-february-14": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T17:45:54.378438+00:00"
+ "updated": "2026-12-26T23:08:38.430416+01:00"
 }
