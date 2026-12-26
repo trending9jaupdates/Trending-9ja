@@ -1,26 +1,5 @@
 [
  {
-  "id": "osas-ighodaro-announced-host-love-island",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T22:25:28.034839+00:00"
- },
- {
-  "id": "osas-ighodaro-announced-host-love-island",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-20T22:25:28.034915+00:00"
- },
- {
-  "id": "victor-osimhen-still-leads-galatasaray-goals",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-22T01:27:07.944968+00:00"
- },
- {
   "id": "victor-osimhen-still-leads-galatasaray-goals",
   "target": "facebook",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-25T10:55:19.913096+00:00"
+ },
+ {
+  "id": "400-muslims-join-kaduna-christians-annual",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-26T01:27:30.061121+00:00"
+ },
+ {
+  "id": "400-muslims-join-kaduna-christians-annual",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T01:27:33.061282+00:00"
+ },
+ {
+  "id": "400-muslims-join-kaduna-christians-annual",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T01:27:33.061380+00:00"
  }
 ]

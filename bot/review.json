@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "400-muslims-join-kaduna-christians-annual": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "catherine-pollard-named-first-un-caretaker",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "enugu-air-generates-n57bn-revenue-nine",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "400-muslims-join-kaduna-christians-annual",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-26T02:26:23.441072+01:00"
+ "updated": "2026-12-26T01:27:33.066868+00:00"
 }

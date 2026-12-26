@@ -1365,9 +1365,6 @@
   "telegram"
  ],
  "shared": {
-  "cardiff-residents-oppose-latenight-license-extension": {
-   "telegram": "2026-11-12T01:49:57.411577+00:00"
-  },
   "rtifn-leaders-edward-onoja-take-tinubus": {
    "telegram": "2026-11-12T01:50:02.382097+00:00"
   },
@@ -1964,15 +1961,12 @@
   },
   "sowore-decries-christmas-travel-chaos-cites": {
    "telegram": "2026-12-25T10:55:16.912872+00:00"
+  },
+  "400-muslims-join-kaduna-christians-annual": {
+   "telegram": "2026-12-26T01:27:30.061102+00:00"
   }
  },
- "approved_share": {
-  "400-muslims-join-kaduna-christians-annual": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
