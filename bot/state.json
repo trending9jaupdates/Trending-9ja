@@ -456,7 +456,14 @@
   "https://punchng.com/finland-reports-new-suspected-russian-plane-violation/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
   "https://dailypost.ng/2026/12/25/epl-the-whole-mood-can-change-carragher-names-team-that-wont-win-title/": "2026-12-26",
   "https://www.premiumtimesng.com/promoted/934857-take-the-peace-of-christmas-into-2027-election-mbah-charges-politicians.html": "2026-12-26",
-  "https://www.bellanaija.com/2026/12/veekee-james-femi-atere-baby-eliana-christmas-photoshoot/": "2026-12-26"
+  "https://www.bellanaija.com/2026/12/veekee-james-femi-atere-baby-eliana-christmas-photoshoot/": "2026-12-26",
+  "https://punchng.com/maggots-on-the-menu-fish-farmers-turn-to-cheap-alternatives-amid-food-safety-concerns-1/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/nigerian-jailed-for-scamming-80-year-old-american-of-5m/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/21-year-old-nigerian-accused-of-visa-fraud-in-safrica/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://punchng.com/2027-yobe-parties-sign-peace-pact/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://dailypost.ng/2026/12/25/over-400-muslims-join-christians-for-christmas-celebration-in-kaduna/": "2026-12-26"
  },
  "published": [
   {
@@ -915,10 +922,18 @@
    "ts": "2026-12-25T11:49:50.044391+01:00",
    "ng": true,
    "src_title": "‘Chaotic Christmas’ – Sowore decries bad roads, overcrowded airports"
+  },
+  {
+   "id": "400-muslims-join-kaduna-christians-annual",
+   "date": "2026-12-26",
+   "title": "Over 400 Muslims Join Kaduna Christians For Annual Christmas Service",
+   "category": "Politics",
+   "ts": "2026-12-26T02:26:23.440956+01:00",
+   "ng": true,
+   "src_title": "Over 400 Muslims join Christians for Christmas celebration in Kaduna"
   }
  ],
  "retries": {
-  "https://www.channelstv.com/2026/11/07/collect-their-money-spend-it-but-vote-your-heart-makinde-tells-supporters/": 1,
   "https://punchng.com/natasha-tackles-obi-kwankwaso-group-over-cash-gift-probe/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/23-years-after-gbenga-adeboyes-family-widow-renew-hostilities/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/rumbling-in-yoruba-land-theres-only-one-afenifere-despite-alleged-breakup-plan-secretary/": 1,
@@ -1115,9 +1130,10 @@
   "https://dailypost.ng/2026/12/24/israels-netanyahu-risks-prosecution-over-last-minute-iran-strike-order/": 2,
   "https://www.vanguardngr.com/2026/12/osun-denies-receiving-fgs-christmas-rice-says-it-funded-distribution/": 1,
   "https://dailypost.ng/2026/12/25/nigeria-is-not-safe-verydarkman-visits-plateau-where-over-100-were-murdered-video/": 1,
-  "https://www.vanguardngr.com/2026/12/adc-in-complete-disarray-after-court-ruling-keyamo-claims/": 1,
+  "https://www.vanguardngr.com/2026/12/adc-in-complete-disarray-after-court-ruling-keyamo-claims/": 2,
   "https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/": 1,
-  "https://www.legit.ng/nigeria/1748705-defence-minister-musa-address-move-stop-trumps-support-nigeria/": 1
+  "https://www.legit.ng/nigeria/1748705-defence-minister-musa-address-move-stop-trumps-support-nigeria/": 1,
+  "https://punchng.com/my-ordeal-with-six-miscarriages-dead-foetus-stylist/?utm_source=rss.punchng.com&utm_medium=web": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1142,6 +1158,7 @@
   "2b45a3f4b8f48bf959040bd2d7d8d4e2",
   "2da23933993c396a3ae6660b4972d7a6",
   "2e48833a2258c61b1ebc32541ddb400d",
+  "2eae295b890fd5cb85526d9b1bc6b638",
   "344d48bdd571542e9eae7e53c78017ad",
   "3715f4a0cc491b4e6f7b53c77055a476",
   "3a1db3ea70ddba506ddb2dc9604ae26d",
@@ -1949,7 +1966,13 @@
    "telegram": "2026-12-25T10:55:16.912872+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "400-muslims-join-kaduna-christians-annual": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2087,7 +2110,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-25": 5
+  "2026-12-26": 1
  },
  "newsletter_sent_on": "2026-12-24"
 }

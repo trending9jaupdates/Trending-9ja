@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "400-muslims-join-kaduna-christians-annual": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T23:34:13.625918+00:00"
+ "updated": "2026-12-26T02:26:23.441072+01:00"
 }
