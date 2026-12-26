@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "austin-amutu-sparks-debate-snatching-captains": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T01:27:33.066868+00:00"
+ "updated": "2026-12-26T11:24:00.883522+01:00"
 }

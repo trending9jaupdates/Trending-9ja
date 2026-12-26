@@ -463,7 +463,17 @@
   "https://punchng.com/fear-heartbreak-and-glory-nigerian-sports-roller-coaster-2026/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
   "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss": "2026-12-26",
   "https://punchng.com/2027-yobe-parties-sign-peace-pact/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
-  "https://dailypost.ng/2026/12/25/over-400-muslims-join-christians-for-christmas-celebration-in-kaduna/": "2026-12-26"
+  "https://dailypost.ng/2026/12/25/over-400-muslims-join-christians-for-christmas-celebration-in-kaduna/": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/nigerian-striker-causes-stir-after-snatching-captains-armband-from-teammate/": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://punchng.com/au-condemns-boko-haram-attack-in-chad-calls-for-regional-response/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/police-arrest-hairstylist-obinna-in-pastor-bolaji-idowu-case/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://punchng.com/photos-lagos-communities-face-blackout-after-truck-collapses-two-power-towers/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://dailypost.ng/2026/12/26/kebbi-police-arrest-adc-senatorial-candidate-three-others-over-killing-of-32-year-old-man/": "2026-12-26",
+  "https://punchng.com/obi-pledges-to-revive-kano-factories-tackle-youth-unemployment/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://www.vanguardngr.com/2026/12/relegation-threatened-man-united-face-crucial-festive-tests/": "2026-12-26",
+  "https://punchng.com/fg-gives-850-islamic-teachers-n1m-each-supports-3000-almajiri-children/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-26",
+  "https://dailypost.ng/2026/12/26/i-pray-there-wont-be-bloodbath-after-2027-elections-tunde-bakare-2/": "2026-12-26"
  },
  "published": [
   {
@@ -931,10 +941,18 @@
    "ts": "2026-12-26T02:26:23.440956+01:00",
    "ng": true,
    "src_title": "Over 400 Muslims join Christians for Christmas celebration in Kaduna"
+  },
+  {
+   "id": "austin-amutu-sparks-debate-snatching-captains",
+   "date": "2026-12-26",
+   "title": "Austin Amutu Sparks Debate After Snatching Captain's Armband in Iraqi League",
+   "category": "Sports",
+   "ts": "2026-12-26T11:21:54.151404+01:00",
+   "ng": true,
+   "src_title": "Nigerian striker causes stir after snatching captain’s armband from teammate"
   }
  ],
  "retries": {
-  "https://punchng.com/natasha-tackles-obi-kwankwaso-group-over-cash-gift-probe/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/23-years-after-gbenga-adeboyes-family-widow-renew-hostilities/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/rumbling-in-yoruba-land-theres-only-one-afenifere-despite-alleged-breakup-plan-secretary/": 1,
   "https://dailypost.ng/2026/11/07/yobe-ipac-crisis-deepens-as-sacked-chairman-secretary-reject-impeachment-2/": 1,
@@ -1133,7 +1151,8 @@
   "https://www.vanguardngr.com/2026/12/adc-in-complete-disarray-after-court-ruling-keyamo-claims/": 2,
   "https://www.channelstv.com/2026/12/25/adc-ruling-leaves-atikus-ballot-status-unresolved/": 1,
   "https://www.legit.ng/nigeria/1748705-defence-minister-musa-address-move-stop-trumps-support-nigeria/": 1,
-  "https://punchng.com/my-ordeal-with-six-miscarriages-dead-foetus-stylist/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/my-ordeal-with-six-miscarriages-dead-foetus-stylist/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://punchng.com/calabar-stampede-pandef-calls-for-thorough-probe-mourns-victims/?utm_source=rss.punchng.com&utm_medium=web": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1966,7 +1985,13 @@
    "telegram": "2026-12-26T01:27:30.061102+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "austin-amutu-sparks-debate-snatching-captains": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2104,7 +2129,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-26": 1
+  "2026-12-26": 2
  },
  "newsletter_sent_on": "2026-12-24"
 }
