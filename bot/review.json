@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "austin-amutu-sparks-debate-snatching-captains": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "enugu-air-generates-n57bn-revenue-nine",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "nigerian-cinema-awards-set-2027-debut",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "austin-amutu-sparks-debate-snatching-captains",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-26T11:24:00.883522+01:00"
+ "updated": "2026-12-26T10:25:30.786833+00:00"
 }

@@ -1,26 +1,5 @@
 [
  {
-  "id": "victor-osimhen-still-leads-galatasaray-goals",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T01:27:10.945139+00:00"
- },
- {
-  "id": "victor-osimhen-still-leads-galatasaray-goals",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T01:27:10.945203+00:00"
- },
- {
-  "id": "nuc-denies-directing-universities-observe-sevenweek",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-22T01:27:12.780575+00:00"
- },
- {
   "id": "nuc-denies-directing-universities-observe-sevenweek",
   "target": "facebook",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-26T01:27:33.061380+00:00"
+ },
+ {
+  "id": "austin-amutu-sparks-debate-snatching-captains",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-26T10:25:27.784558+00:00"
+ },
+ {
+  "id": "austin-amutu-sparks-debate-snatching-captains",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T10:25:30.784689+00:00"
+ },
+ {
+  "id": "austin-amutu-sparks-debate-snatching-captains",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T10:25:30.784748+00:00"
  }
 ]
