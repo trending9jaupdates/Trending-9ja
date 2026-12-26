@@ -1,47 +1,5 @@
 [
  {
-  "id": "uzodimma-proposes-132-trillion-imo-2027",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T19:31:41.341423+00:00"
- },
- {
-  "id": "uzodimma-proposes-132-trillion-imo-2027",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-22T19:31:41.879842+00:00"
- },
- {
-  "id": "neiti-threatens-expose-agencies-blocking-transparency",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-22T19:31:41.879877+00:00"
- },
- {
-  "id": "nigerian-army-reshuffles-senior-officers-boost",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-22T19:31:41.879884+00:00"
- },
- {
-  "id": "nuc-denies-directing-universities-observe-sevenweek",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-22T19:31:41.879891+00:00"
- },
- {
-  "id": "victor-osimhen-still-leads-galatasaray-goals",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-22T19:31:41.879901+00:00"
- },
- {
   "id": "hon-anu-yussuf-engages-all-21",
   "target": "telegram",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": true,
   "message": "in today's email (sends 23:15)",
   "at": "2026-12-26T22:09:59.722165+00:00"
+ },
+ {
+  "id": "sone-aluko-becomes-first-nigerian-lead",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-26T22:55:16.579608+00:00"
+ },
+ {
+  "id": "sone-aluko-becomes-first-nigerian-lead",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T22:55:19.579755+00:00"
+ },
+ {
+  "id": "sone-aluko-becomes-first-nigerian-lead",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T22:55:19.579814+00:00"
+ },
+ {
+  "id": "man-city-edge-newcastle-21-close",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-26T22:55:22.291923+00:00"
+ },
+ {
+  "id": "man-city-edge-newcastle-21-close",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T22:55:25.292067+00:00"
+ },
+ {
+  "id": "man-city-edge-newcastle-21-close",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-26T22:55:25.292122+00:00"
  }
 ]

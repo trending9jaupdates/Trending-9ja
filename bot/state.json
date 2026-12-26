@@ -1454,12 +1454,6 @@
   "telegram"
  ],
  "shared": {
-  "minister-tasks-local-governments-justify-monthly": {
-   "telegram": "2026-11-12T21:02:52.217807+00:00"
-  },
-  "2027-judge-my-administration-impact-projects": {
-   "telegram": "2026-11-12T21:02:57.450999+00:00"
-  },
   "unn-confirms-death-four-students-offcampus": {
    "telegram": "2026-11-12T21:03:02.383836+00:00"
   },
@@ -2053,20 +2047,15 @@
   },
   "npfl-extends-midseason-break-february-14": {
    "telegram": "2026-12-26T22:09:56.291990+00:00"
+  },
+  "sone-aluko-becomes-first-nigerian-lead": {
+   "telegram": "2026-12-26T22:55:16.579588+00:00"
+  },
+  "man-city-edge-newcastle-21-close": {
+   "telegram": "2026-12-26T22:55:22.291907+00:00"
   }
  },
- "approved_share": {
-  "sone-aluko-becomes-first-nigerian-lead": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "man-city-edge-newcastle-21-close": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
