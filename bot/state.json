@@ -1455,15 +1455,6 @@
   "telegram"
  ],
  "shared": {
-  "unn-confirms-death-four-students-offcampus": {
-   "telegram": "2026-11-12T21:03:02.383836+00:00"
-  },
-  "kc-ohaebosim-becomes-first-nigerianamerican-elected": {
-   "telegram": "2026-11-15T22:46:18.849482+00:00"
-  },
-  "tinubu-flags-off-35bn-bakassi-deep": {
-   "telegram": "2026-11-15T22:46:22.988864+00:00"
-  },
   "u23-afconq-nigeria-defeated-20-dr": {
    "telegram": "2026-11-15T22:46:27.223813+00:00"
   },
@@ -2054,25 +2045,18 @@
   },
   "man-city-edge-newcastle-21-close": {
    "telegram": "2026-12-26T22:55:22.291907+00:00"
+  },
+  "no-past-president-handled-security-like": {
+   "telegram": "2026-12-27T22:58:58.478144+00:00"
+  },
+  "makinde-proposes-n200-fuel-credit-free": {
+   "telegram": "2026-12-27T22:59:04.037590+00:00"
+  },
+  "festive-giveaways-niger-police-direct-organisers": {
+   "telegram": "2026-12-27T22:59:10.277903+00:00"
   }
  },
- "approved_share": {
-  "no-past-president-handled-security-like": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "makinde-proposes-n200-fuel-credit-free": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "festive-giveaways-niger-police-direct-organisers": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2212,5 +2196,5 @@
  "auto_count": {
   "2026-12-27": 3
  },
- "newsletter_sent_on": "2026-12-26"
+ "newsletter_sent_on": "2026-12-27"
 }

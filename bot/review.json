@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "no-past-president-handled-security-like": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "makinde-proposes-n200-fuel-credit-free": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "festive-giveaways-niger-police-direct-organisers": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-will-bring-prosperity-harvest-nigerians",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "yuletide-police-step-up-patrols-across",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "2027-opposition-leaders-will-never-choose",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "bpsr-urges-nigerian-mdas-improve-online",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "no-past-president-handled-security-like",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "makinde-proposes-n200-fuel-credit-free",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "festive-giveaways-niger-police-direct-organisers",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-27T23:57:49.373064+01:00"
+ "updated": "2026-12-27T22:59:13.864625+00:00"
 }

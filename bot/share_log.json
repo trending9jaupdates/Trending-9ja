@@ -1,89 +1,5 @@
 [
  {
-  "id": "hon-anu-yussuf-engages-all-21",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-22T19:59:05.511201+00:00"
- },
- {
-  "id": "hon-anu-yussuf-engages-all-21",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T19:59:08.511325+00:00"
- },
- {
-  "id": "hon-anu-yussuf-engages-all-21",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T19:59:08.511383+00:00"
- },
- {
-  "id": "transcorp-power-wins-2026-international-safety",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-22T23:57:48.988879+00:00"
- },
- {
-  "id": "transcorp-power-wins-2026-international-safety",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T23:57:51.989086+00:00"
- },
- {
-  "id": "transcorp-power-wins-2026-international-safety",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T23:57:51.989147+00:00"
- },
- {
-  "id": "anambra-assembly-passes-n9103bn-2027-budget",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-22T23:57:53.174185+00:00"
- },
- {
-  "id": "anambra-assembly-passes-n9103bn-2027-budget",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T23:57:56.174369+00:00"
- },
- {
-  "id": "anambra-assembly-passes-n9103bn-2027-budget",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-22T23:57:56.174438+00:00"
- },
- {
-  "id": "police-deploy-officers-across-14-zamfara",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-23T01:37:13.351839+00:00"
- },
- {
-  "id": "police-deploy-officers-across-14-zamfara",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-23T01:37:16.351991+00:00"
- },
- {
-  "id": "police-deploy-officers-across-14-zamfara",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-23T01:37:16.352048+00:00"
- },
- {
   "id": "catherine-pollard-named-first-un-caretaker",
   "target": "telegram",
   "ok": true,
@@ -558,5 +474,89 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-26T22:55:25.292122+00:00"
+ },
+ {
+  "id": "no-past-president-handled-security-like",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-27T22:58:58.478168+00:00"
+ },
+ {
+  "id": "no-past-president-handled-security-like",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-27T22:59:01.478307+00:00"
+ },
+ {
+  "id": "no-past-president-handled-security-like",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-27T22:59:01.478376+00:00"
+ },
+ {
+  "id": "makinde-proposes-n200-fuel-credit-free",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-27T22:59:04.037609+00:00"
+ },
+ {
+  "id": "makinde-proposes-n200-fuel-credit-free",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-27T22:59:07.037740+00:00"
+ },
+ {
+  "id": "makinde-proposes-n200-fuel-credit-free",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-27T22:59:07.037812+00:00"
+ },
+ {
+  "id": "festive-giveaways-niger-police-direct-organisers",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-27T22:59:10.277922+00:00"
+ },
+ {
+  "id": "festive-giveaways-niger-police-direct-organisers",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-27T22:59:13.278048+00:00"
+ },
+ {
+  "id": "festive-giveaways-niger-police-direct-organisers",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-27T22:59:13.278115+00:00"
+ },
+ {
+  "id": "festive-giveaways-niger-police-direct-organisers",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 00:05)",
+  "at": "2026-12-27T22:59:13.862287+00:00"
+ },
+ {
+  "id": "makinde-proposes-n200-fuel-credit-free",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 00:05)",
+  "at": "2026-12-27T22:59:13.862326+00:00"
+ },
+ {
+  "id": "no-past-president-handled-security-like",
+  "target": "newsletter",
+  "ok": true,
+  "message": "in today's email (sends 00:05)",
+  "at": "2026-12-27T22:59:13.862334+00:00"
  }
 ]
