@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "no-past-president-handled-security-like": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "makinde-proposes-n200-fuel-credit-free": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "festive-giveaways-niger-police-direct-organisers": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T19:55:43.057150+00:00"
+ "updated": "2026-12-27T23:57:49.373064+01:00"
 }
