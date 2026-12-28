@@ -1432,15 +1432,6 @@
   "telegram"
  ],
  "shared": {
-  "afcon-2027-qualifier-ric-chelle-praises": {
-   "telegram": "2026-11-15T22:46:39.846637+00:00"
-  },
-  "tonto-dikeh-dedicates-new-church-building": {
-   "telegram": "2026-11-15T22:46:44.007014+00:00"
-  },
-  "denmark-defeat-portugal-41-first-match": {
-   "telegram": "2026-11-15T22:46:48.167599+00:00"
-  },
   "2027-atiku-tours-bauchi-communities-challenges": {
    "telegram": "2026-11-15T22:46:52.166870+00:00"
   },
@@ -2031,25 +2022,18 @@
   },
   "nigerian-players-lead-foreign-scorers-turkish": {
    "telegram": "2026-12-28T11:59:03.136509+00:00"
+  },
+  "oborevwori-rallies-delta-voters-tinubu-apc": {
+   "telegram": "2026-12-28T22:43:47.416267+00:00"
+  },
+  "nigeria-secures-1bn-proposed-ukrainian-deal": {
+   "telegram": "2026-12-28T22:43:52.507208+00:00"
+  },
+  "summer-walker-fridayy-odeal-headline-detty": {
+   "telegram": "2026-12-28T22:43:57.653709+00:00"
   }
  },
- "approved_share": {
-  "oborevwori-rallies-delta-voters-tinubu-apc": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigeria-secures-1bn-proposed-ukrainian-deal": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "summer-walker-fridayy-odeal-headline-detty": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2189,5 +2173,5 @@
  "auto_count": {
   "2026-12-28": 6
  },
- "newsletter_sent_on": "2026-12-27"
+ "newsletter_sent_on": "2026-12-28"
 }

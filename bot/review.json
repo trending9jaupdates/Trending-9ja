@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "oborevwori-rallies-delta-voters-tinubu-apc": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigeria-secures-1bn-proposed-ukrainian-deal": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "summer-walker-fridayy-odeal-headline-detty": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "400-muslims-join-kaduna-christians-annual",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "austin-amutu-sparks-debate-snatching-captains",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "unai-emery-confirms-alejandro-garnacho-wants",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "npfl-extends-midseason-break-february-14",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "oborevwori-rallies-delta-voters-tinubu-apc",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nigeria-secures-1bn-proposed-ukrainian-deal",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "summer-walker-fridayy-odeal-headline-detty",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-28T23:42:20.234163+01:00"
+ "updated": "2026-12-28T22:44:01.231968+00:00"
 }
