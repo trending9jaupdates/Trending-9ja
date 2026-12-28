@@ -446,7 +446,19 @@
   "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": "2026-12-28",
   "https://punchng.com/funke-akindeles-the-four-grosses-n1-2bn-at-box-office/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
   "https://www.vanguardngr.com/2026/12/us-european-union-ban-flights-over-cuba/": "2026-12-28",
-  "https://dailypost.ng/2026/12/28/turkey-nigeria-leads-brazil-in-most-goals-scored-by-foreign-players/": "2026-12-28"
+  "https://dailypost.ng/2026/12/28/turkey-nigeria-leads-brazil-in-most-goals-scored-by-foreign-players/": "2026-12-28",
+  "https://punchng.com/oborevwori-seeks-votes-for-tinubu-apc-candidates-in-delta/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
+  "https://punchng.com/malawi-police-arrest-woman-for-dumping-newborn-in-pit-latrine/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
+  "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://punchng.com/army-rescues-six-kidnap-victims-after-gun-battle-with-terrorists-in-niger/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
+  "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://punchng.com/fg-denies-diverting-20bn-reserves-to-pay-chagoury-firms/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
+  "https://punchng.com/asuu-demands-reversal-of-buk-land-allocations-in-kano/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
+  "https://punchng.com/explainer-what-nigerian-law-says-about-the-death-of-election-candidates/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-28",
+  "https://www.vanguardngr.com/2026/12/ajaokuta-steel-nigeria-secures-proposed-1bn-ukrainian-investment-tegbe/": "2026-12-28",
+  "https://dailypost.ng/2026/12/28/cristiano-ronaldo-wins-the-greatest-award/": "2026-12-28",
+  "https://www.premiumtimesng.com/opinion/columns/935329-an-appeal-to-africans-in-2027-refuse-to-be-the-architect-of-your-own-misfortune-by-toyin-falola.html": "2026-12-28",
+  "https://www.channelstv.com/2026/12/28/summer-walker-odeal-fridayy-lead-rb-showcase-at-detty-december-fest-in-lagos/": "2026-12-28"
  },
  "published": [
   {
@@ -950,6 +962,33 @@
    "ts": "2026-12-28T12:57:55.312778+01:00",
    "ng": true,
    "src_title": "Turkey: Nigeria leads Brazil in most goals scored by foreign players"
+  },
+  {
+   "id": "oborevwori-rallies-delta-voters-tinubu-apc",
+   "date": "2026-12-28",
+   "title": "Oborevwori Rallies Delta Voters for Tinubu and APC Ahead of 2027 Polls",
+   "category": "Politics",
+   "ts": "2026-12-28T23:41:14.815553+01:00",
+   "ng": true,
+   "src_title": "Oborevwori seeks votes for Tinubu, APC candidates in Delta"
+  },
+  {
+   "id": "nigeria-secures-1bn-proposed-ukrainian-deal",
+   "date": "2026-12-28",
+   "title": "Nigeria Secures $1bn Proposed Ukrainian Deal to Revive Ajaokuta Steel",
+   "category": "Business",
+   "ts": "2026-12-28T23:41:32.082387+01:00",
+   "ng": true,
+   "src_title": "Ajaokuta Steel: Nigeria secures proposed $1bn Ukrainian investment — Tegbe"
+  },
+  {
+   "id": "summer-walker-fridayy-odeal-headline-detty",
+   "date": "2026-12-28",
+   "title": "Summer Walker, Fridayy And Odeal Headline Detty December Concert In Lagos",
+   "category": "Music",
+   "ts": "2026-12-28T23:42:20.234076+01:00",
+   "ng": true,
+   "src_title": "Summer Walker, Odeal, Fridayy Lead R&B Showcase At Detty December Fest In Lagos"
   }
  ],
  "retries": {
@@ -1216,6 +1255,7 @@
   "79378b5ce277ab07091297468cf75c67",
   "7ac0ea42ff8bde971cae90e667d0bff8",
   "7adc05647185e7dccae74b051690f03c",
+  "7ec797b70c2c02f6ecf98ea16006115e",
   "7f4be87ba0bfe9bee96d1b91482c85ed",
   "826fda26a69a984a34049bf68dc5c0ea",
   "82b68562243e7a5ec5d7092fae7edf71",
@@ -1993,7 +2033,23 @@
    "telegram": "2026-12-28T11:59:03.136509+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "oborevwori-rallies-delta-voters-tinubu-apc": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigeria-secures-1bn-proposed-ukrainian-deal": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "summer-walker-fridayy-odeal-headline-detty": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2131,7 +2187,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-28": 3
+  "2026-12-28": 6
  },
  "newsletter_sent_on": "2026-12-27"
 }

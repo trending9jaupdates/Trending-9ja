@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "oborevwori-rallies-delta-voters-tinubu-apc": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigeria-secures-1bn-proposed-ukrainian-deal": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "summer-walker-fridayy-odeal-headline-detty": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-28T11:59:06.140093+00:00"
+ "updated": "2026-12-28T23:42:20.234163+01:00"
 }
