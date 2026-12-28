@@ -1371,12 +1371,6 @@
   "telegram"
  ],
  "shared": {
-  "u23-afconq-nigeria-defeated-20-dr": {
-   "telegram": "2026-11-15T22:46:27.223813+00:00"
-  },
-  "cooking-gas-price-surges-n1800-per": {
-   "telegram": "2026-11-15T22:46:31.500794+00:00"
-  },
   "arokodare-scores-brace-super-eagles-beat": {
    "telegram": "2026-11-15T22:46:35.717263+00:00"
   },
@@ -1970,20 +1964,15 @@
   },
   "festive-giveaways-niger-police-direct-organisers": {
    "telegram": "2026-12-27T22:59:10.277903+00:00"
+  },
+  "atiku-urges-niger-state-voters-protect": {
+   "telegram": "2026-12-28T01:28:47.727599+00:00"
+  },
+  "nigerias-political-shift-apc-gains-ground": {
+   "telegram": "2026-12-28T01:28:51.509956+00:00"
   }
  },
- "approved_share": {
-  "atiku-urges-niger-state-voters-protect": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerias-political-shift-apc-gains-ground": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "atiku-urges-niger-state-voters-protect": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerias-political-shift-apc-gains-ground": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "bpsr-urges-nigerian-mdas-improve-online",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "sowore-decries-christmas-travel-chaos-cites",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "atiku-urges-niger-state-voters-protect",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nigerias-political-shift-apc-gains-ground",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-28T02:27:43.183823+01:00"
+ "updated": "2026-12-28T01:28:54.512429+00:00"
 }
