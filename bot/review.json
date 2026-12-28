@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "atiku-urges-niger-state-voters-protect": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigerias-political-shift-apc-gains-ground": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T22:59:13.864625+00:00"
+ "updated": "2026-12-28T02:27:43.183823+01:00"
 }
