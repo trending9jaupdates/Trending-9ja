@@ -1,26 +1,5 @@
 [
  {
-  "id": "transcorp-power-wins-2026-international-safety",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-23T19:10:09.083115+00:00"
- },
- {
-  "id": "enugu-air-generates-n57bn-revenue-nine",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-23T23:51:57.196966+00:00"
- },
- {
-  "id": "enugu-air-generates-n57bn-revenue-nine",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-23T23:52:00.197110+00:00"
- },
- {
   "id": "enugu-air-generates-n57bn-revenue-nine",
   "target": "instagram",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-28T01:28:54.510218+00:00"
+ },
+ {
+  "id": "nigerian-players-lead-foreign-scorers-turkish",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-28T11:59:03.136531+00:00"
+ },
+ {
+  "id": "nigerian-players-lead-foreign-scorers-turkish",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-28T11:59:06.136679+00:00"
+ },
+ {
+  "id": "nigerian-players-lead-foreign-scorers-turkish",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-28T11:59:06.136746+00:00"
  }
 ]

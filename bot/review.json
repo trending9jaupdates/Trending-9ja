@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "nigerian-players-lead-foreign-scorers-turkish": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "sowore-decries-christmas-travel-chaos-cites",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "400-muslims-join-kaduna-christians-annual",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "nigerian-players-lead-foreign-scorers-turkish",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-28T12:57:55.312874+01:00"
+ "updated": "2026-12-28T11:59:06.140093+00:00"
 }
