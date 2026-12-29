@@ -1,6 +1,12 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "abuja-has-undergone-major-transformation-under": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +84,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T07:27:55.462826+00:00"
+ "updated": "2026-12-29T18:30:59.912176+01:00"
 }
