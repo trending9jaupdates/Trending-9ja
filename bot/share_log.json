@@ -1,26 +1,5 @@
 [
  {
-  "id": "enugu-air-generates-n57bn-revenue-nine",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-24T19:04:47.274969+00:00"
- },
- {
-  "id": "yuletide-police-step-up-patrols-across",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-24T23:36:12.261312+00:00"
- },
- {
-  "id": "yuletide-police-step-up-patrols-across",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-24T23:36:15.261442+00:00"
- },
- {
   "id": "yuletide-police-step-up-patrols-across",
   "target": "instagram",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-29T07:27:55.459848+00:00"
+ },
+ {
+  "id": "abuja-has-undergone-major-transformation-under",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-29T17:32:14.176486+00:00"
+ },
+ {
+  "id": "abuja-has-undergone-major-transformation-under",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-29T17:32:17.176631+00:00"
+ },
+ {
+  "id": "abuja-has-undergone-major-transformation-under",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-29T17:32:17.176692+00:00"
  }
 ]

@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "abuja-has-undergone-major-transformation-under": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "man-city-edge-newcastle-21-close",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "no-past-president-handled-security-like",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "abuja-has-undergone-major-transformation-under",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-29T18:30:59.912176+01:00"
+ "updated": "2026-12-29T17:32:17.179500+00:00"
 }
