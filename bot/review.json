@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "2027-umahi-cannot-decide-my-political": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nsib-launches-probe-into-fatal-xejet": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T02:26:18.850550+00:00"
+ "updated": "2026-12-29T08:26:17.592469+01:00"
 }
