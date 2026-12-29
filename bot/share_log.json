@@ -1,47 +1,5 @@
 [
  {
-  "id": "2027-will-bring-prosperity-harvest-nigerians",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-24T19:04:46.820120+00:00"
- },
- {
-  "id": "2027-will-bring-prosperity-harvest-nigerians",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-24T19:04:47.274886+00:00"
- },
- {
-  "id": "fubara-urges-new-naf-commander-rivers",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-24T19:04:47.274939+00:00"
- },
- {
-  "id": "ebonyi-governor-nwifuru-gives-126-suvs",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-24T19:04:47.274949+00:00"
- },
- {
-  "id": "2027-yayi-urges-nigerians-pray-peaceful",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-24T19:04:47.274956+00:00"
- },
- {
-  "id": "nigerian-cinema-awards-set-2027-debut",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 21:00)",
-  "at": "2026-12-24T19:04:47.274962+00:00"
- },
- {
   "id": "enugu-air-generates-n57bn-revenue-nine",
   "target": "newsletter",
   "ok": true,
@@ -558,5 +516,47 @@
   "ok": true,
   "message": "in today's email (sends 23:50)",
   "at": "2026-12-28T22:44:01.229277+00:00"
+ },
+ {
+  "id": "2027-umahi-cannot-decide-my-political",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-29T07:27:46.609692+00:00"
+ },
+ {
+  "id": "2027-umahi-cannot-decide-my-political",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-29T07:27:49.609854+00:00"
+ },
+ {
+  "id": "2027-umahi-cannot-decide-my-political",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-29T07:27:49.609931+00:00"
+ },
+ {
+  "id": "nsib-launches-probe-into-fatal-xejet",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-29T07:27:52.459619+00:00"
+ },
+ {
+  "id": "nsib-launches-probe-into-fatal-xejet",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-29T07:27:55.459776+00:00"
+ },
+ {
+  "id": "nsib-launches-probe-into-fatal-xejet",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-29T07:27:55.459848+00:00"
  }
 ]
