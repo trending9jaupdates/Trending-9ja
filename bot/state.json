@@ -417,7 +417,21 @@
   "https://www.vanguardngr.com/2026/12/atiku-promises-to-restore-fuel-subsidy-ease-tax-burden-on-kano-traders/": "2026-12-30",
   "https://dailypost.ng/2026/12/30/epl-chelsea-impose-fresh-ban-on-players/": "2026-12-30",
   "https://www.premiumtimesng.com/regional/north-central/935625-appeal-court-overturns-suswams-victory-in-benue-apc-senatorial-primary.html": "2026-12-30",
-  "https://www.channelstv.com/2026/12/30/leadership-team-is-now-complete-inec-issues-2027-presidential-election-notice/": "2026-12-30"
+  "https://www.channelstv.com/2026/12/30/leadership-team-is-now-complete-inec-issues-2027-presidential-election-notice/": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://punchng.com/wike-will-claim-igbo-ancestry-when-south-east-produces-president-shettima/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-30",
+  "https://punchng.com/2027-bauchi-apm-gov-candidate-promises-security-reforms-if-elected/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-30",
+  "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://punchng.com/full-list-burna-boy-olamide-2baba-others-to-perform-at-lagos-countdown-2027/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-30",
+  "https://dailypost.ng/2026/12/30/2027-ndc-candidate-warns-against-electoral-manipulation/": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://punchng.com/2027-police-nscdc-strengthen-security-partnership-in-bauchi/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://punchng.com/army-foils-boko-haram-ambush-in-borno-kills-four-terrorists/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-30",
+  "https://www.premiumtimesng.com/news/top-news/935822-inec-extends-pvc-collection-deadline-by-one-week.html": "2026-12-30",
+  "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://punchng.com/telcos-seek-reduced-regulatory-fees-for-smaller-operators/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-30",
+  "https://www.vanguardngr.com/2026/12/apc-accuses-atiku-of-threatening-national-stability/": "2026-12-30"
  },
  "published": [
   {
@@ -840,6 +854,15 @@
    "ts": "2026-12-30T07:51:55.472381+01:00",
    "ng": true,
    "src_title": "Atiku promises to restore fuel subsidy, ease tax burden on Kano traders"
+  },
+  {
+   "id": "shettima-says-wike-will-claim-igbo",
+   "date": "2026-12-30",
+   "title": "Shettima Says Wike Will Claim Igbo Lineage When South-East Gets Presidency Turn",
+   "category": "Politics",
+   "ts": "2026-12-30T18:08:57.725576+01:00",
+   "ng": true,
+   "src_title": "Wike will claim Igbo ancestry when South-East produces president – Shettima"
   }
  ],
  "retries": {
@@ -1183,6 +1206,7 @@
   "f6821e0d90ee046d6b1707be708b9997",
   "f858d81bb777fb76973d428ec373f895",
   "ff162aabdfd328537e07dc11888febe4",
+  "ff5cafc28ea037f87a363cc57b31f5ad",
   "ff9fc7e87818090aec7841685545afe8"
  ],
  "telegram_posted": [
@@ -1885,7 +1909,13 @@
    "telegram": "2026-12-30T06:56:38.421472+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "shettima-says-wike-will-claim-igbo": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2023,7 +2053,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-30": 1
+  "2026-12-30": 2
  },
  "newsletter_sent_on": "2026-12-28"
 }
