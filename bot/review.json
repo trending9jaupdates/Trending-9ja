@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "atiku-promises-fuel-subsidy-return-lower": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "no-past-president-handled-security-like",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "makinde-proposes-n200-fuel-credit-free",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "atiku-promises-fuel-subsidy-return-lower",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-30T07:55:34.140941+01:00"
+ "updated": "2026-12-30T06:56:41.423831+00:00"
 }
