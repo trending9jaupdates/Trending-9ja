@@ -1308,9 +1308,6 @@
   "telegram"
  ],
  "shared": {
-  "obalende-yello-bus-park-open-six": {
-   "telegram": "2026-11-25T07:35:57.296646+00:00"
-  },
   "jigawa-grand-kadi-warns-sharia-judges": {
    "telegram": "2026-11-25T07:36:01.940947+00:00"
   },
@@ -1907,15 +1904,12 @@
   },
   "atiku-promises-fuel-subsidy-return-lower": {
    "telegram": "2026-12-30T06:56:38.421472+00:00"
+  },
+  "shettima-says-wike-will-claim-igbo": {
+   "telegram": "2026-12-30T17:15:23.426202+00:00"
   }
  },
- "approved_share": {
-  "shettima-says-wike-will-claim-igbo": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

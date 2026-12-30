@@ -1,26 +1,5 @@
 [
  {
-  "id": "2027-opposition-leaders-will-never-choose",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-24T23:36:20.924126+00:00"
- },
- {
-  "id": "bpsr-urges-nigerian-mdas-improve-online",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-25T01:35:53.741564+00:00"
- },
- {
-  "id": "bpsr-urges-nigerian-mdas-improve-online",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-25T01:35:56.741713+00:00"
- },
- {
   "id": "bpsr-urges-nigerian-mdas-improve-online",
   "target": "instagram",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-30T06:56:41.421721+00:00"
+ },
+ {
+  "id": "shettima-says-wike-will-claim-igbo",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-30T17:15:23.426226+00:00"
+ },
+ {
+  "id": "shettima-says-wike-will-claim-igbo",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-30T17:15:26.426365+00:00"
+ },
+ {
+  "id": "shettima-says-wike-will-claim-igbo",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-30T17:15:26.426434+00:00"
  }
 ]

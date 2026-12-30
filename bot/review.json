@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "shettima-says-wike-will-claim-igbo": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "makinde-proposes-n200-fuel-credit-free",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "festive-giveaways-niger-police-direct-organisers",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "shettima-says-wike-will-claim-igbo",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-30T18:14:14.850125+01:00"
+ "updated": "2026-12-30T17:15:26.428768+00:00"
 }
