@@ -1,69 +1,6 @@
 [
  {
   "id": "austin-amutu-sparks-debate-snatching-captains",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T10:25:30.784748+00:00"
- },
- {
-  "id": "unai-emery-confirms-alejandro-garnacho-wants",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-26T22:09:49.510346+00:00"
- },
- {
-  "id": "unai-emery-confirms-alejandro-garnacho-wants",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:09:52.510492+00:00"
- },
- {
-  "id": "unai-emery-confirms-alejandro-garnacho-wants",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:09:52.510550+00:00"
- },
- {
-  "id": "npfl-extends-midseason-break-february-14",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-26T22:09:56.292007+00:00"
- },
- {
-  "id": "npfl-extends-midseason-break-february-14",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:09:59.292161+00:00"
- },
- {
-  "id": "npfl-extends-midseason-break-february-14",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:09:59.292225+00:00"
- },
- {
-  "id": "npfl-extends-midseason-break-february-14",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:15)",
-  "at": "2026-12-26T22:09:59.722109+00:00"
- },
- {
-  "id": "unai-emery-confirms-alejandro-garnacho-wants",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:15)",
-  "at": "2026-12-26T22:09:59.722147+00:00"
- },
- {
-  "id": "austin-amutu-sparks-debate-snatching-captains",
   "target": "newsletter",
   "ok": true,
   "message": "in today's email (sends 23:15)",
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-31T17:23:14.704618+00:00"
+ },
+ {
+  "id": "food-takes-up-40-african-spending",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T23:47:28.073539+00:00"
+ },
+ {
+  "id": "food-takes-up-40-african-spending",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T23:47:31.073691+00:00"
+ },
+ {
+  "id": "food-takes-up-40-african-spending",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T23:47:31.073758+00:00"
+ },
+ {
+  "id": "los-angeles-lakers-move-closer-historic",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T23:47:33.281263+00:00"
+ },
+ {
+  "id": "los-angeles-lakers-move-closer-historic",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T23:47:36.281413+00:00"
+ },
+ {
+  "id": "los-angeles-lakers-move-closer-historic",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T23:47:36.281478+00:00"
+ },
+ {
+  "id": "nigerians-join-rest-world-welcome-2027",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T23:47:38.364242+00:00"
+ },
+ {
+  "id": "nigerians-join-rest-world-welcome-2027",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T23:47:41.364390+00:00"
+ },
+ {
+  "id": "nigerians-join-rest-world-welcome-2027",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T23:47:41.364456+00:00"
  }
 ]

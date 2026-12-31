@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "food-takes-up-40-african-spending": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "los-angeles-lakers-move-closer-historic": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerians-join-rest-world-welcome-2027": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "oborevwori-rallies-delta-voters-tinubu-apc",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigeria-secures-1bn-proposed-ukrainian-deal",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "summer-walker-fridayy-odeal-headline-detty",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "2027-umahi-cannot-decide-my-political",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "food-takes-up-40-african-spending",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "los-angeles-lakers-move-closer-historic",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "nigerians-join-rest-world-welcome-2027",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2027-01-01T00:46:18.631110+01:00"
+ "updated": "2026-12-31T23:47:41.367551+00:00"
 }

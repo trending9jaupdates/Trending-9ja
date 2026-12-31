@@ -1291,15 +1291,6 @@
   "telegram"
  ],
  "shared": {
-  "lagos-state-government-renews-campaign-end": {
-   "telegram": "2026-11-25T07:36:20.587834+00:00"
-  },
-  "epl-awoniyi-scores-coventry-city-beat": {
-   "telegram": "2026-11-25T07:36:25.052360+00:00"
-  },
-  "no-nigerian-student-will-miss-university": {
-   "telegram": "2026-11-25T07:36:29.844622+00:00"
-  },
   "nigeria-must-invest-media-culture-control": {
    "telegram": "2026-11-25T07:36:33.852887+00:00"
   },
@@ -1890,25 +1881,18 @@
   },
   "kogi-auditorgeneral-yakubu-okala-honoured-igala": {
    "telegram": "2026-12-31T17:23:11.704299+00:00"
+  },
+  "food-takes-up-40-african-spending": {
+   "telegram": "2026-12-31T23:47:28.073516+00:00"
+  },
+  "los-angeles-lakers-move-closer-historic": {
+   "telegram": "2026-12-31T23:47:33.281246+00:00"
+  },
+  "nigerians-join-rest-world-welcome-2027": {
+   "telegram": "2026-12-31T23:47:38.364224+00:00"
   }
  },
- "approved_share": {
-  "food-takes-up-40-african-spending": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "los-angeles-lakers-move-closer-historic": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "nigerians-join-rest-world-welcome-2027": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
