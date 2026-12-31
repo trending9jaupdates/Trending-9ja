@@ -1,26 +1,5 @@
 [
  {
-  "id": "bpsr-urges-nigerian-mdas-improve-online",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-25T01:35:56.741776+00:00"
- },
- {
-  "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-25T10:55:12.294678+00:00"
- },
- {
-  "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-25T10:55:15.294842+00:00"
- },
- {
   "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
   "target": "instagram",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-30T17:15:26.426434+00:00"
+ },
+ {
+  "id": "cbn-data-localisation-cloud-operators-back",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T00:36:25.981441+00:00"
+ },
+ {
+  "id": "cbn-data-localisation-cloud-operators-back",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T00:36:28.981589+00:00"
+ },
+ {
+  "id": "cbn-data-localisation-cloud-operators-back",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T00:36:28.981655+00:00"
  }
 ]

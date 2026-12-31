@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "cbn-data-localisation-cloud-operators-back": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "festive-giveaways-niger-police-direct-organisers",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "atiku-urges-niger-state-voters-protect",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "cbn-data-localisation-cloud-operators-back",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-31T01:35:16.742906+01:00"
+ "updated": "2026-12-31T00:36:28.984395+00:00"
 }
