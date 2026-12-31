@@ -1275,15 +1275,6 @@
   "telegram"
  ],
  "shared": {
-  "wesley-varsity-graduates-742-students-79": {
-   "telegram": "2026-11-25T07:36:07.567138+00:00"
-  },
-  "niso-restores-power-lines-friday-national": {
-   "telegram": "2026-11-25T07:36:12.433737+00:00"
-  },
-  "kano-govt-warns-residents-against-water": {
-   "telegram": "2026-11-25T07:36:16.591273+00:00"
-  },
   "lagos-state-government-renews-campaign-end": {
    "telegram": "2026-11-25T07:36:20.587834+00:00"
   },
@@ -1874,25 +1865,18 @@
   },
   "cbn-data-localisation-cloud-operators-back": {
    "telegram": "2026-12-31T00:36:25.981419+00:00"
+  },
+  "napoli-complete-signing-brazilian-midfielder-andre": {
+   "telegram": "2026-12-31T17:22:59.855687+00:00"
+  },
+  "mainoo-hails-pochettino-impact-man-united": {
+   "telegram": "2026-12-31T17:23:06.108993+00:00"
+  },
+  "kogi-auditorgeneral-yakubu-okala-honoured-igala": {
+   "telegram": "2026-12-31T17:23:11.704299+00:00"
   }
  },
- "approved_share": {
-  "napoli-complete-signing-brazilian-midfielder-andre": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "mainoo-hails-pochettino-impact-man-united": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "kogi-auditorgeneral-yakubu-okala-honoured-igala": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [

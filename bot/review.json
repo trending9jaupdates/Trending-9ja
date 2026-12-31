@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "napoli-complete-signing-brazilian-midfielder-andre": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "mainoo-hails-pochettino-impact-man-united": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "kogi-auditorgeneral-yakubu-okala-honoured-igala": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "atiku-urges-niger-state-voters-protect",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigerias-political-shift-apc-gains-ground",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "nigerian-players-lead-foreign-scorers-turkish",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "oborevwori-rallies-delta-voters-tinubu-apc",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "napoli-complete-signing-brazilian-midfielder-andre",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "mainoo-hails-pochettino-impact-man-united",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "kogi-auditorgeneral-yakubu-okala-honoured-igala",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2026-12-31T18:21:51.426628+01:00"
+ "updated": "2026-12-31T17:23:14.707503+00:00"
 }

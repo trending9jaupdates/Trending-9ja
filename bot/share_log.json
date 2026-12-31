@@ -1,68 +1,5 @@
 [
  {
-  "id": "cleric-akinadewo-urges-nigerian-leaders-prioritise",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-25T10:55:15.294902+00:00"
- },
- {
-  "id": "sowore-decries-christmas-travel-chaos-cites",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-25T10:55:16.912888+00:00"
- },
- {
-  "id": "sowore-decries-christmas-travel-chaos-cites",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-25T10:55:19.913039+00:00"
- },
- {
-  "id": "sowore-decries-christmas-travel-chaos-cites",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-25T10:55:19.913096+00:00"
- },
- {
-  "id": "400-muslims-join-kaduna-christians-annual",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-26T01:27:30.061121+00:00"
- },
- {
-  "id": "400-muslims-join-kaduna-christians-annual",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T01:27:33.061282+00:00"
- },
- {
-  "id": "400-muslims-join-kaduna-christians-annual",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T01:27:33.061380+00:00"
- },
- {
-  "id": "austin-amutu-sparks-debate-snatching-captains",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-26T10:25:27.784558+00:00"
- },
- {
-  "id": "austin-amutu-sparks-debate-snatching-captains",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T10:25:30.784689+00:00"
- },
- {
   "id": "austin-amutu-sparks-debate-snatching-captains",
   "target": "instagram",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-31T00:36:28.981655+00:00"
+ },
+ {
+  "id": "napoli-complete-signing-brazilian-midfielder-andre",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T17:22:59.855716+00:00"
+ },
+ {
+  "id": "napoli-complete-signing-brazilian-midfielder-andre",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T17:23:02.855860+00:00"
+ },
+ {
+  "id": "napoli-complete-signing-brazilian-midfielder-andre",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T17:23:02.855947+00:00"
+ },
+ {
+  "id": "mainoo-hails-pochettino-impact-man-united",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T17:23:06.109019+00:00"
+ },
+ {
+  "id": "mainoo-hails-pochettino-impact-man-united",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T17:23:09.109193+00:00"
+ },
+ {
+  "id": "mainoo-hails-pochettino-impact-man-united",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T17:23:09.109305+00:00"
+ },
+ {
+  "id": "kogi-auditorgeneral-yakubu-okala-honoured-igala",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2026-12-31T17:23:11.704322+00:00"
+ },
+ {
+  "id": "kogi-auditorgeneral-yakubu-okala-honoured-igala",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T17:23:14.704519+00:00"
+ },
+ {
+  "id": "kogi-auditorgeneral-yakubu-okala-honoured-igala",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2026-12-31T17:23:14.704618+00:00"
  }
 ]
