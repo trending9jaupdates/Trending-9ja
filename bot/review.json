@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "napoli-complete-signing-brazilian-midfielder-andre": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "mainoo-hails-pochettino-impact-man-united": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "kogi-auditorgeneral-yakubu-okala-honoured-igala": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-31T06:53:26.952158+00:00"
+ "updated": "2026-12-31T18:21:51.426628+01:00"
 }

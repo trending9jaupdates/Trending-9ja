@@ -409,7 +409,20 @@
   "https://punchng.com/customs-hand-seized-drugs-to-nafdac-generate-n3-85bn/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
   "https://www.vanguardngr.com/2026/12/mr-mrs-cartoon-money-stops-snoring/": "2026-12-31",
   "https://dailypost.ng/2026/12/31/police-officers-watch-as-thugs-tear-down-apc-billboards-in-kano-video/": "2026-12-31",
-  "https://www.premiumtimesng.com/regional/ssouth-west/935911-eko-centennial-lions-club-gives-food-items-to-200-residents-in-lagos.html": "2026-12-31"
+  "https://www.premiumtimesng.com/regional/ssouth-west/935911-eko-centennial-lions-club-gives-food-items-to-200-residents-in-lagos.html": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.vanguardngr.com/2026/12/pochettinos-methods-finally-clicking-at-man-utd-mainoo/": "2026-12-31",
+  "https://punchng.com/naples-recruit-brazil-midfielder-andre/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/cng-fg-attracts-3bn-investment-targets-refuelling-stations-in-34-states-by-march/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/january-16-poll-offers-opportunity-to-reset-nigeria-makindes-campaign/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://www.vanguardngr.com/2026/12/leeds-reward-head-coach-farke-with-new-deal-until-2029/": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://punchng.com/auckland-sydney-welcome-2027-with-fireworks/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://www.channelstv.com/2026/12/31/new-years-capital-sydney-ushers-in-2027-with-fireworks/": "2026-12-31",
+  "https://punchng.com/fg-north-west-govs-flag-off-intervention-programme-in-seven-states/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/full-list-top-10-highest-goal-scorers-for-club-country-in-2026/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://www.channelstv.com/2026/12/31/live-nigeria-2026-the-scorecard/": "2026-12-31",
+  "https://www.legit.ng/nigeria/1749605-italo-festival-2026-kogi-auditor-general-okala-honoured-philanthropy/": "2026-12-31"
  },
  "published": [
   {
@@ -787,10 +800,36 @@
    "ts": "2026-12-31T01:30:34.663773+01:00",
    "ng": true,
    "src_title": "Data localisation: Cloud infrastructure operators back CBN’s Jan 1 2027 deadline"
+  },
+  {
+   "id": "napoli-complete-signing-brazilian-midfielder-andre",
+   "date": "2026-12-31",
+   "title": "Napoli Complete Signing of Brazilian Midfielder Andre",
+   "category": "Sports",
+   "ts": "2026-12-31T18:20:09.125703+01:00",
+   "ng": false,
+   "src_title": "Naples recruit Brazil midfielder Andre"
+  },
+  {
+   "id": "mainoo-hails-pochettino-impact-man-united",
+   "date": "2026-12-31",
+   "title": "Mainoo Hails Pochettino Impact as Man United Climb Out of Drop Zone",
+   "category": "Sports",
+   "ts": "2026-12-31T18:20:27.445574+01:00",
+   "ng": false,
+   "src_title": "Pochettino’s methods finally clicking at Man Utd – Mainoo"
+  },
+  {
+   "id": "kogi-auditorgeneral-yakubu-okala-honoured-igala",
+   "date": "2026-12-31",
+   "title": "Kogi Auditor-General Yakubu Okala Honoured at Igala Italo Cultural Festival",
+   "category": "Politics",
+   "ts": "2026-12-31T18:21:51.426517+01:00",
+   "ng": true,
+   "src_title": "He Paid School Fees, Hospital Bills for the Needy: Why Igala People Honoured Kogi Auditor-General"
   }
  ],
  "retries": {
-  "https://dailypost.ng/2026/11/09/2026-u-17-wwc-stop-playing-victim-presidency-slams-peter-obi/": 1,
   "https://punchng.com/delta-hospital-denies-free-dna-test-claims/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/umeh-calls-igbo-opposing-obis-2027-ambition-enemies-of-south-east/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://www.vanguardngr.com/2026/11/flamingos-presidency-obi-bicker-over-access-to-players-at-abuja-airport/": 1,
@@ -989,7 +1028,8 @@
   "https://punchng.com/ooni-intervenes-in-oauthc-doctors-strike-donates-n1m-to-assaulted-doctor/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/troops-kill-five-terrorists-in-borno-katsina-foil-zamfara-ambush/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/12/30/iran-vows-revenge-for-ali-khamenei-litigates-minab-school-bombing/": 1,
-  "https://punchng.com/apc-to-atiku-dont-destabilise-nigeria/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/apc-to-atiku-dont-destabilise-nigeria/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://dailypost.ng/2026/12/31/igp-disu-nine-police-chiefs-risk-jail-over-court-judgment/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1038,6 +1078,7 @@
   "602526118c2a2b2c5f23a647797289db",
   "631fe6a90bfca4e8886eda08173fd8d7",
   "64c69a7f76615abfc9af19d96bc72f36",
+  "650e16527d97a78fc5fa718c01efab2b",
   "6735eb353bd30ea5c0f93d3a3931b2ef",
   "67dff9c75e10a843fdaba6d88eb613e5",
   "68decab28ffa0137a7ff3c87952f739c",
@@ -1051,6 +1092,7 @@
   "73d6229db1c16203dfdc946179e8a3e8",
   "748f110bca86b3163a3f43ca30606975",
   "79378b5ce277ab07091297468cf75c67",
+  "79b91740adea001121c3fefc90f8d19a",
   "7ac0ea42ff8bde971cae90e667d0bff8",
   "7adc05647185e7dccae74b051690f03c",
   "7ec797b70c2c02f6ecf98ea16006115e",
@@ -1109,6 +1151,7 @@
   "d4f8e1510c7a77c1c190b2f63b881837",
   "d598b39fe0fd97d090c339eb0788c40d",
   "d6b86f9475502b9196ae9ff5b06a1a03",
+  "d6cba2f45ba1e3c584c1ee558f35eb6c",
   "d76d28d75cd4c2d0468251fef2d9b5b8",
   "d7ae2b51a0d2146a335f1639e702bac9",
   "d827638782d8bd671408d9a50169d8d1",
@@ -1833,7 +1876,23 @@
    "telegram": "2026-12-31T00:36:25.981419+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "napoli-complete-signing-brazilian-midfielder-andre": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "mainoo-hails-pochettino-impact-man-united": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "kogi-auditorgeneral-yakubu-okala-honoured-igala": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1971,7 +2030,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-31": 1
+  "2026-12-31": 4
  },
  "newsletter_sent_on": "2026-12-28"
 }
