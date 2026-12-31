@@ -388,7 +388,15 @@
   "https://punchng.com/2027-kano-opposition-rejects-courtroom-election-outcomes/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
   "https://punchng.com/police-uncover-ak-47-pistol-in-passenger-filled-sienna-in-rivers/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
   "https://www.vanguardngr.com/2026/12/epl-arsenal-survive-fulham-scare-to-move-six-points-clear-at-the-top/": "2026-12-31",
-  "https://punchng.com/2027-ok-movement-picks-atiku-over-obi/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31"
+  "https://punchng.com/2027-ok-movement-picks-atiku-over-obi/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/ogun-woman-arrested-for-allegedly-defrauding-trader-of-n1-7m/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/16-days-to-election-inec-says-logistics-99-ready/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/nscdc-deploys-tactical-teams-against-crossover-vandals-in-abia/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://punchng.com/farmer-arraigned-for-allegedly-stealing-n130000-local-dog/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://www.vanguardngr.com/2026/12/santos-goalkeeper-diogenes-child-two-others-killed-in-speedboat-accident/": "2026-12-31",
+  "https://punchng.com/delta-couple-24-others-win-n5m-wedding-initiative/?utm_source=rss.punchng.com&utm_medium=web": "2026-12-31",
+  "https://www.vanguardngr.com/2026/12/data-localisation-cloud-infrastructure-operators-back-cbns-jan-1-2027-deadline/": "2026-12-31",
+  "https://www.premiumtimesng.com/business/business-news/935903-otedola-acquires-n12-63-billion-worth-of-firstholdco-shares.html": "2026-12-31"
  },
  "published": [
   {
@@ -757,11 +765,18 @@
    "ts": "2026-12-30T18:08:57.725576+01:00",
    "ng": true,
    "src_title": "Wike will claim Igbo ancestry when South-East produces president – Shettima"
+  },
+  {
+   "id": "cbn-data-localisation-cloud-operators-back",
+   "date": "2026-12-31",
+   "title": "CBN Data Localisation: Cloud Operators Back January 2027 Deadline",
+   "category": "Business",
+   "ts": "2026-12-31T01:30:34.663773+01:00",
+   "ng": true,
+   "src_title": "Data localisation: Cloud infrastructure operators back CBN’s Jan 1 2027 deadline"
   }
  ],
  "retries": {
-  "https://dailypost.ng/2026/11/08/nvidia-ceo-jensen-huang-admits-to-affair-with-chinese-spy/": 1,
-  "https://punchng.com/trump-rules-out-fresh-war-with-iran/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/11/09/nigerian-troops-kill-over-50-terrorists-rescue-kidnap-victims-in-nationwide-operations/": 1,
   "https://dailypost.ng/2026/11/09/2026-u-17-wwc-stop-playing-victim-presidency-slams-peter-obi/": 1,
   "https://punchng.com/delta-hospital-denies-free-dna-test-claims/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -959,7 +974,9 @@
   "https://punchng.com/stampede-obi-condemns-deaths-calls-for-accountability/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/fg-denies-diverting-20bn-reserves-to-chagoury-firms/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://punchng.com/one-dead-seven-injured-as-apc-adc-supporters-clash-in-kogi/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://punchng.com/ooni-intervenes-in-oauthc-doctors-strike-donates-n1m-to-assaulted-doctor/?utm_source=rss.punchng.com&utm_medium=web": 1
+  "https://punchng.com/ooni-intervenes-in-oauthc-doctors-strike-donates-n1m-to-assaulted-doctor/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://punchng.com/troops-kill-five-terrorists-in-borno-katsina-foil-zamfara-ambush/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://dailypost.ng/2026/12/30/iran-vows-revenge-for-ali-khamenei-litigates-minab-school-bombing/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1803,7 +1820,13 @@
    "telegram": "2026-12-30T17:15:23.426202+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "cbn-data-localisation-cloud-operators-back": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -1941,7 +1964,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2026-12-30": 2
+  "2026-12-31": 1
  },
  "newsletter_sent_on": "2026-12-28"
 }
