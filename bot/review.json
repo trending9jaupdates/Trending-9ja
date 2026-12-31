@@ -1,6 +1,22 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "food-takes-up-40-african-spending": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "los-angeles-lakers-move-closer-historic": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "nigerians-join-rest-world-welcome-2027": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +94,5 @@
    ]
   }
  ],
- "updated": "2026-12-31T17:23:14.707503+00:00"
+ "updated": "2027-01-01T00:46:18.631110+01:00"
 }
