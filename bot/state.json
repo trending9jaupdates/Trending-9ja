@@ -418,7 +418,20 @@
   "https://www.vanguardngr.com/2026/12/real-madrids-endrick-to-undergo-surgery-after-foot-injury/": "2027-01-01",
   "https://punchng.com/police-arrest-four-over-killing-during-pdp-rally-in-gombe/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
   "https://punchng.com/customs-intercept-420-jerrycans-of-petrol-along-kebbi-border/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
-  "https://www.vanguardngr.com/2027/01/international-relations-on-steroids-the-usa-attacks-on-cuba-and-venezuela-by-owei-lakemfa/": "2027-01-01"
+  "https://www.vanguardngr.com/2027/01/international-relations-on-steroids-the-usa-attacks-on-cuba-and-venezuela-by-owei-lakemfa/": "2027-01-01",
+  "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://punchng.com/new-year-soludo-urges-nigerians-to-embrace-peace-unity/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/full-list-15-players-who-could-shape-january-2027-transfer-window/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://punchng.com/photos-sanwo-olu-leads-lagos-residents-in-countdown-to-2027/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://punchng.com/asuu-condemns-us-attacks-on-cuba-urges-un-intervention/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/full-text-tinubus-new-year-message-to-nigerians/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.vanguardngr.com/2027/01/dollar-to-naira-exchange-rate-today-january-1-2027/": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://dailypost.ng/2027/01/01/epl-bassey-insists-fulham-players-still-back-arbeloa-amid-poor-form-2/": "2027-01-01",
+  "https://www.channelstv.com/2027/01/01/full-text-president-bola-tinubus-new-year-address-to-nigerians/": "2027-01-01",
+  "https://www.legit.ng/entertainment/celebrities/1749658-davido-hurts-fireworks-year-celebration-video-emerges/": "2027-01-01"
  },
  "published": [
   {
@@ -859,11 +872,36 @@
    "ts": "2027-01-01T01:27:15.563611+01:00",
    "ng": true,
    "src_title": "2027: Don’t trade your votes for money, Pantami warns Gombe voters"
+  },
+  {
+   "id": "epl-calvin-bassey-insists-fulham-squad",
+   "date": "2027-01-01",
+   "title": "EPL: Calvin Bassey Insists Fulham Squad Still Backs Manager Arbeloa",
+   "category": "Sports",
+   "ts": "2027-01-01T08:15:19.739834+01:00",
+   "ng": true,
+   "src_title": "EPL: Bassey insists Fulham players still back Arbeloa amid poor form"
+  },
+  {
+   "id": "tinubu-promises-economic-growth-peaceful-polls",
+   "date": "2027-01-01",
+   "title": "Tinubu Promises Economic Growth, Peaceful Polls In 2027 New Year Address",
+   "category": "Politics",
+   "ts": "2027-01-01T08:16:27.268514+01:00",
+   "ng": true,
+   "src_title": "FULL TEXT: President Bola Tinubu’s New Year Address To Nigerians"
+  },
+  {
+   "id": "davido-sparks-online-buzz-fireworks-scare",
+   "date": "2027-01-01",
+   "title": "Davido Sparks Online Buzz After Fireworks Scare During New Year Celebrations",
+   "category": "Entertainment",
+   "ts": "2027-01-01T08:17:17.533694+01:00",
+   "ng": true,
+   "src_title": "Panic as Davido nearly sets himself on fire minutes into 2027"
   }
  ],
  "retries": {
-  "https://punchng.com/umeh-calls-igbo-opposing-obis-2027-ambition-enemies-of-south-east/?utm_source=rss.punchng.com&utm_medium=web": 1,
-  "https://www.vanguardngr.com/2026/11/flamingos-presidency-obi-bicker-over-access-to-players-at-abuja-airport/": 1,
   "https://dailypost.ng/2026/11/09/troops-repel-fulani-militia-attack-in-plateau/": 1,
   "https://www.vanguardngr.com/2026/11/i-give-kudos-to-people-who-sent-me-to-jail-its-like-school-orji-kalu/": 1,
   "https://punchng.com/how-i-rejected-us-asylum-landed-in-prison-obasanjo/?utm_source=rss.punchng.com&utm_medium=web": 1,
@@ -1061,7 +1099,9 @@
   "https://dailypost.ng/2026/12/30/iran-vows-revenge-for-ali-khamenei-litigates-minab-school-bombing/": 1,
   "https://punchng.com/apc-to-atiku-dont-destabilise-nigeria/?utm_source=rss.punchng.com&utm_medium=web": 1,
   "https://dailypost.ng/2026/12/31/igp-disu-nine-police-chiefs-risk-jail-over-court-judgment/": 1,
-  "https://dailypost.ng/2026/12/31/osun-police-defend-motor-park-deployment-reject-political-interference-allegations/": 1
+  "https://dailypost.ng/2026/12/31/osun-police-defend-motor-park-deployment-reject-political-interference-allegations/": 1,
+  "https://punchng.com/2027-i-didnt-ask-anyone-to-work-for-atiku-makinde/?utm_source=rss.punchng.com&utm_medium=web": 1,
+  "https://www.vanguardngr.com/2027/01/timipre-sylva-i-left-apc-over-irreconcilable-differences-with-leadership/": 1
  },
  "image_hashes": [
   "02d5f2bab9510bc50a58e5adac5125be",
@@ -1109,6 +1149,7 @@
   "5f1537956f2648d675fa9444bf26725e",
   "5f3ef04b76f5f3f933b603a1e11ba42b",
   "602526118c2a2b2c5f23a647797289db",
+  "60b7c6a5e759ecf46b988758ef6c1988",
   "631fe6a90bfca4e8886eda08173fd8d7",
   "64c69a7f76615abfc9af19d96bc72f36",
   "650e16527d97a78fc5fa718c01efab2b",
@@ -1116,6 +1157,7 @@
   "67dff9c75e10a843fdaba6d88eb613e5",
   "68decab28ffa0137a7ff3c87952f739c",
   "6c1d984cd556fda6882ca07fe2d8e369",
+  "6d23087a5120662fc39b0536e54edb64",
   "6e3bda91f53a5d83e372dec410bb367a",
   "6ec01f3809ddc7a58872dcb799d55362",
   "6f1261dd62b9f32a2af0d1bd192edfe8",
@@ -1156,6 +1198,7 @@
   "a2783d1a9376aaa176437155ae57db05",
   "a380246cbe47afc4d0c1fb2350a6782c",
   "a4a57740810f36474ca36cc4a27f0f39",
+  "a5389748fda6d3760e04604870d1aeff",
   "a77c8bf197f8db7f98dc2fbc65332c2e",
   "a9258655b9e796127695709ffcba132f",
   "ab60b851959dbcec36755f89597d09e3",
@@ -1910,7 +1953,23 @@
    "telegram": "2027-01-01T00:32:55.157216+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "epl-calvin-bassey-insists-fulham-squad": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "tinubu-promises-economic-growth-peaceful-polls": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "davido-sparks-online-buzz-fireworks-scare": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2048,7 +2107,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2027-01-01": 4
+  "2027-01-01": 7
  },
  "newsletter_sent_on": "2026-12-28"
 }
