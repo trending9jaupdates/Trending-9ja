@@ -1,68 +1,5 @@
 [
  {
-  "id": "sone-aluko-becomes-first-nigerian-lead",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:55:19.579755+00:00"
- },
- {
-  "id": "sone-aluko-becomes-first-nigerian-lead",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:55:19.579814+00:00"
- },
- {
-  "id": "man-city-edge-newcastle-21-close",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-26T22:55:22.291923+00:00"
- },
- {
-  "id": "man-city-edge-newcastle-21-close",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:55:25.292067+00:00"
- },
- {
-  "id": "man-city-edge-newcastle-21-close",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-26T22:55:25.292122+00:00"
- },
- {
-  "id": "no-past-president-handled-security-like",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-27T22:58:58.478168+00:00"
- },
- {
-  "id": "no-past-president-handled-security-like",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-27T22:59:01.478307+00:00"
- },
- {
-  "id": "no-past-president-handled-security-like",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-27T22:59:01.478376+00:00"
- },
- {
-  "id": "makinde-proposes-n200-fuel-credit-free",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-27T22:59:04.037609+00:00"
- },
- {
   "id": "makinde-proposes-n200-fuel-credit-free",
   "target": "facebook",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2027-01-01T00:32:58.157491+00:00"
+ },
+ {
+  "id": "epl-calvin-bassey-insists-fulham-squad",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T07:18:25.762673+00:00"
+ },
+ {
+  "id": "epl-calvin-bassey-insists-fulham-squad",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T07:18:28.762813+00:00"
+ },
+ {
+  "id": "epl-calvin-bassey-insists-fulham-squad",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T07:18:28.762875+00:00"
+ },
+ {
+  "id": "tinubu-promises-economic-growth-peaceful-polls",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T07:18:30.720210+00:00"
+ },
+ {
+  "id": "tinubu-promises-economic-growth-peaceful-polls",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T07:18:33.720351+00:00"
+ },
+ {
+  "id": "tinubu-promises-economic-growth-peaceful-polls",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T07:18:33.720411+00:00"
+ },
+ {
+  "id": "davido-sparks-online-buzz-fireworks-scare",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T07:18:35.939881+00:00"
+ },
+ {
+  "id": "davido-sparks-online-buzz-fireworks-scare",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T07:18:38.940024+00:00"
+ },
+ {
+  "id": "davido-sparks-online-buzz-fireworks-scare",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T07:18:38.940084+00:00"
  }
 ]

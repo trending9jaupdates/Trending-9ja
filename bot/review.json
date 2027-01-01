@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "epl-calvin-bassey-insists-fulham-squad": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "tinubu-promises-economic-growth-peaceful-polls": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "davido-sparks-online-buzz-fireworks-scare": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "nsib-launches-probe-into-fatal-xejet",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "abuja-has-undergone-major-transformation-under",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "atiku-promises-fuel-subsidy-return-lower",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "shettima-says-wike-will-claim-igbo",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "epl-calvin-bassey-insists-fulham-squad",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "tinubu-promises-economic-growth-peaceful-polls",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "davido-sparks-online-buzz-fireworks-scare",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2027-01-01T08:17:17.533782+01:00"
+ "updated": "2027-01-01T07:18:38.942911+00:00"
 }

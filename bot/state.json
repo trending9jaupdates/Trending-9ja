@@ -1352,15 +1352,6 @@
   "telegram"
  ],
  "shared": {
-  "kano-enrolls-28000-vulnerable-residents-abbacare": {
-   "telegram": "2026-11-25T07:36:38.059706+00:00"
-  },
-  "apc-youth-group-demands-clarification-from": {
-   "telegram": "2026-11-25T07:36:42.045736+00:00"
-  },
-  "nigerian-army-pulls-out-10-retired": {
-   "telegram": "2026-11-25T07:36:46.071777+00:00"
-  },
   "man-utd-set-poor-defensive-record": {
    "telegram": "2026-11-25T07:36:50.539973+00:00"
   },
@@ -1951,25 +1942,18 @@
   },
   "2027-pantami-urges-gombe-electorate-reject": {
    "telegram": "2027-01-01T00:32:55.157216+00:00"
+  },
+  "epl-calvin-bassey-insists-fulham-squad": {
+   "telegram": "2027-01-01T07:18:25.762652+00:00"
+  },
+  "tinubu-promises-economic-growth-peaceful-polls": {
+   "telegram": "2027-01-01T07:18:30.720195+00:00"
+  },
+  "davido-sparks-online-buzz-fireworks-scare": {
+   "telegram": "2027-01-01T07:18:35.939864+00:00"
   }
  },
- "approved_share": {
-  "epl-calvin-bassey-insists-fulham-squad": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "tinubu-promises-economic-growth-peaceful-polls": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "davido-sparks-online-buzz-fireworks-scare": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved_share": {},
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
