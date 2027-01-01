@@ -1,48 +1,6 @@
 [
  {
   "id": "makinde-proposes-n200-fuel-credit-free",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-27T22:59:07.037740+00:00"
- },
- {
-  "id": "makinde-proposes-n200-fuel-credit-free",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-27T22:59:07.037812+00:00"
- },
- {
-  "id": "festive-giveaways-niger-police-direct-organisers",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-27T22:59:10.277922+00:00"
- },
- {
-  "id": "festive-giveaways-niger-police-direct-organisers",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-27T22:59:13.278048+00:00"
- },
- {
-  "id": "festive-giveaways-niger-police-direct-organisers",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-27T22:59:13.278115+00:00"
- },
- {
-  "id": "festive-giveaways-niger-police-direct-organisers",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 00:05)",
-  "at": "2026-12-27T22:59:13.862287+00:00"
- },
- {
-  "id": "makinde-proposes-n200-fuel-credit-free",
   "target": "newsletter",
   "ok": true,
   "message": "in today's email (sends 00:05)",
@@ -558,5 +516,47 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2027-01-01T07:18:38.940084+00:00"
+ },
+ {
+  "id": "ekiti-ogun-first-ladies-celebrate-new",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T17:43:40.964360+00:00"
+ },
+ {
+  "id": "ekiti-ogun-first-ladies-celebrate-new",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T17:43:43.964510+00:00"
+ },
+ {
+  "id": "ekiti-ogun-first-ladies-celebrate-new",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T17:43:43.964586+00:00"
+ },
+ {
+  "id": "indian-pm-narendra-modi-invites-rema",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T17:43:46.314730+00:00"
+ },
+ {
+  "id": "indian-pm-narendra-modi-invites-rema",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T17:43:49.314875+00:00"
+ },
+ {
+  "id": "indian-pm-narendra-modi-invites-rema",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T17:43:49.314965+00:00"
  }
 ]

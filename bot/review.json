@@ -1,33 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "ekiti-ogun-first-ladies-celebrate-new": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "indian-pm-narendra-modi-invites-rema": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "shettima-says-wike-will-claim-igbo",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "cbn-data-localisation-cloud-operators-back",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "napoli-complete-signing-brazilian-midfielder-andre",
    "targets": [
@@ -87,7 +64,19 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "ekiti-ogun-first-ladies-celebrate-new",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "indian-pm-narendra-modi-invites-rema",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2027-01-01T18:42:54.600634+01:00"
+ "updated": "2027-01-01T17:43:49.317181+00:00"
 }
