@@ -1,22 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "2027-pantami-urges-gombe-electorate-reject": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "2027-umahi-cannot-decide-my-political",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "nsib-launches-probe-into-fatal-xejet",
    "targets": [
@@ -82,7 +70,13 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "2027-pantami-urges-gombe-electorate-reject",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2027-01-01T01:31:50.087203+01:00"
+ "updated": "2027-01-01T00:32:58.159791+00:00"
 }

@@ -1,26 +1,5 @@
 [
  {
-  "id": "austin-amutu-sparks-debate-snatching-captains",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:15)",
-  "at": "2026-12-26T22:09:59.722157+00:00"
- },
- {
-  "id": "400-muslims-join-kaduna-christians-annual",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 23:15)",
-  "at": "2026-12-26T22:09:59.722165+00:00"
- },
- {
-  "id": "sone-aluko-becomes-first-nigerian-lead",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-26T22:55:16.579608+00:00"
- },
- {
   "id": "sone-aluko-becomes-first-nigerian-lead",
   "target": "facebook",
   "ok": false,
@@ -558,5 +537,26 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2026-12-31T23:47:41.364456+00:00"
+ },
+ {
+  "id": "2027-pantami-urges-gombe-electorate-reject",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T00:32:55.157238+00:00"
+ },
+ {
+  "id": "2027-pantami-urges-gombe-electorate-reject",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T00:32:58.157434+00:00"
+ },
+ {
+  "id": "2027-pantami-urges-gombe-electorate-reject",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T00:32:58.157491+00:00"
  }
 ]
