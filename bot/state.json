@@ -410,7 +410,15 @@
   "https://www.vanguardngr.com/2026/12/beyond-survival-the-leadership-choices-that-will-define-2027-and-the-generations-after-us-by-dr-alim-abubakre/": "2027-01-01",
   "https://punchng.com/expelled-arabs-dhq-bolsters-troop-presence-raises-border-alert/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
   "https://punchng.com/nigerias-net-fx-inflows-drop-to-17-5bn/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
-  "https://www.channelstv.com/2027/01/01/fireworks-jubilation-as-nigeria-welcomes-2027-with-the-rest-of-the-world/": "2027-01-01"
+  "https://www.channelstv.com/2027/01/01/fireworks-jubilation-as-nigeria-welcomes-2027-with-the-rest-of-the-world/": "2027-01-01",
+  "https://punchng.com/2027-dont-trade-your-votes-for-money-pantami-warns-gombe-voters/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/kano-arrests-2515-suspects-recovers-23-guns-196-bullets-in-2026/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/concert-seyi-vibez-show-promoter-to-face-trial-after-probe/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/we-protected-didnt-detain-nine-year-old-boy-delta-police/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.vanguardngr.com/2026/12/real-madrids-endrick-to-undergo-surgery-after-foot-injury/": "2027-01-01",
+  "https://punchng.com/police-arrest-four-over-killing-during-pdp-rally-in-gombe/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/customs-intercept-420-jerrycans-of-petrol-along-kebbi-border/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.vanguardngr.com/2027/01/international-relations-on-steroids-the-usa-attacks-on-cuba-and-venezuela-by-owei-lakemfa/": "2027-01-01"
  },
  "published": [
   {
@@ -842,6 +850,15 @@
    "ts": "2027-01-01T00:46:18.631016+01:00",
    "ng": true,
    "src_title": "Fireworks, Jubilation As Nigeria Welcomes 2027 With The Rest Of The World"
+  },
+  {
+   "id": "2027-pantami-urges-gombe-electorate-reject",
+   "date": "2027-01-01",
+   "title": "2027: Pantami Urges Gombe Electorate to Reject Vote-Buying",
+   "category": "Politics",
+   "ts": "2027-01-01T01:27:15.563611+01:00",
+   "ng": true,
+   "src_title": "2027: Don’t trade your votes for money, Pantami warns Gombe voters"
   }
  ],
  "retries": {
@@ -1057,6 +1074,7 @@
   "102331edfbeb4ff85a0d6be7e85f5837",
   "121de1c8485f5ceb6cd8ee1e7d3d84e8",
   "174c28bade3726833928ffdc79b66718",
+  "189f5e1d4488bf602515be5e169b9cf6",
   "1f448382222245d8d29bd8c06fc9080b",
   "20284be241a5326b12cadd7e1be12d42",
   "20d34f5aac0dfe7354707ed384d7af08",
@@ -1892,7 +1910,13 @@
    "telegram": "2026-12-31T23:47:38.364224+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "2027-pantami-urges-gombe-electorate-reject": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2030,7 +2054,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2027-01-01": 3
+  "2027-01-01": 4
  },
  "newsletter_sent_on": "2026-12-28"
 }
