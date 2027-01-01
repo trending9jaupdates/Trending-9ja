@@ -1,6 +1,17 @@
 {
  "pending": [],
- "approved": {},
+ "approved": {
+  "ekiti-ogun-first-ladies-celebrate-new": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "indian-pm-narendra-modi-invites-rema": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "targets": [
   "telegram"
  ],
@@ -78,5 +89,5 @@
    ]
   }
  ],
- "updated": "2027-01-01T07:18:38.942911+00:00"
+ "updated": "2027-01-01T18:42:54.600634+01:00"
 }

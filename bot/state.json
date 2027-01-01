@@ -431,7 +431,19 @@
   "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss": "2027-01-01",
   "https://dailypost.ng/2027/01/01/epl-bassey-insists-fulham-players-still-back-arbeloa-amid-poor-form-2/": "2027-01-01",
   "https://www.channelstv.com/2027/01/01/full-text-president-bola-tinubus-new-year-address-to-nigerians/": "2027-01-01",
-  "https://www.legit.ng/entertainment/celebrities/1749658-davido-hurts-fireworks-year-celebration-video-emerges/": "2027-01-01"
+  "https://www.legit.ng/entertainment/celebrities/1749658-davido-hurts-fireworks-year-celebration-video-emerges/": "2027-01-01",
+  "https://punchng.com/ekiti-ogun-first-ladies-celebrate-first-babies-of-2027-promote-breastfeeding/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.vanguardngr.com/2027/01/pochettino-targets-long-term-signings-at-struggling-man-utd/": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://punchng.com/economic-reforms-will-put-food-on-tables-in-2027-akpabio/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/un-force-begins-withdrawal-from-lebanon-after-48-years/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/full-list-16-biggest-hollywood-movie-releases-to-watch-in-2027/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.vanguardngr.com/2027/01/lamine-yamal-set-for-barcelona-derby-return/": "2027-01-01",
+  "https://punchng.com/modi-woos-afrobeats-star-rema-to-strengthen-nigeria-india-entertainment-ties/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://punchng.com/epl-maresca-backs-foden-to-play-key-role-despite-reduced-game-time/?utm_source=rss.punchng.com&utm_medium=web": "2027-01-01",
+  "https://www.vanguardngr.com/2027/01/modi-invites-rema-to-india-seeks-stronger-nigeria-ties-through-music/": "2027-01-01",
+  "https://dailypost.ng/2027/01/01/rivers-2027-choice-we-make-will-determine-our-political-future-make-no-mistakes-chinda-2/": "2027-01-01",
+  "https://www.channelstv.com/2027/01/01/osun-lg-funds-ive-had-sleepless-nights-adeleke-says-announces-breakthrough/": "2027-01-01"
  },
  "published": [
   {
@@ -899,6 +911,24 @@
    "ts": "2027-01-01T08:17:17.533694+01:00",
    "ng": true,
    "src_title": "Panic as Davido nearly sets himself on fire minutes into 2027"
+  },
+  {
+   "id": "ekiti-ogun-first-ladies-celebrate-new",
+   "date": "2027-01-01",
+   "title": "Ekiti and Ogun First Ladies Celebrate New Year Babies, Promote Breastfeeding",
+   "category": "Health",
+   "ts": "2027-01-01T18:36:47.718070+01:00",
+   "ng": true,
+   "src_title": "Ekiti, Ogun first ladies celebrate first babies of 2027, promote breastfeeding"
+  },
+  {
+   "id": "indian-pm-narendra-modi-invites-rema",
+   "date": "2027-01-01",
+   "title": "Indian PM Narendra Modi Invites Rema To Visit India In 2027",
+   "category": "Music",
+   "ts": "2027-01-01T18:39:43.316979+01:00",
+   "ng": true,
+   "src_title": "Modi invites Rema to India, seeks stronger Nigeria ties through music"
   }
  ],
  "retries": {
@@ -1108,6 +1138,7 @@
   "030a8f29342e0fe49ce337577dff9e47",
   "0337cf00202e2986def8ac04d33db488",
   "0636e779a73f99e3535257ef08df439c",
+  "07db8c2f6aff14d4873010c151e06269",
   "098826b953ce58484d960943901f2b08",
   "098cfcd21633d7cf064db6e951f44f20",
   "0d7eab120a67e2ab6d6729c563a96d76",
@@ -1953,7 +1984,18 @@
    "telegram": "2027-01-01T07:18:35.939864+00:00"
   }
  },
- "approved_share": {},
+ "approved_share": {
+  "ekiti-ogun-first-ladies-celebrate-new": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ],
+  "indian-pm-narendra-modi-invites-rema": [
+   "telegram",
+   "facebook",
+   "instagram"
+  ]
+ },
  "share_attempts": {},
  "owner_chat_id": 8503339229,
  "notified": [
@@ -2091,7 +2133,7 @@
  ],
  "policy_dates_v1": true,
  "auto_count": {
-  "2027-01-01": 7
+  "2027-01-01": 9
  },
  "newsletter_sent_on": "2026-12-28"
 }
