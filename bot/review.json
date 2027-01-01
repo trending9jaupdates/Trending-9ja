@@ -1,44 +1,10 @@
 {
  "pending": [],
- "approved": {
-  "cbn-gives-banks-ninemonth-extension-data": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "premier-league-leeds-overpower-everton-31": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ],
-  "focus-achievements-not-political-setbacks-fubara": [
-   "telegram",
-   "facebook",
-   "instagram"
-  ]
- },
+ "approved": {},
  "targets": [
   "telegram"
  ],
  "shared": [
-  {
-   "id": "napoli-complete-signing-brazilian-midfielder-andre",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "mainoo-hails-pochettino-impact-man-united",
-   "targets": [
-    "telegram"
-   ]
-  },
-  {
-   "id": "kogi-auditorgeneral-yakubu-okala-honoured-igala",
-   "targets": [
-    "telegram"
-   ]
-  },
   {
    "id": "food-takes-up-40-african-spending",
    "targets": [
@@ -92,7 +58,25 @@
    "targets": [
     "telegram"
    ]
+  },
+  {
+   "id": "cbn-gives-banks-ninemonth-extension-data",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "premier-league-leeds-overpower-everton-31",
+   "targets": [
+    "telegram"
+   ]
+  },
+  {
+   "id": "focus-achievements-not-political-setbacks-fubara",
+   "targets": [
+    "telegram"
+   ]
   }
  ],
- "updated": "2027-01-02T00:57:19.709993+01:00"
+ "updated": "2027-01-01T23:58:36.463637+00:00"
 }

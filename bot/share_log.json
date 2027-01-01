@@ -1,68 +1,5 @@
 [
  {
-  "id": "makinde-proposes-n200-fuel-credit-free",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 00:05)",
-  "at": "2026-12-27T22:59:13.862326+00:00"
- },
- {
-  "id": "no-past-president-handled-security-like",
-  "target": "newsletter",
-  "ok": true,
-  "message": "in today's email (sends 00:05)",
-  "at": "2026-12-27T22:59:13.862334+00:00"
- },
- {
-  "id": "atiku-urges-niger-state-voters-protect",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-28T01:28:47.727620+00:00"
- },
- {
-  "id": "atiku-urges-niger-state-voters-protect",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-28T01:28:50.727780+00:00"
- },
- {
-  "id": "atiku-urges-niger-state-voters-protect",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-28T01:28:50.727846+00:00"
- },
- {
-  "id": "nigerias-political-shift-apc-gains-ground",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-28T01:28:51.509976+00:00"
- },
- {
-  "id": "nigerias-political-shift-apc-gains-ground",
-  "target": "facebook",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-28T01:28:54.510152+00:00"
- },
- {
-  "id": "nigerias-political-shift-apc-gains-ground",
-  "target": "instagram",
-  "ok": false,
-  "message": "not connected yet (secret missing)",
-  "at": "2026-12-28T01:28:54.510218+00:00"
- },
- {
-  "id": "nigerian-players-lead-foreign-scorers-turkish",
-  "target": "telegram",
-  "ok": true,
-  "message": "shared",
-  "at": "2026-12-28T11:59:03.136531+00:00"
- },
- {
   "id": "nigerian-players-lead-foreign-scorers-turkish",
   "target": "facebook",
   "ok": false,
@@ -558,5 +495,68 @@
   "ok": false,
   "message": "not connected yet (secret missing)",
   "at": "2027-01-01T17:43:49.314965+00:00"
+ },
+ {
+  "id": "cbn-gives-banks-ninemonth-extension-data",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T23:58:25.150323+00:00"
+ },
+ {
+  "id": "cbn-gives-banks-ninemonth-extension-data",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T23:58:28.150582+00:00"
+ },
+ {
+  "id": "cbn-gives-banks-ninemonth-extension-data",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T23:58:28.150657+00:00"
+ },
+ {
+  "id": "premier-league-leeds-overpower-everton-31",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T23:58:29.311729+00:00"
+ },
+ {
+  "id": "premier-league-leeds-overpower-everton-31",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T23:58:32.311887+00:00"
+ },
+ {
+  "id": "premier-league-leeds-overpower-everton-31",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T23:58:32.311954+00:00"
+ },
+ {
+  "id": "focus-achievements-not-political-setbacks-fubara",
+  "target": "telegram",
+  "ok": true,
+  "message": "shared",
+  "at": "2027-01-01T23:58:33.461064+00:00"
+ },
+ {
+  "id": "focus-achievements-not-political-setbacks-fubara",
+  "target": "facebook",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T23:58:36.461323+00:00"
+ },
+ {
+  "id": "focus-achievements-not-political-setbacks-fubara",
+  "target": "instagram",
+  "ok": false,
+  "message": "not connected yet (secret missing)",
+  "at": "2027-01-01T23:58:36.461394+00:00"
  }
 ]
